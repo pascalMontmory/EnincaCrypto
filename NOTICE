@@ -1,0 +1,13 @@
+lean-verified-research
+Publication and coordination: Pascal Montmory
+Copyright 2026 Pascal Montmory, for the contributions in which he holds rights.
+
+Original code is licensed under the Apache License, Version 2.0.
+Original explanatory documentation is licensed under CC BY 4.0.
+See LICENSING.md for the division by content and the third-party exclusions.
+
+This collection includes AI-assisted formalization. Mathematical and physical
+antecedents remain credited to their authors; see ATTRIBUTION.md and the
+source comments. No scientific priority or endorsement is implied.
+
+Historical timestamp records retain their original credits and terms.

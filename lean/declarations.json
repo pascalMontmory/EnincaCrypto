@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "file": "lean/ECDLP/ArithmeticPacking.lean",
+      "program_id": "ecdlp-obstructions",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "scope": "Exact Cooley-Tukey phase/sum factorization under w^(a*b)=1, finite weighted convolution and carry identities, bounded residue uniqueness, and explicit real parameter inequalities. No complete FFT implementation, finite-field construction, contraction algorithm or ECDLP runtime bound.",
+      "declarations": [
+        "ECDLPArithmetic.block_count_tradeoff",
+        "ECDLPArithmetic.bounded_residue_unique",
+        "ECDLPArithmetic.carry_telescope",
+        "ECDLPArithmetic.cooley_tukey_phase",
+        "ECDLPArithmetic.cooley_tukey_sum",
+        "ECDLPArithmetic.packing_parameter_ceiling",
+        "ECDLPArithmetic.product_as_weighted_convolution",
+        "ECDLPArithmetic.proposed_parameters"
+      ]
+    },
+    {
+      "file": "lean/ECDLP/Obstructions.lean",
+      "program_id": "ecdlp-obstructions",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "scope": "Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identity; CM-orbit zero under beta^2+beta+1=0; finite parity-completion and locality obstructions, complement parity, and a Boolean prediction-pair identity. No elliptic-curve group formalization, cryptanalytic attack or speedup.",
+      "declarations": [
+        "ECDLPCompression.cm_orbit_automatic_zero",
+        "ECDLPCompression.even_completion",
+        "ECDLPCompression.exponent_balance_attained",
+        "ECDLPCompression.exponent_balance_bound",
+        "ECDLPCompression.invariant_predictor_pair",
+        "ECDLPCompression.local_constraint_is_trivial",
+        "ECDLPCompression.negation_flips_parity",
+        "ECDLPCompression.semaev3_symmetric",
+        "ECDLPCompression.short_clause_not_implied"
+      ]
+    },
+    {
+      "program_id": "ecdlp-obstructions",
+      "file": "lean/ECDLP/ExponentEnvelope.lean",
+      "study": "exponent-envelope",
+      "declarations": [
+        "ExponentEnvelope.gap",
+        "ExponentEnvelope.unique_min",
+        "ExponentEnvelope.sqrt12_min",
+        "ExponentEnvelope.improvement_iff",
+        "ExponentEnvelope.eventually_below_linear",
+        "ExponentEnvelope.crossing_min",
+        "ExponentEnvelope.eventual_exp_comparison",
+        "ExponentEnvelope.zero_counterexample",
+        "ExponentEnvelope.log_sum_rate"
+      ]
+    },
+    {
+      "program_id": "ecdlp-obstructions",
+      "file": "lean/ECDLP/CostTransfer.lean",
+      "study": "cost-transfer",
+      "declarations": [
+        "CostTransfer.of_limit",
+        "CostTransfer.dominated",
+        "CostTransfer.product",
+        "CostTransfer.sum",
+        "CostTransfer.constant",
+        "CostTransfer.ceil_bound",
+        "CostTransfer.trace_bound",
+        "CostTransfer.exp_rate",
+        "CostTransfer.strict_majorant",
+        "CostTransfer.same_rate_iff",
+        "CostTransfer.missing_overhead"
+      ]
+    },
+    {
+      "program_id": "ecdlp-obstructions",
+      "file": "lean/ECDLP/MeanWorst.lean",
+      "study": "mean-worst",
+      "declarations": [
+        "MeanWorst.mean_le_cap",
+        "MeanWorst.event_bound",
+        "MeanWorst.uniform_factor_iff",
+        "MeanWorst.peak_rate",
+        "MeanWorst.rare_pair",
+        "MeanWorst.separation",
+        "MeanWorst.tail_decay"
+      ]
+    },
+    {
+      "program_id": "enincacrypto",
+      "file": "lean/EnincaCrypto/Uniformity.lean",
+      "study": "uniformity",
+      "declarations": [
+        "EnincaCrypto.uniform_selection",
+        "EnincaCrypto.uniform_iff_selections",
+        "EnincaCrypto.fixed_input",
+        "EnincaCrypto.moving_input"
+      ]
+    }
+  ]
+}

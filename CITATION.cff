@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Citer la révision utilisée et les sources mathématiques concernées."
+title: "EnincaCrypto"
+authors:
+  - family-names: Montmory
+    given-names: Pascal
+repository-code: "https://github.com/pascalMontmory/EnincaCrypto"

@@ -1,0 +1,6 @@
+lean/.lake/
+.verification-build/
+__pycache__/
+*.pyc
+verification/local-*
+.ots-env/

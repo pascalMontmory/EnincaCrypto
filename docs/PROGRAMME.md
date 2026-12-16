@@ -1,0 +1,61 @@
+# Programme de recherche
+
+Les missions sont des objectifs à vérifier. Les initiatives proposent des tests complémentaires.
+
+## Missions
+
+### EC-01 · Uniformité sur une famille finie
+
+Sur une famille finie de prédicats P i n, établir dans Lean que chaque prédicat finalement vrai admet un seuil commun. Appliquer à un seuil strict sur des coûts réels, traiter la famille vide et séparer famille fixe et famille croissante. Utiliser un énoncé local autonome. Ne pas reproduire la diagonale infinie déjà vérifiée.
+
+Théorème Lean pour ensemble fini arbitraire, application à une majoration stricte, domaine et seuil commun explicites.
+
+### EC-02 · Familles variables et seuils d'entrée
+
+Pour une suite de familles finies variables, étudier quand un majorant des seuils individuels permet de commuter les quantificateurs. Chercher un contre-exemple à la nécessité pour des seuils non minimaux.
+
+Condition suffisante formalisée et preuve ou contre-exemple exact pour la réciproque, avec hypothèses distinctes.
+
+Liens avec les missions EC-01.
+
+### EC-03 · Quantiles et coût moyen
+
+Dans un modèle de coût fini non négatif, établir une borne de moyenne à partir d'un quantile et d'une borne sur la contribution du complément. Distinguer masse de la queue et coût de la queue.
+
+Inégalité exacte Lean sur la décomposition et cas de masse nulle ou totale.
+
+Liens avec les missions EC-02.
+
+### EC-04 · Uniformité du contrôle des queues
+
+Étudier la convergence en moyenne de coûts bornés après troncature uniforme. Isoler la condition résiduelle sur le reste, conserver les quantificateurs sur la taille et la famille.
+
+Preuve sous hypothèses explicites ou contre-exemple minimal. Relever les limites du passage aux espaces infinis.
+
+Liens avec les missions EC-03.
+
+## Initiatives
+
+### EC-I1 · Tester la dépendance du rang à la famille
+
+Chercher un exemple fini variable qui échappe à chaque seuil proposé et préciser les quantificateurs.
+
+La finitude à chaque rang ne fournit pas un ensemble fixe.
+
+Liens avec les missions EC-02.
+
+### EC-I2 · Contrôler le cas des poids nuls
+
+Vérifier sur les événements de probabilité zéro les hypothèses du passage entre quantile et majoration uniforme.
+
+Maximum et maximum essentiel peuvent différer.
+
+Liens avec les missions EC-03.
+
+### EC-I3 · Séparer les ordres des limites
+
+Proposer un lemme de contrôle uniforme de la contribution résiduelle au-delà du seuil de troncature.
+
+La convergence ponctuelle seule ne suffit pas.
+
+Liens avec les missions EC-04.
