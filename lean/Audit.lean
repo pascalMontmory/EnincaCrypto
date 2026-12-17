@@ -53,3 +53,7 @@ import EnincaCrypto
 #print axioms EnincaCrypto.finite_cost_lt
 #print axioms EnincaCrypto.variable_threshold
 #print axioms EnincaCrypto.variable_threshold_not_necessary
+#print axioms EnincaCrypto.quantile_decomposition
+#print axioms EnincaCrypto.quantile_mean_bound
+#print axioms EnincaCrypto.quantile_fixed_mass_example
+#print axioms EnincaCrypto.uniform_truncation_iff

@@ -1,0 +1,122 @@
+\pdftrailerid{}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[french,english]{babel}
+\usepackage{lmodern,tgheros,amsmath,amssymb,microtype}
+\usepackage[margin=26mm,top=23mm,bottom=24mm,footskip=12mm]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{navy}{HTML}{183750}
+\definecolor{teal}{HTML}{006C65}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\newcommand{\bi}[2]{\ifdefined\FR #2\else #1\fi}
+\newcommand{\topic}[2]{\par\medskip{\sffamily\bfseries\large\color{navy}#1\quad #2\par}\smallskip}
+\newcommand{\labeltext}[1]{{\sffamily\bfseries\color{teal}#1}\enspace}
+\newcommand{\repo}{https://github.com/pascalMontmory/EnincaCrypto}
+\newcommand{\src}[1]{\href{\repo/blob/main/lean/EnincaCrypto/#1.lean}{\texttt{#1.lean}}}
+\newcommand{\banner}{\noindent{\small\sffamily\bfseries\color{teal}ENINCA CRYPTO\quad / \quad\bi{RESEARCH NOTE}{NOTE DE RECHERCHE}}\hfill
+{\small\sffamily\color{navy}v1\quad\bi{17 December 2026}{17 décembre 2026}}\par
+{\color{teal}\hrule height 0.8pt}\medskip}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\sffamily\color{teal}\href{\repo}{EnincaCrypto}\quad / \quad Lean 4.8.0}
+\fancyfoot[R]{\small\sffamily\color{navy}EC-01\enspace--\enspace EC-04 \quad / \quad \thepage}
+\linespread{1.12}\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\begin{document}
+\ifdefined\FR\selectlanguage{french}\fi
+\banner
+{\sffamily\bfseries\color{navy}\fontsize{22}{25}\selectfont
+\bi{Uniform thresholds and mean cost\\in finite families}{Seuils uniformes et coût moyen\\dans les familles finies}\par}
+\smallskip
+\bi{Research coordination}{Coordination scientifique} \quad Pascal Montmory \hfill Janus Research Lab\par
+\medskip
+\labeltext{\bi{Abstract}{Résumé}}
+\bi{A threshold may work for each input separately without controlling a changing family. Likewise, a fixed fraction of exceptional outcomes can carry an arbitrarily large mean cost. We formalize two counterexamples and give sufficient or equivalent conditions for uniform control. All four results concern abstract finite families.}
+{Un seuil valable pour chaque entrée peut échouer lorsque la famille change. De même, une proportion fixe de cas exceptionnels peut porter un coût moyen arbitrairement grand. Nous formalisons deux contre-exemples et donnons des conditions suffisantes ou équivalentes de contrôle uniforme. Les quatre volets portent sur des familles finies abstraites.}
+\topic{1}{\bi{A common threshold}{Un seuil commun}}
+\bi{Let $S$ be a fixed finite set and $P(i,n)$ a predicate indexed by $i\in S$ and $n\in\mathbb N$, including zero. The order of the quantifiers matters.}
+{Soit $S$ un ensemble fini fixé et $P(i,n)$ un prédicat indexé par $i\in S$ et $n\in\mathbb N$, zéro inclus. L’ordre des quantificateurs est essentiel.}
+\begin{equation}
+\bigl(\forall i\in S,\ \exists N_i,\ \forall n\ge N_i,\ P(i,n)\bigr)
+\implies
+\bigl(\exists N,\ \forall n\ge N,\ \forall i\in S,\ P(i,n)\bigr).
+\end{equation}
+\labeltext{\bi{Proof}{Preuve}}
+\bi{For nonempty $S$, take the maximum of the finitely many witnesses. For $S=\varnothing$, take $N=0$. Applied to $P(i,n)\iff C(i,n)<B(n)$, this argument requires no monotonicity of the costs.}
+{Si $S$ est non vide, prendre le maximum des témoins en nombre fini. Si $S=\varnothing$, prendre $N=0$. Pour $P(i,n)\iff C(i,n)<B(n)$, cet argument ne requiert aucune monotonie des coûts.}
+\hfill$\square$
+
+\labeltext{\bi{Example}{Exemple}}
+\bi{Two constraints $n\ge 2$ and $n\ge 7$ admit the common threshold $7$. Taking the first threshold alone fails at $n=2$. In general the witnesses need not be minimal.}
+{Les contraintes $n\ge 2$ et $n\ge 7$ admettent le seuil commun $7$. Le premier seuil seul échoue à $n=2$. En général, les témoins ne sont pas nécessairement minimaux.}
+
+\labeltext{EC-01}\src{FiniteThreshold}
+\topic{2}{\bi{What changes with the family?}{Que change une famille variable ?}}
+\bi{Now take finite sets $S_n$ and supplied thresholds $t_i\in\mathbb N$ such that $P(i,m)$ holds whenever $m\ge t_i$. With the empty supremum set to zero,}
+{Prenons des ensembles finis $S_n$ et des seuils fournis $t_i\in\mathbb N$ tels que $P(i,m)$ soit vraie dès que $m\ge t_i$. Avec la convention $\sup\varnothing=0$ dans $\mathbb N$,}
+\begin{equation}
+\left(\forall n\ge N,\ \sup_{i\in S_n} t_i\le n\right)
+\implies
+\left(\forall n\ge N,\ \forall i\in S_n,\ P(i,n)\right).
+\end{equation}
+\bi{Indeed, each active index satisfies $t_i\le n$. The converse fails for supplied thresholds. Take}
+{En effet, chaque indice présent satisfait $t_i\le n$. La réciproque échoue pour des seuils fournis. Prenons}
+\[
+S_n=\{n\},\qquad P(i,m)\iff i\le m,\qquad t_i=i+1.
+\]
+\bi{Then $P(n,n)$ holds at every rank but the supremum equals $n+1$. The minimal choice $t_i=i$ would pass this test.}
+{Alors $P(n,n)$ vaut à tout rang, mais le supremum vaut $n+1$. Le choix minimal $t_i=i$ satisferait le test.}
+
+\labeltext{EC-02}\src{VariableThreshold}
+
+\medskip\hrule\smallskip
+\labeltext{\bi{Reading (1) and (2) together}{Lecture croisée de (1) et (2)}}
+\bi{Freezing the family at rank $k$ gives a threshold $N(k)$ by (1). To use that guarantee at rank $k$ itself, one still needs $N(k)\le k$. This is precisely the comparison in (2) when $N(k)$ is the supremum of the supplied thresholds.}
+{Figer la famille au rang $k$ donne un seuil $N(k)$ par (1). Pour appliquer cette garantie au rang $k$ lui-même, il reste à vérifier $N(k)\le k$. C’est la comparaison de (2) lorsque $N(k)$ est le supremum des seuils fournis.}
+\newpage
+\banner
+\topic{3}{\bi{A quantile does not control the mean}{Un quantile ne contrôle pas la moyenne}}
+\bi{Let $S$ be finite, $w_i,c_i\ge0$ and $\sum_{i\in S}w_i=1$. At a real threshold $q$, distinguish the mean $\mu$, the tail mass $m$ and the tail contribution $R$.}
+{Soit $S$ fini, $w_i,c_i\ge0$ et $\sum_{i\in S}w_i=1$. Au seuil réel $q$, distinguons la moyenne $\mu$, la masse $m$ et la contribution $R$ de la queue.}
+\[
+\mu=\sum_{i\in S}w_ic_i,\qquad m=\sum_{c_i>q}w_i,\qquad R=\sum_{c_i>q}w_ic_i.
+\]
+\bi{If $m\le\delta$, $B\ge q$ and $R\le mB$, splitting the sum at $q$ yields}
+{Si $m\le\delta$, $B\ge q$ et $R\le mB$, la décomposition au seuil $q$ donne}
+\begin{equation}
+\mu\le (1-m)q+R\le q+m(B-q)\le q+\delta(B-q).
+\end{equation}
+\bi{No division by $m$ is needed. When $m=0$, all tail weights vanish. When $m=1$, the mean equals $R$.}
+{Aucune division par $m$ n’intervient. Si $m=0$, les poids de la queue sont tous nuls. Si $m=1$, la moyenne vaut $R$.}
+
+\labeltext{\bi{Counterexample}{Contre-exemple}}
+\bi{With equal weights, costs $0$ and $2t$ for $t>0$, and $q=0$, we have $m=1/2$ while $\mu=t$. Thus fixing the mass alone allows every positive mean.}
+{Avec des poids égaux, des coûts $0$ et $2t$ pour $t>0$ et $q=0$, on a $m=1/2$ et $\mu=t$. La masse seule laisse donc la moyenne prendre toute valeur positive.}
+
+\labeltext{\bi{Example}{Exemple}}
+\bi{If at most $5\%$ of the mass exceeds $10$ and the mean within that tail is at most $50$ whenever it is defined, (3) gives $\mu\le 10+0.05(50-10)=12$.}
+{Si au plus $5\,\%$ de la masse dépasse $10$ et que la moyenne sur cette queue est au plus $50$ lorsqu’elle est définie, (3) donne $\mu\le 10+0{,}05(50-10)=12$.}
+
+\labeltext{EC-03}\src{QuantileMean}
+\topic{4}{\bi{Uniform convergence by truncation}{Convergence uniforme par troncature}}
+\bi{For each $n$, let $a\in F_n$ index finite laws as above. Write $H_K$ for the contribution from $c_i\le K$ and $R_K$ for the remainder, so $\mu=H_K+R_K$. For $f\ge0$ define}
+{À chaque rang $n$, les indices $a\in F_n$ désignent des lois finies comme ci-dessus. Notons $H_K$ la contribution des $c_i\le K$ et $R_K$ le reste, de sorte que $\mu=H_K+R_K$. Pour $f\ge0$, posons}
+\[
+U(f)\iff \forall\varepsilon>0,\ \exists N,\ \forall n\ge N,\ \forall a\in F_n,\ f(n,a)<\varepsilon.
+\]
+\bi{Then $U(\mu)$ holds exactly when both conditions below hold.}
+{Alors $U(\mu)$ équivaut à la conjonction des deux conditions suivantes.}
+\begin{align}
+&\forall K>0,\ U(H_K),\\
+&\forall\varepsilon>0,\ \exists K>0,\ \exists N,\ \forall n\ge N,\ \forall a\in F_n,\ \forall L\ge K,\ R_L(n,a)<\varepsilon.
+\end{align}
+\labeltext{\bi{Proof}{Preuve}}
+\bi{Each part is bounded by the mean, proving necessity. Conversely, use (5) with $\varepsilon/2$ to choose $K,N_1$. With this fixed $K$, use (4) with $\varepsilon/2$ to obtain $N_2$. For every $n\ge\max(N_1,N_2)$, take $L=K$ and add the two strict bounds.}
+{Chaque partie est majorée par la moyenne, d’où la nécessité. Réciproquement, (5) pour $\varepsilon/2$ donne $K,N_1$. À ce $K$ fixé, (4) pour $\varepsilon/2$ donne $N_2$. Pour $n\ge\max(N_1,N_2)$, prendre $L=K$ et additionner les deux inégalités strictes.}
+\hfill$\square$
+
+\labeltext{EC-04}\src{UniformTruncation}
+\medskip\hrule\smallskip
+{\small\bi{AI-assisted research note. Internal review only. No novelty or algorithmic runtime claim. See the}{Note assistée par IA. Relecture interne uniquement. Aucune revendication de priorité ni de temps de calcul algorithmique. Voir le}
+\href{\repo/blob/main/preprints/uniform-thresholds-and-mean-cost/proof-guide.md}{\bi{proof guide}{guide des preuves}}
+\bi{and the}{et le} \href{\repo/blob/main/verification/latest.json}{\bi{verification report}{rapport de vérification}}.}
+\end{document}

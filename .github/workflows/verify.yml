@@ -17,6 +17,11 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - name: Check historical receipts and matching Lean sources
         run: python3 scripts/check_evidence.py
+      - name: Compare bilingual formulas, links and Lean catalogues
+        run: python3 preprints/check.py
+      - name: Check preprint files and Lean module hashes
+        working-directory: preprints/uniform-thresholds-and-mean-cost
+        run: sha256sum -c SHA256SUMS.txt
       - name: Prepare the pinned Lean and Mathlib environment
         uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee
         with:

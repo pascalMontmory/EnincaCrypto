@@ -1,0 +1,11 @@
+d900e4f33db429e9e52eae37832390f26d5a5c826f565c32520091af96f546ea  paper.pdf
+4483e44e24d14f8427ee3556a2f0e562110694bd130d08d6cafbb3c05bc89aea  paper.fr.pdf
+96cedefe80562d0143915f8013e82312b1d1fa0fbd50b78e8b895fca270494dd  latex/paper.fr.tex
+cd1d0768249e69d7803cf77743e39d327b3ea067fba3676cd0644caa38395e62  latex/paper.tex
+34f51ff9898f6591028c425386d2cdbd814b540c7964a1a99688af48072061ec  proof-guide.md
+5c507510bfd714540c03e0212a4d756dee267b1765f3f4ec964d5cc32ec4c674  build.sh
+974924159192bfa79e67fc8a0045f6f5e9f1025b8503a0bd4724d872ea65a7ed  CITATION.cff
+840af0820f92ae49fc2e110f4d9804c6a1f962a6a8a5ad5b22c2e45a4d55234f  ../../lean/EnincaCrypto/FiniteThreshold.lean
+90a3b352e84b33dbad14f0fa517ff19a71d9bb9dadd0be58362c9ed84a126536  ../../lean/EnincaCrypto/VariableThreshold.lean
+76dc860017bcc2dc1a87ed87d0ea56746d0ddc5a4a97db41739fda9e56ef9226  ../../lean/EnincaCrypto/QuantileMean.lean
+1e193db0519a986ee789fa821df726355b0ec445fc2231b9a15d9bfea3cc2176  ../../lean/EnincaCrypto/UniformTruncation.lean

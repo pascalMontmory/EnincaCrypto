@@ -115,6 +115,24 @@
         "EnincaCrypto.variable_threshold",
         "EnincaCrypto.variable_threshold_not_necessary"
       ]
+    },
+    {
+      "program_id": "enincacrypto",
+      "file": "lean/EnincaCrypto/QuantileMean.lean",
+      "study": "EC-03",
+      "declarations": [
+        "EnincaCrypto.quantile_decomposition",
+        "EnincaCrypto.quantile_mean_bound",
+        "EnincaCrypto.quantile_fixed_mass_example"
+      ]
+    },
+    {
+      "program_id": "enincacrypto",
+      "file": "lean/EnincaCrypto/UniformTruncation.lean",
+      "study": "EC-04",
+      "declarations": [
+        "EnincaCrypto.uniform_truncation_iff"
+      ]
     }
   ]
 }

@@ -1,0 +1,108 @@
+# Lean theorem catalogue
+
+[Français](CATALOGUE.md) · **English**
+
+## ArithmeticPacking (8)
+
+Exact Cooley-Tukey phase/sum factorization under $w^{ab}=1$, finite weighted convolution and carry identities, bounded residue uniqueness, and explicit real parameter inequalities. No complete FFT implementation, finite-field construction, contraction algorithm or ECDLP runtime bound.
+
+- [`ECDLPArithmetic.block_count_tradeoff`](../lean/ECDLP/ArithmeticPacking.lean#L99)
+- [`ECDLPArithmetic.bounded_residue_unique`](../lean/ECDLP/ArithmeticPacking.lean#L63)
+- [`ECDLPArithmetic.carry_telescope`](../lean/ECDLP/ArithmeticPacking.lean#L68)
+- [`ECDLPArithmetic.cooley_tukey_phase`](../lean/ECDLP/ArithmeticPacking.lean#L19)
+- [`ECDLPArithmetic.cooley_tukey_sum`](../lean/ECDLP/ArithmeticPacking.lean#L30)
+- [`ECDLPArithmetic.packing_parameter_ceiling`](../lean/ECDLP/ArithmeticPacking.lean#L93)
+- [`ECDLPArithmetic.product_as_weighted_convolution`](../lean/ECDLP/ArithmeticPacking.lean#L47)
+- [`ECDLPArithmetic.proposed_parameters`](../lean/ECDLP/ArithmeticPacking.lean#L86)
+
+## Obstructions (9)
+
+Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev identity; CM-orbit zero under $\beta^2+\beta+1=0$; finite parity-completion and locality obstructions, complement parity, and a Boolean prediction-pair identity. No elliptic-curve group formalization, cryptanalytic attack or speedup.
+
+- [`ECDLPCompression.cm_orbit_automatic_zero`](../lean/ECDLP/Obstructions.lean#L49)
+- [`ECDLPCompression.even_completion`](../lean/ECDLP/Obstructions.lean#L64)
+- [`ECDLPCompression.exponent_balance_attained`](../lean/ECDLP/Obstructions.lean#L30)
+- [`ECDLPCompression.exponent_balance_bound`](../lean/ECDLP/Obstructions.lean#L19)
+- [`ECDLPCompression.invariant_predictor_pair`](../lean/ECDLP/Obstructions.lean#L110)
+- [`ECDLPCompression.local_constraint_is_trivial`](../lean/ECDLP/Obstructions.lean#L80)
+- [`ECDLPCompression.negation_flips_parity`](../lean/ECDLP/Obstructions.lean#L105)
+- [`ECDLPCompression.semaev3_symmetric`](../lean/ECDLP/Obstructions.lean#L42)
+- [`ECDLPCompression.short_clause_not_implied`](../lean/ECDLP/Obstructions.lean#L95)
+
+## ExponentEnvelope (9)
+
+- [`ExponentEnvelope.gap`](../lean/ECDLP/ExponentEnvelope.lean#L12)
+- [`ExponentEnvelope.unique_min`](../lean/ECDLP/ExponentEnvelope.lean#L20)
+- [`ExponentEnvelope.sqrt12_min`](../lean/ECDLP/ExponentEnvelope.lean#L37)
+- [`ExponentEnvelope.improvement_iff`](../lean/ECDLP/ExponentEnvelope.lean#L43)
+- [`ExponentEnvelope.eventually_below_linear`](../lean/ECDLP/ExponentEnvelope.lean#L56)
+- [`ExponentEnvelope.crossing_min`](../lean/ECDLP/ExponentEnvelope.lean#L69)
+- [`ExponentEnvelope.eventual_exp_comparison`](../lean/ECDLP/ExponentEnvelope.lean#L88)
+- [`ExponentEnvelope.zero_counterexample`](../lean/ECDLP/ExponentEnvelope.lean#L92)
+- [`ExponentEnvelope.log_sum_rate`](../lean/ECDLP/ExponentEnvelope.lean#L98)
+
+## CostTransfer (11)
+
+[Cost transfer](TRANSFER.en.md)
+
+- [`CostTransfer.of_limit`](../lean/ECDLP/CostTransfer.lean#L17)
+- [`CostTransfer.dominated`](../lean/ECDLP/CostTransfer.lean#L22)
+- [`CostTransfer.product`](../lean/ECDLP/CostTransfer.lean#L28)
+- [`CostTransfer.sum`](../lean/ECDLP/CostTransfer.lean#L38)
+- [`CostTransfer.constant`](../lean/ECDLP/CostTransfer.lean#L62)
+- [`CostTransfer.ceil_bound`](../lean/ECDLP/CostTransfer.lean#L66)
+- [`CostTransfer.trace_bound`](../lean/ECDLP/CostTransfer.lean#L72)
+- [`CostTransfer.exp_rate`](../lean/ECDLP/CostTransfer.lean#L84)
+- [`CostTransfer.strict_majorant`](../lean/ECDLP/CostTransfer.lean#L90)
+- [`CostTransfer.same_rate_iff`](../lean/ECDLP/CostTransfer.lean#L101)
+- [`CostTransfer.missing_overhead`](../lean/ECDLP/CostTransfer.lean#L119)
+
+## MeanWorst (7)
+
+[Mean and worst case](MEAN-WORST.en.md)
+
+- [`MeanWorst.mean_le_cap`](../lean/ECDLP/MeanWorst.lean#L14)
+- [`MeanWorst.event_bound`](../lean/ECDLP/MeanWorst.lean#L21)
+- [`MeanWorst.uniform_factor_iff`](../lean/ECDLP/MeanWorst.lean#L29)
+- [`MeanWorst.peak_rate`](../lean/ECDLP/MeanWorst.lean#L48)
+- [`MeanWorst.rare_pair`](../lean/ECDLP/MeanWorst.lean#L68)
+- [`MeanWorst.separation`](../lean/ECDLP/MeanWorst.lean#L87)
+- [`MeanWorst.tail_decay`](../lean/ECDLP/MeanWorst.lean#L104)
+
+## Uniformity (4)
+
+[Uniformity](../README.en.md#uniformity)
+
+- [`EnincaCrypto.uniform_selection`](../lean/EnincaCrypto/Uniformity.lean#L10)
+- [`EnincaCrypto.uniform_iff_selections`](../lean/EnincaCrypto/Uniformity.lean#L18)
+- [`EnincaCrypto.fixed_input`](../lean/EnincaCrypto/Uniformity.lean#L35)
+- [`EnincaCrypto.moving_input`](../lean/EnincaCrypto/Uniformity.lean#L43)
+
+## EC-01 · FiniteThreshold
+
+[Common threshold](programs/enincacrypto/EC-01.en.md)
+
+- [`EnincaCrypto.empty_threshold_zero`](../lean/EnincaCrypto/FiniteThreshold.lean#L12)
+- [`EnincaCrypto.finite_common_threshold`](../lean/EnincaCrypto/FiniteThreshold.lean#L18)
+- [`EnincaCrypto.finite_cost_lt`](../lean/EnincaCrypto/FiniteThreshold.lean#L26)
+
+## EC-02 · VariableThreshold
+
+[Varying families](programs/enincacrypto/EC-02.en.md)
+
+- [`EnincaCrypto.variable_threshold`](../lean/EnincaCrypto/VariableThreshold.lean#L10)
+- [`EnincaCrypto.variable_threshold_not_necessary`](../lean/EnincaCrypto/VariableThreshold.lean#L21)
+
+## EC-03 · QuantileMean
+
+[Quantiles and mean cost](programs/enincacrypto/EC-03.en.md)
+
+- [`EnincaCrypto.quantile_decomposition`](../lean/EnincaCrypto/QuantileMean.lean#L14)
+- [`EnincaCrypto.quantile_mean_bound`](../lean/EnincaCrypto/QuantileMean.lean#L50)
+- [`EnincaCrypto.quantile_fixed_mass_example`](../lean/EnincaCrypto/QuantileMean.lean#L66)
+
+## EC-04 · UniformTruncation
+
+[Uniform truncation criterion](programs/enincacrypto/EC-04.en.md)
+
+- [`EnincaCrypto.uniform_truncation_iff`](../lean/EnincaCrypto/UniformTruncation.lean#L11)

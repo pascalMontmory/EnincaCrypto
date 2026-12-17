@@ -2,3 +2,5 @@ import ECDLP
 import EnincaCrypto.Uniformity
 import EnincaCrypto.FiniteThreshold
 import EnincaCrypto.VariableThreshold
+import EnincaCrypto.QuantileMean
+import EnincaCrypto.UniformTruncation

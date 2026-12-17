@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+message: "Cite the research note using preferred-citation and identify the revision used."
+title: "EnincaCrypto — EC-01 to EC-04 formalization"
+authors:
+  - family-names: Montmory
+    given-names: Pascal
+repository-code: "https://github.com/pascalMontmory/EnincaCrypto"
+preferred-citation:
+  type: report
+  title: "Uniform thresholds and mean cost in finite families"
+  authors:
+    - family-names: Montmory
+      given-names: Pascal
+  year: 2026
+  version: "1"
+  url: "https://github.com/pascalMontmory/EnincaCrypto/tree/main/preprints/uniform-thresholds-and-mean-cost"

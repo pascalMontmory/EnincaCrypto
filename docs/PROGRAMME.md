@@ -1,6 +1,8 @@
 # Programme de recherche
 
-EC-01 et EC-02 ont été vérifiées en Lean. EC-03 et EC-04 restent des objectifs. Les initiatives proposent des tests complémentaires.
+**Français** · [English](PROGRAMME.en.md)
+
+EC-01 à EC-04 ont été vérifiées en Lean. Le [guide des preuves](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) relie les neuf théorèmes aux énoncés de la note. Les initiatives proposent des tests complémentaires.
 
 ## Missions
 
@@ -24,6 +26,8 @@ Liens avec les missions EC-01.
 
 ### EC-03 · Quantiles et coût moyen
 
+[Décomposition, borne et contre-exemple](programs/enincacrypto/EC-03.md)
+
 Dans un modèle de coût fini non négatif, établir une borne de moyenne à partir d'un quantile et d'une borne sur la contribution du complément. Distinguer masse de la queue et coût de la queue.
 
 Inégalité exacte Lean sur la décomposition et cas de masse nulle ou totale.
@@ -31,6 +35,8 @@ Inégalité exacte Lean sur la décomposition et cas de masse nulle ou totale.
 Liens avec les missions EC-02.
 
 ### EC-04 · Uniformité du contrôle des queues
+
+[Critère de troncature uniforme](programs/enincacrypto/EC-04.md)
 
 Étudier la convergence en moyenne de coûts bornés après troncature uniforme. Isoler la condition résiduelle sur le reste, conserver les quantificateurs sur la taille et la famille.
 

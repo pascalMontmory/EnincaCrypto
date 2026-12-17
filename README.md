@@ -1,10 +1,38 @@
 # EnincaCrypto
 
+**Français · [English](README.en.md)**
+
+## [Seuils uniformes et coût moyen dans les familles finies](preprints/uniform-thresholds-and-mean-cost/)
+
+[PDF français](preprints/uniform-thresholds-and-mean-cost/paper.fr.pdf) · [English PDF](preprints/uniform-thresholds-and-mean-cost/paper.pdf) · [Guide des 9 preuves](preprints/uniform-thresholds-and-mean-cost/proof-guide.md) · [Prépublications](preprints/)
+
 **Quand une estimation du coût pour chaque entrée vaut-elle pour toutes les entrées à la fois ?** Ce dépôt étudie la question en Lean 4, à partir de modèles mathématiques de coût issus des discussions sur le logarithme discret elliptique.
 
-[53 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
+[57 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
 
 [Chronologie et reçus / Evidence timeline](evidence/README.md) · 17 théorèmes horodatés via Bitcoin le 12 décembre 2026, inclus dans les 44 enregistrés via Securaw le 16 décembre.
+
+## Que dit un quantile sur la moyenne ?
+
+Avec deux issues équiprobables de coûts $0$ et $2t$, la moitié des coûts dépasse zéro pour tout $t>0$. Pourtant la moyenne vaut $t$, qui peut être arbitrairement grand.
+
+[EC-03](docs/programs/enincacrypto/EC-03.md) montre comment contrôler la moyenne $\mu$. Au-dessus d’un seuil $q$, supposons que la masse $m$ soit au plus $\delta$ et que la contribution $R$ de ces issues soit au plus $mB$, avec $B\ge q$. Alors
+
+$$
+\mu\le (1-m)q+R\le q+\delta(B-q).
+$$
+
+## Quand les moyennes convergent-elles uniformément vers zéro ?
+
+[EC-04](docs/programs/enincacrypto/EC-04.md) sépare les coûts inférieurs ou égaux à une coupure $K$ et ceux qui la dépassent.
+
+$$
+\mu=H_K+R_K,\qquad
+H_K=\sum_{c_i\le K} w_ic_i,\qquad
+R_K=\sum_{c_i>K} w_ic_i.
+$$
+
+La moyenne converge uniformément vers zéro exactement lorsque la partie tronquée converge uniformément vers zéro à chaque coupure fixe positive et que le reste devient uniformément petit pour toutes les coupures assez grandes.
 
 ## Quand la famille change avec le rang
 

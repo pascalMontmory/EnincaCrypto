@@ -1,5 +1,6 @@
 # Du coût facturé au coût observé
 
+**Français** · [English](TRANSFER.en.md)\n
 **Question.** Quand une majoration du coût arithmétique reste-t-elle valable
 pour le nombre de pas d'une machine ? Nous donnons des conditions suffisantes
 et isolons les obligations qui restent à vérifier pour chaque implémentation.

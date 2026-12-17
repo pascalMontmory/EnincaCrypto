@@ -1,4 +1,8 @@
-# Contrôle de la première version
+# Historique des vérifications
+
+**Français** · [English](REVUE.en.md)
+
+## Contrôle de la première version
 
 Deux relectures distinctes assistées par IA ont porté sur la même version compilée. La première a contrôlé la portée du choix classique et la différence entre une entrée fixe et une sélection variable. La seconde a rapproché les 16 entrées du rapport, les huit modules recompilés et les 48 résultats de l'audit. Les seules dépendances axiomatiques signalées sont propext, Classical.choice et Quot.sound. Ces contrôles internes ne constituent pas une évaluation indépendante par des pairs humains.
 
@@ -24,4 +28,18 @@ Chaque mission a reçu deux avis internes favorables après compilation, sur la 
 
 EC-01 applique le lemme de Mathlib sur les familles finies de propriétés finalement vraies. EC-02 fournit une implication et réfute sa réciproque pour des seuils choisis. Le contre-exemple ne montre aucune erreur dans une publication externe.
 
-Le [rapport de compilation actuel](../verification/latest.json) couvre les 53 théorèmes. Le manifeste historique de 44 théorèmes ne couvre aucun des cinq nouveaux résultats.
+Le [rapport des 53 théorèmes](https://github.com/pascalMontmory/EnincaCrypto/blob/02c3e50cb130369ee91f84180a76743a910d1bbb/verification/latest.json) inclut les cinq résultats. Le manifeste historique de 44 théorèmes ne couvre aucun des cinq nouveaux résultats.
+
+## EC-03 du 17 décembre 2026
+
+Le module [QuantileMean](../lean/EnincaCrypto/QuantileMean.lean) contient trois résultats sur les distributions finies. Il a reçu deux avis internes favorables après compilation. Le contrôle porte sur les hypothèses de normalisation et de positivité, les masses zéro et un, et la distinction entre la masse d’un événement et sa contribution au coût moyen.
+
+Empreinte SHA-256 du module reproduit à l’identique `76dc860017bcc2dc1a87ed87d0ea56746d0ddc5a4a97db41739fda9e56ef9226`. L’horodatage historique ne couvre pas EC-03.
+
+## EC-04 du 17 décembre 2026
+
+Le module [UniformTruncation](../lean/EnincaCrypto/UniformTruncation.lean) a reçu deux avis internes favorables sur la même version compilée. Ils portent sur la démonstration de l’équivalence et sur la fidélité des hypothèses et des quantificateurs. La coupure et le rang du contrôle du reste sont communs à toutes les lois concernées.
+
+Empreinte SHA-256 du module `1e193db0519a986ee789fa821df726355b0ec445fc2231b9a15d9bfea3cc2176`.
+
+Le [rapport de vérification](../verification/latest.json) couvre les 57 théorèmes du dépôt. Le [guide bilingue](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) relie les neuf résultats EC-01 à EC-04 aux sources Lean. Les avis internes concernent les résultats mathématiques et ne constituent pas une évaluation externe des deux PDF. Les empreintes de la note permettent un contrôle d’intégrité local, sans nouvel horodatage.

@@ -1,8 +1,10 @@
 # Catalogue des théorèmes Lean
 
+**Français** · [English](CATALOGUE.en.md)
+
 ## ArithmeticPacking (8)
 
-Exact Cooley-Tukey phase/sum factorization under $w^{ab}=1$, finite weighted convolution and carry identities, bounded residue uniqueness, and explicit real parameter inequalities. No complete FFT implementation, finite-field construction, contraction algorithm or ECDLP runtime bound.
+Factorisation de la phase et de la somme de Cooley–Tukey sous $w^{ab}=1$, convolution pondérée finie, identités de retenue, unicité des résidus bornés et inégalités sur des paramètres réels. Aucune implémentation complète de FFT, construction de corps fini, procédure de contraction ni borne de temps pour le logarithme discret elliptique.
 
 - [`ECDLPArithmetic.block_count_tradeoff`](../lean/ECDLP/ArithmeticPacking.lean#L99)
 - [`ECDLPArithmetic.bounded_residue_unique`](../lean/ECDLP/ArithmeticPacking.lean#L63)
@@ -15,7 +17,7 @@ Exact Cooley-Tukey phase/sum factorization under $w^{ab}=1$, finite weighted con
 
 ## Obstructions (9)
 
-Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev identity; CM-orbit zero under $\beta^2+\beta+1=0$; finite parity-completion and locality obstructions, complement parity, and a Boolean prediction-pair identity. No elliptic-curve group formalization, cryptanalytic attack or speedup.
+Inégalité sur les exposants pour $b\ge 0$ et $m,t>0$, identité polynomiale de Semaev, annulation sur une orbite de multiplication complexe pour $\beta^2+\beta+1=0$, contraintes de parité et de localité, parité du complément et identité de prédiction booléenne. Aucun groupe de courbe elliptique formalisé, aucune attaque ni accélération démontrée.
 
 - [`ECDLPCompression.cm_orbit_automatic_zero`](../lean/ECDLP/Obstructions.lean#L49)
 - [`ECDLPCompression.even_completion`](../lean/ECDLP/Obstructions.lean#L64)
@@ -90,3 +92,17 @@ Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev i
 
 - [`EnincaCrypto.variable_threshold`](../lean/EnincaCrypto/VariableThreshold.lean#L10)
 - [`EnincaCrypto.variable_threshold_not_necessary`](../lean/EnincaCrypto/VariableThreshold.lean#L21)
+
+## EC-03 · QuantileMean
+
+[Quantiles et coût moyen](programs/enincacrypto/EC-03.md)
+
+- [`EnincaCrypto.quantile_decomposition`](../lean/EnincaCrypto/QuantileMean.lean#L14)
+- [`EnincaCrypto.quantile_mean_bound`](../lean/EnincaCrypto/QuantileMean.lean#L50)
+- [`EnincaCrypto.quantile_fixed_mass_example`](../lean/EnincaCrypto/QuantileMean.lean#L66)
+
+## EC-04 · UniformTruncation
+
+[Critère uniforme de troncature](programs/enincacrypto/EC-04.md)
+
+- [`EnincaCrypto.uniform_truncation_iff`](../lean/EnincaCrypto/UniformTruncation.lean#L11)
