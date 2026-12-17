@@ -1,6 +1,7 @@
 # Une borne en espérance contrôle-t-elle le pire cas ?
 
-**Français** · [English](MEAN-WORST.en.md)\n
+**Français** · [English](MEAN-WORST.en.md)
+
 **Sans contrôle de la masse des issues maximales, la moyenne seule ne suffit pas.**
 Deux issues de probabilités strictement positives suffisent à le montrer.
 Une garantie sur la probabilité des événements coûteux permet néanmoins
