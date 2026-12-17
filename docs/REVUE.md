@@ -5,8 +5,21 @@ Deux relectures distinctes assistées par IA ont porté sur la même version com
 | Fichier examiné | SHA-256 |
 | --- | --- |
 | [Uniformity.lean](../lean/EnincaCrypto/Uniformity.lean) | 1081e00f6d49a0745b45ecbd0856a4ecde6a955fc7d2c2a5cae2987952ffd48c |
-| [Rapport initial](../verification/latest.json) | 63b074d19d0b2e9fea1c1d4d2cd9117d5cfaa57d80e23ad418bdcfc1a99532ad |
+| [Rapport initial](https://github.com/pascalMontmory/EnincaCrypto/blob/de061302f6e295d9ee3820aa52ba75cc2c8fc838/verification/latest.json) | 63b074d19d0b2e9fea1c1d4d2cd9117d5cfaa57d80e23ad418bdcfc1a99532ad |
 
 Le [manifeste historique](../evidence/manifest.json) et les reçus OpenTimestamps conservés dans le même dossier concernent le lot antérieur de 44 théorèmes. Les quatre résultats d'uniformité sont hors de ce périmètre. Un reçu en attente ne prouve aucune inclusion dans un bloc Bitcoin. L'horodatage documente l'existence des données et la compilation contrôle les énoncés.
 
 Pour chaque extension, consigner les hypothèses, les cas limites et les sources, compiler le candidat, contrôler les axiomes puis refaire les deux lectures sur ces mêmes fichiers. Toute modification d'une preuve appelle une nouvelle vérification.
+
+## EC-01 et EC-02 du 17 décembre 2026
+
+Chaque mission a reçu deux avis internes favorables après compilation, sur la validité mathématique et la fidélité des hypothèses. Les deux fichiers Lean sont reproduits à l’identique. Les textes explicatifs ont été adaptés pour la lecture publique.
+
+| Module | Théorèmes | SHA-256 du fichier Lean |
+| --- | ---: | --- |
+| [FiniteThreshold](../lean/EnincaCrypto/FiniteThreshold.lean) | 3 | `840af0820f92ae49fc2e110f4d9804c6a1f962a6a8a5ad5b22c2e45a4d55234f` |
+| [VariableThreshold](../lean/EnincaCrypto/VariableThreshold.lean) | 2 | `90a3b352e84b33dbad14f0fa517ff19a71d9bb9dadd0be58362c9ed84a126536` |
+
+EC-01 applique le lemme de Mathlib sur les familles finies de propriétés finalement vraies. EC-02 fournit une implication et réfute sa réciproque pour des seuils choisis. Le contre-exemple ne montre aucune erreur dans une publication externe.
+
+Le [rapport de compilation actuel](../verification/latest.json) couvre les 53 théorèmes. Le manifeste historique de 44 théorèmes ne couvre aucun des cinq nouveaux résultats.

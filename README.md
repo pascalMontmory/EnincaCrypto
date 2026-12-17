@@ -2,7 +2,15 @@
 
 **Quand une estimation du coût pour chaque entrée vaut-elle pour toutes les entrées à la fois ?** Ce dépôt étudie la question en Lean 4, à partir de modèles mathématiques de coût issus des discussions sur le logarithme discret elliptique.
 
-[48 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
+[53 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
+
+## Quand la famille change avec le rang
+
+Pour une [famille finie fixée](docs/programs/enincacrypto/EC-01.md), si chaque propriété devient vraie à partir de son propre seuil, un même seuil convient à toute la famille. Par exemple, pour deux seuils 2 et 7, le rang 7 suffit.
+
+Pour une [famille variable](docs/programs/enincacrypto/EC-02.md), il faut comparer les seuils au rang où l’on examine la famille. Si à partir d’un certain rang tous les seuils des indices présents sont au plus égaux au rang courant, la propriété vaut simultanément pour ces indices.
+
+**Une borne trop prudente peut faire échouer ce test alors que la propriété est vraie.** Au rang n, prenons uniquement l’indice n. La propriété associée à i est « le rang est au moins i ». Elle vaut à chaque rang pour l’indice présent. Pourtant, en choisissant le seuil valide i + 1, le test échoue à chaque rang. Ce contre-exemple concerne les seuils fournis. Il laisse ouverte la question générale des seuils minimaux.
 
 ## Résultat sur les seuils communs
 

@@ -48,3 +48,8 @@ import EnincaCrypto
 #print axioms EnincaCrypto.uniform_iff_selections
 #print axioms EnincaCrypto.fixed_input
 #print axioms EnincaCrypto.moving_input
+#print axioms EnincaCrypto.empty_threshold_zero
+#print axioms EnincaCrypto.finite_common_threshold
+#print axioms EnincaCrypto.finite_cost_lt
+#print axioms EnincaCrypto.variable_threshold
+#print axioms EnincaCrypto.variable_threshold_not_necessary

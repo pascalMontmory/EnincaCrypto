@@ -1,16 +1,20 @@
 # Programme de recherche
 
-Les missions sont des objectifs à vérifier. Les initiatives proposent des tests complémentaires.
+EC-01 et EC-02 ont été vérifiées en Lean. EC-03 et EC-04 restent des objectifs. Les initiatives proposent des tests complémentaires.
 
 ## Missions
 
 ### EC-01 · Uniformité sur une famille finie
+
+[Trois théorèmes et leurs hypothèses](programs/enincacrypto/EC-01.md)
 
 Sur une famille finie de prédicats P i n, établir dans Lean que chaque prédicat finalement vrai admet un seuil commun. Appliquer à un seuil strict sur des coûts réels, traiter la famille vide et séparer famille fixe et famille croissante. Utiliser un énoncé local autonome. Ne pas reproduire la diagonale infinie déjà vérifiée.
 
 Théorème Lean pour ensemble fini arbitraire, application à une majoration stricte, domaine et seuil commun explicites.
 
 ### EC-02 · Familles variables et seuils d'entrée
+
+[Condition suffisante et contre-exemple](programs/enincacrypto/EC-02.md)
 
 Pour une suite de familles finies variables, étudier quand un majorant des seuils individuels permet de commuter les quantificateurs. Chercher un contre-exemple à la nécessité pour des seuils non minimaux.
 

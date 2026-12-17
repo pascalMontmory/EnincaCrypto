@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-16T23:40:06.157606+00:00",
+  "started_at": "2026-12-17T02:51:19.525341+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,25 +35,27 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "cea82b9178756682670422953ffae21c03316fdbb6cfed9e08a691a50ff7e55f",
+    "lean/Audit.lean": "7d6370c32f87a4758a119a67d2762d5500f4779d088c1798b0d8cdfbfac2f101",
     "lean/ECDLP.lean": "856d405ae941616dd2c76b87ea6a0e1ebfc1cd508d73a084c259856657f62b11",
-    "lean/EnincaCrypto.lean": "5fe52ec51c8a189c44e28f7164671fd3c7c766759896ce1465ce3dddaa13de10",
+    "lean/EnincaCrypto.lean": "ba67de422e7cde7fe9953570640ea988c40b85ee6356d37a1349a9207aa80900",
     "lean/lakefile.lean": "7e762f57fa02a4444e648e8bf2833b80c07e146d82c60cef8da193ffb576ed42",
     "lean/ECDLP/ArithmeticPacking.lean": "8da1fffe4057ef10cf4d446d4ce8a62933d3a048a95d3ec09e448455d0f3dc0e",
     "lean/ECDLP/CostTransfer.lean": "99c0cd0ac6667f50bff0f0619e857ecb4a3c4ebf9110f565cd94375d3c0b9050",
     "lean/ECDLP/ExponentEnvelope.lean": "4bbd25bffd97d63147b80a6a9a9cfbc4b39bcffed84dd74520a2ec6d103934b5",
     "lean/ECDLP/MeanWorst.lean": "f467496ac9c90e0ac5e74ce1efb0cf10dc3f91c5f0f8e7c0d71e4026b74c0cd7",
     "lean/ECDLP/Obstructions.lean": "43b7c2f6e730cb542722a64663d5a144d7e65aaabf420fb7866e0468366bbcb3",
+    "lean/EnincaCrypto/FiniteThreshold.lean": "840af0820f92ae49fc2e110f4d9804c6a1f962a6a8a5ad5b22c2e45a4d55234f",
     "lean/EnincaCrypto/Uniformity.lean": "1081e00f6d49a0745b45ecbd0856a4ecde6a955fc7d2c2a5cae2987952ffd48c",
+    "lean/EnincaCrypto/VariableThreshold.lean": "90a3b352e84b33dbad14f0fa517ff19a71d9bb9dadd0be58362c9ed84a126536",
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "c262a147fab86c1fbd451983cba801fb3c949303a97025499493ce519997596b",
     "lean/programs.json": "62f4563fae483783f81a4778004f08e9f776401b891ebf2929970eeedac26ee5",
-    "lean/declarations.json": "93d467056f5ce021c7445567753399441444a975cec5a82f0cb4666df561dd1d",
+    "lean/declarations.json": "50e64b595d439a2b3948141b0c6cbec9abb1e15c96da68e9aa6baab8aba8d34a",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 48,
-  "module_count": 8,
+  "theorem_count": 53,
+  "module_count": 10,
   "compiled_modules": [
     "ECDLP/ArithmeticPacking",
     "ECDLP/Obstructions",
@@ -62,6 +64,8 @@
     "ECDLP/MeanWorst",
     "ECDLP",
     "EnincaCrypto/Uniformity",
+    "EnincaCrypto/FiniteThreshold",
+    "EnincaCrypto/VariableThreshold",
     "EnincaCrypto"
   ],
   "command": "python3 scripts/verify.py",
@@ -294,6 +298,28 @@
       "Classical.choice",
       "Quot.sound"
     ],
+    "EnincaCrypto.empty_threshold_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaCrypto.finite_common_threshold": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.finite_cost_lt": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.variable_threshold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "EnincaCrypto.variable_threshold_not_necessary": [
+      "propext",
+      "Quot.sound"
+    ],
     "ECDLPArithmetic.bounded_residue_unique": []
   },
   "object_sha256": {
@@ -304,7 +330,9 @@
     "ECDLP/MeanWorst": "cf44f5db858d883ac2883731bbab0faf96f8b22434900f57eeca671ef2e13b49",
     "ECDLP": "85b8e969821db629369eb246e4a14ddba8a8830c847fa7ee34a7a6ac95352598",
     "EnincaCrypto/Uniformity": "11b89bb861cd712c1cb950f637c7b3094f18a40dd94246925f63d9d046c51a7b",
-    "EnincaCrypto": "e50ca42f4556cb9bbf6d28ad58f8d663c4516b76fc260614575016126412b32c"
+    "EnincaCrypto/FiniteThreshold": "391b59a5168e7162e449995b1966764dbd0c6cfc8a3f72dea56e55c76337ab95",
+    "EnincaCrypto/VariableThreshold": "5e2152f1c09c5451ef4a4c9de3f4df487aa881b4a16968d63b60bcf8e403c746",
+    "EnincaCrypto": "262f5e28e9e2327cb28c4b63b4e7f0881bb7d0c2afbe0609f8d62982b2b49ab5"
   },
-  "finished_at": "2026-12-16T23:41:04.858912+00:00"
+  "finished_at": "2026-12-17T02:52:10.296802+00:00"
 }

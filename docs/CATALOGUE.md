@@ -77,3 +77,14 @@ Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identit
 - [`EnincaCrypto.uniform_iff_selections`](../lean/EnincaCrypto/Uniformity.lean#L18)
 - [`EnincaCrypto.fixed_input`](../lean/EnincaCrypto/Uniformity.lean#L35)
 - [`EnincaCrypto.moving_input`](../lean/EnincaCrypto/Uniformity.lean#L43)
+
+## EC-01 · FiniteThreshold
+
+- [`EnincaCrypto.empty_threshold_zero`](../lean/EnincaCrypto/FiniteThreshold.lean#L12)
+- [`EnincaCrypto.finite_common_threshold`](../lean/EnincaCrypto/FiniteThreshold.lean#L18)
+- [`EnincaCrypto.finite_cost_lt`](../lean/EnincaCrypto/FiniteThreshold.lean#L26)
+
+## EC-02 · VariableThreshold
+
+- [`EnincaCrypto.variable_threshold`](../lean/EnincaCrypto/VariableThreshold.lean#L10)
+- [`EnincaCrypto.variable_threshold_not_necessary`](../lean/EnincaCrypto/VariableThreshold.lean#L21)

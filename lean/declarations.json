@@ -96,6 +96,25 @@
         "EnincaCrypto.fixed_input",
         "EnincaCrypto.moving_input"
       ]
+    },
+    {
+      "program_id": "enincacrypto",
+      "file": "lean/EnincaCrypto/FiniteThreshold.lean",
+      "study": "EC-01",
+      "declarations": [
+        "EnincaCrypto.empty_threshold_zero",
+        "EnincaCrypto.finite_common_threshold",
+        "EnincaCrypto.finite_cost_lt"
+      ]
+    },
+    {
+      "program_id": "enincacrypto",
+      "file": "lean/EnincaCrypto/VariableThreshold.lean",
+      "study": "EC-02",
+      "declarations": [
+        "EnincaCrypto.variable_threshold",
+        "EnincaCrypto.variable_threshold_not_necessary"
+      ]
     }
   ]
 }
