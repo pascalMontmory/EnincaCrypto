@@ -1,4 +1,7 @@
 \pdftrailerid{}
+\pdfsuppressptexinfo=15
+\pdfinfoomitdate=1
+\pdfinfo{/Producer (EnincaCrypto) /Title (EC-05) /Author (Pascal Montmory)}
 \documentclass[11pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -29,5 +32,7 @@ Pour $0<d\leq1$ et $M>0$, prenons\par
 \[p=(1-d,d),\qquad q=(1,0),\qquad c=(0,\sqrt{M/d}).\]\par
 Alors $\delta=d$, $V_p=M$, $V_q=0$ et la différence atteint $\sqrt{Md}$. La constante est donc optimale pour chaque $d$.\par
 Si seul $V_p$ est contrôlé, prenons $p=(1,0)$, $q=(1-d,d)$ et $c=(0,t/d)$ avec $t>0$. Alors $V_p=0$ tandis que $|\mu_p-\mu_q|=t$ est arbitraire à variation totale fixée.\par
+\medskip{\sffamily\bfseries\large\color{blue} Conséquence uniforme\par}\par
+Pour une famille de couples de lois, supposons que $M$ soit commun à tous les indices. Si $\delta$ tend uniformément vers zéro, la différence des moyennes aussi. Pour $M>0$, il suffit de demander $\delta<\varepsilon^2/M$ pour que cette différence soit strictement inférieure à $\varepsilon>0$ en valeur absolue.\par
 \vfill{\color{green}\hrule}\smallskip{\small\sffamily Preuve analytique. La formalisation Lean reste à faire. Aucune priorité scientifique ni garantie de sécurité de Bitcoin revendiquée.}\par
 \end{document}
