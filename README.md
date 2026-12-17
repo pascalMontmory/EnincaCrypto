@@ -2,6 +2,8 @@
 
 **Français · [English](README.en.md)**
 
+Le programme étudie les fondements mathématiques et la sécurité à long terme de Bitcoin. Lire le [référentiel Bitcoin](docs/BITCOIN.md) et la [note analytique EC-05](docs/programs/enincacrypto/EC-05.md) sur la variation totale. Sa formalisation Lean reste à faire.
+
 ## [Seuils uniformes et coût moyen dans les familles finies](preprints/uniform-thresholds-and-mean-cost/)
 
 [PDF français](preprints/uniform-thresholds-and-mean-cost/paper.fr.pdf) · [English PDF](preprints/uniform-thresholds-and-mean-cost/paper.pdf) · [Guide des 9 preuves](preprints/uniform-thresholds-and-mean-cost/proof-guide.md) · [Prépublications](preprints/)

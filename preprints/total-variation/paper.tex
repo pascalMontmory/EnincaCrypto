@@ -1,0 +1,33 @@
+\pdftrailerid{}
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,tgheros,amsmath,amssymb,microtype,xcolor}
+\usepackage[margin=23mm]{geometry}
+\definecolor{blue}{HTML}{143650}
+\definecolor{green}{HTML}{006C65}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+{\sffamily\bfseries\color{green} ENINCA CRYPTO \quad / \quad EC-05 \hfill English \quad 2026-12-17}
+{\color{green}\hrule height 1pt}\vspace{10pt}
+{\sffamily\bfseries\LARGE\color{blue} Total variation and stability of mean cost\par}
+{\sffamily Janus Research Lab \quad / \quad Pascal Montmory}\par
+Moving very little probability mass can change a mean substantially. On a finite set, what control on the cost rules this out?\par
+\medskip{\sffamily\bfseries\large\color{blue} Two distributions and a common cost\par}\par
+Let $p,q$ be probability distributions on a finite set $S$, with the same cost $c_i\geq 0$ for each outcome. Zero weights are allowed. For $u\in\{p,q\}$, write\par
+\[\mu_u=\sum_{i\in S}u_i c_i,\qquad V_u=\sum_{i\in S}u_i c_i^2,\qquad \delta=\tfrac12\sum_{i\in S}|p_i-q_i|.\]\par
+If $V_p,V_q\leq M$, total variation $\delta$ controls the difference of the means with sharp constant one.\par
+\[\boxed{|\mu_p-\mu_q|\leq\sqrt{M\delta}}\]\par
+\medskip{\sffamily\bfseries\large\color{blue} Proof by separating the excess masses\par}\par
+Put $r_i=\max(p_i-q_i,0)$ and $s_i=\max(q_i-p_i,0)$. Both sums equal $\delta$ by normalization. For $A=\sum_i r_i c_i$ and $B=\sum_i s_i c_i$, Cauchy–Schwarz gives\par
+\[A^2\leq\delta\sum_i r_i c_i^2\leq\delta V_p,\qquad B^2\leq\delta\sum_i s_i c_i^2\leq\delta V_q.\]\par
+Since $A,B\geq0$, we have $|\mu_p-\mu_q|=|A-B|\leq\max(A,B)$. This also covers $\delta=0$ and $M=0$ without division.\par
+\medskip{\sffamily\bfseries\large\color{blue} Two outcomes suffice\par}\par
+For $0<d\leq1$ and $M>0$, take\par
+\[p=(1-d,d),\qquad q=(1,0),\qquad c=(0,\sqrt{M/d}).\]\par
+Then $\delta=d$, $V_p=M$, $V_q=0$ and the difference attains $\sqrt{Md}$. Hence the constant is sharp for every $d$.\par
+If only $V_p$ is controlled, take $p=(1,0)$, $q=(1-d,d)$ and $c=(0,t/d)$ with $t>0$. Then $V_p=0$ while $|\mu_p-\mu_q|=t$ is arbitrary at fixed total variation.\par
+\vfill{\color{green}\hrule}\smallskip{\small\sffamily Analytical proof. Lean formalization remains pending. No claim of priority or Bitcoin security guarantee is made.}\par
+\end{document}

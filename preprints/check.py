@@ -32,7 +32,7 @@ def declarations(path):
     return sorted(names)
 
 
-for n in range(1, 5):
+for n in range(1, 6):
     fr = (studies / f'EC-{n:02}.md').read_text()
     en = (studies / f'EC-{n:02}.en.md').read_text()
     require(formulas(fr) == formulas(en), f'EC-{n:02}: translated formulas differ')
@@ -52,3 +52,11 @@ for page in [*root.glob('README*.md'), *docs.rglob('*.md'), *preprints.rglob('*.
         if not link.startswith(('https://', '#')):
             require((page.parent / link.split('#')[0]).exists(), f'{page}: broken link {link}')
 print(f'Bilingual study formulas, 9 proof links and both catalogues ({len(all_names)} results) checked.')
+
+require(formulas((docs/'BITCOIN.md').read_text()) == formulas((docs/'BITCOIN.en.md').read_text()), 'Bitcoin formulas')
+for lang, ext in [('', '.fr'), ('.en', '')]:
+    note=(studies/f'EC-05{lang}.md').read_text()
+    tex=(preprints/'total-variation'/f'paper{ext}.tex').read_text()
+    def math_content(text):
+        return [(a.strip(),b.strip()) for a,b in formulas(text)]
+    require(len(formulas(note))>15 and math_content(note)==math_content(tex.replace(r'\[','$$').replace(r'\]','$$')), 'EC-05 TeX parity')

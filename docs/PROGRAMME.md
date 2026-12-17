@@ -2,6 +2,8 @@
 
 **Français** · [English](PROGRAMME.en.md)
 
+Le programme étudie les fondements mathématiques et la sécurité à long terme de Bitcoin. Lire le [référentiel Bitcoin](BITCOIN.md) et la [note analytique EC-05](programs/enincacrypto/EC-05.md) sur la variation totale. Sa formalisation Lean reste à faire.
+
 EC-01 à EC-04 ont été vérifiées en Lean. Le [guide des preuves](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) relie les neuf théorèmes aux énoncés de la note. Les initiatives proposent des tests complémentaires.
 
 ## Missions

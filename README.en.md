@@ -2,6 +2,8 @@
 
 [Français](README.md) · **English**
 
+The programme studies the mathematical foundations and long-term security of Bitcoin. See the [Bitcoin research framework](docs/BITCOIN.en.md) and [analytical note EC-05](docs/programs/enincacrypto/EC-05.en.md) on total variation. Lean formalization remains pending.
+
 **When does a cost bound for each input hold uniformly across a family?** EnincaCrypto studies this question with Lean 4. The results address abstract costs and finite probability distributions. They establish no running time for a concrete cryptographic algorithm.
 
 ## [Uniform thresholds and mean cost in finite families](preprints/uniform-thresholds-and-mean-cost/)

@@ -2,6 +2,8 @@
 
 [Français](PROGRAMME.md) · **English**
 
+The programme studies the mathematical foundations and long-term security of Bitcoin. See the [Bitcoin research framework](BITCOIN.en.md) and [analytical note EC-05](programs/enincacrypto/EC-05.en.md) on total variation. Lean formalization remains pending.
+
 The [proof guide](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) connects nine Lean theorems to the four sections of the note. The initiatives below are research questions.
 
 ## Studies
