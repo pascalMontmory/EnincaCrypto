@@ -7,6 +7,8 @@ Deux relectures distinctes assistées par IA ont porté sur la même version com
 | [Uniformity.lean](../lean/EnincaCrypto/Uniformity.lean) | 1081e00f6d49a0745b45ecbd0856a4ecde6a955fc7d2c2a5cae2987952ffd48c |
 | [Rapport initial](https://github.com/pascalMontmory/EnincaCrypto/blob/de061302f6e295d9ee3820aa52ba75cc2c8fc838/verification/latest.json) | 63b074d19d0b2e9fea1c1d4d2cd9117d5cfaa57d80e23ad418bdcfc1a99532ad |
 
+La [chronologie des preuves](../evidence/README.md) distingue les 17 premiers théorèmes horodatés le 12 décembre et le lot de 44 du 16 décembre qui les inclut.
+
 Le [manifeste historique](../evidence/manifest.json) et les reçus OpenTimestamps conservés dans le même dossier concernent le lot antérieur de 44 théorèmes. Les quatre résultats d'uniformité sont hors de ce périmètre. Un reçu en attente ne prouve aucune inclusion dans un bloc Bitcoin. L'horodatage documente l'existence des données et la compilation contrôle les énoncés.
 
 Pour chaque extension, consigner les hypothèses, les cas limites et les sources, compiler le candidat, contrôler les axiomes puis refaire les deux lectures sur ces mêmes fichiers. Toute modification d'une preuve appelle une nouvelle vérification.

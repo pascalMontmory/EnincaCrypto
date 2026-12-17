@@ -4,6 +4,8 @@
 
 [53 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
 
+[Chronologie et reçus / Evidence timeline](evidence/README.md) · 17 théorèmes horodatés via Bitcoin le 12 décembre 2026, inclus dans les 44 enregistrés via Securaw le 16 décembre.
+
 ## Quand la famille change avec le rang
 
 Pour une [famille finie fixée](docs/programs/enincacrypto/EC-01.md), si chaque propriété devient vraie à partir de son propre seuil, un même seuil convient à toute la famille. Par exemple, pour deux seuils 2 et 7, le rang 7 suffit.

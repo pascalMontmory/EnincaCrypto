@@ -1,0 +1,52 @@
+{
+  "state": "bitcoin_confirmed",
+  "committed_digest": "379f3961c0f4422d8ca51c163010736818c7227e04ab6161df6e1e64e4980502",
+  "receipt_sha256": "43fbe232673a27ba638222e4fdd5f09a0ab43244fbe4813e2048b04213925ef7",
+  "commitment_kind": "sha256 of manifest bytes",
+  "checked_at": "2026-12-16T23:30:27.154539+00:00",
+  "eninca_endpoints_used": false,
+  "verification_backend": "Two independent public Bitcoin explorers; not a self-operated full node.",
+  "bitcoin_attestations": [
+    {
+      "height": 979742,
+      "block_hash": "0000000000000000000133fdf91f2f099362785b6b063f23947aa08a54514866",
+      "header_hex": "00403527de35c42225f98dc5e514bad883b3e29a06056632ab810100000000000000000045ae1c1cf7687b606441d435db6fa51209efebf0c8088d40415649c513654a4000b01c6ba3f00117da0058f0",
+      "timestamp_utc": "2026-12-12T02:22:56+00:00",
+      "sources": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ]
+    },
+    {
+      "height": 979741,
+      "block_hash": "0000000000000000000181ab326605069ae2b383d8ba14e5c58df92522c435de",
+      "header_hex": "00804420f0b7abaeb5e18554d5f5d6a24cf8b82a8fa4b27498cd010000000000000000005586b4ed9319181b8265a8c689cd6c4be4532850bd2eb5c9925045000aba577baeab1c6ba3f0011718d7cd9f",
+      "timestamp_utc": "2026-12-12T02:04:30+00:00",
+      "sources": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ]
+    },
+    {
+      "height": 979760,
+      "block_hash": "0000000000000000000061ea4bcbdd5d64cd1822f835e772df19724be7fbeb87",
+      "header_hex": "0000003062bc79a5a2fad8c3c4db856416afc291df061a15a8e7000000000000000000003bd973b6891e8035bd1a54cd67d3b56df3da556ff79ce3df29a0b870cc6ab66a85dd1c6ba3f001177996bbd2",
+      "timestamp_utc": "2026-12-12T05:37:09+00:00",
+      "sources": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ]
+    },
+    {
+      "height": 979748,
+      "block_hash": "000000000000000000002f4d845186e6bf1b122b40e4510e173fca014d873dbd",
+      "header_hex": "002027206fceb0edc4cf922fed814dfb88777e58f8a22013a17d00000000000000000000099c705327721f23ebfa22cbb51d503402822715803162afdcead40769f1c17167c31c6ba3f00117868cac23",
+      "timestamp_utc": "2026-12-12T03:45:43+00:00",
+      "sources": [
+        "https://blockstream.info/api",
+        "https://mempool.space/api"
+      ]
+    }
+  ],
+  "upgrade_exit_code": 0
+}
