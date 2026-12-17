@@ -8,19 +8,71 @@
 
 ## Quand la famille change avec le rang
 
-Pour une [famille finie fixée](docs/programs/enincacrypto/EC-01.md), si chaque propriété devient vraie à partir de son propre seuil, un même seuil convient à toute la famille. Par exemple, pour deux seuils 2 et 7, le rang 7 suffit.
+### Famille finie fixée
 
-Pour une [famille variable](docs/programs/enincacrypto/EC-02.md), il faut comparer les seuils au rang où l’on examine la famille. Si à partir d’un certain rang tous les seuils des indices présents sont au plus égaux au rang courant, la propriété vaut simultanément pour ces indices.
+Pour chaque indice $i$ d’un ensemble fini $S$, supposons que la propriété $P(i,n)$ devienne vraie à partir d’un rang $N_i$. Le [théorème EC-01](docs/programs/enincacrypto/EC-01.md) garantit un seuil commun à toute la famille.
 
-**Une borne trop prudente peut faire échouer ce test alors que la propriété est vraie.** Au rang n, prenons uniquement l’indice n. La propriété associée à i est « le rang est au moins i ». Elle vaut à chaque rang pour l’indice présent. Pourtant, en choisissant le seuil valide i + 1, le test échoue à chaque rang. Ce contre-exemple concerne les seuils fournis. Il laisse ouverte la question générale des seuils minimaux.
+$$
+\begin{aligned}
+&\forall i\in S,\ \exists N_i\in\mathbb{N},\ \forall n\ge N_i,\ P(i,n)\\
+&\qquad\Downarrow\\
+&\exists N\in\mathbb{N},\ \forall n\ge N,\ \forall i\in S,\ P(i,n).
+\end{aligned}
+$$
+
+Par exemple, pour deux seuils $2$ et $7$, le rang $N=\max(2,7)=7$ suffit.
+
+### Famille variable
+
+Quand la famille $S_n$ change avec le rang, [EC-02](docs/programs/enincacrypto/EC-02.md) donne un test suffisant. Si $t_i$ est un seuil valide pour chaque indice, il suffit qu’à partir d’un certain rang tous les indices présents aient atteint leur seuil.
+
+$$
+\exists N\in\mathbb{N},\quad \forall n\ge N,\quad \sup_{i\in S_n} t_i\le n.
+$$
+
+**Un seuil trop prudent peut faire échouer le test alors que la propriété est vraie.** Prenons $S_n=\{n\}$ et $P(i,n)\iff i\le n$. La propriété vaut à chaque rang pour l’unique indice présent. Pourtant, le choix valide $t_i=i+1$ donne
+
+$$
+\sup_{i\in S_n}t_i=t_n=n+1>n.
+$$
+
+Ce contre-exemple laisse ouverte la question générale des seuils minimaux.
 
 ## Résultat sur les seuils communs
 
-Les quatre théorèmes de [Uniformity.lean](lean/EnincaCrypto/Uniformity.lean) complètent les 44 résultats repris du dépôt initial. Pour tout réel r supérieur à p, on veut que le coût soit positif et que son logarithme divisé par l'échelle s(n) soit strictement inférieur à r à partir d'un rang commun à toutes les entrées.
+Les quatre théorèmes de [Uniformity.lean](lean/EnincaCrypto/Uniformity.lean) complètent les 44 résultats repris du dépôt initial. Pour une échelle $s_n$ et un coût $f(i,n)$, la garantie uniforme de taux supérieur $p$ s’écrit
 
-* `uniform_selection` transfère cette garantie à toute suite d'entrées i(n).
-* `uniform_iff_selections` établit aussi la réciproque. Si une entrée échoue à un rang donné, le choix classique permet de la sélectionner. La suite ainsi construite contredirait la garantie pour toutes les sélections. Ce choix peut être non calculable.
-* `fixed_input` et `moving_input` séparent les deux notions. Posons f(i,n) = exp(p s(n)) quand i = n, et 1 ailleurs. Chaque entrée fixée finit par coûter 1. Pour p positif et s(n) tendant vers +∞, la diagonale conserve le taux p. Une borne de taux zéro pour chaque entrée fixe ne suffit donc pas.
+$$
+\begin{aligned}
+&\forall r>p,\ \exists N\in\mathbb{N},\ \forall n\ge N,\ \forall i\in\mathbb{N},\\
+&\qquad f(i,n)>0\quad\land\quad \frac{\log f(i,n)}{s_n}<r.
+\end{aligned}
+$$
+
+Le seuil $N$ peut dépendre de $r$, mais il doit convenir à tous les indices $i$.
+
+* [uniform_selection](lean/EnincaCrypto/Uniformity.lean#L10) transfère cette garantie à toute suite d’entrées $i(n)$.
+* [uniform_iff_selections](lean/EnincaCrypto/Uniformity.lean#L18) établit la réciproque. Si une entrée échoue à un rang donné, le choix classique permet de la sélectionner. La suite ainsi construite contredirait la garantie pour toutes les sélections. Ce choix peut être non calculable.
+
+### Pourquoi une entrée fixe ne suffit pas
+
+Les théorèmes [fixed_input](lean/EnincaCrypto/Uniformity.lean#L35) et [moving_input](lean/EnincaCrypto/Uniformity.lean#L43) étudient la famille suivante.
+
+$$
+f(i,n)=
+\begin{cases}
+\exp(p\,s_n) & \text{si } i=n,\\
+1 & \text{si } i\ne n.
+\end{cases}
+$$
+
+Pour chaque $i$ fixé, le coût vaut $1$ dès que $n>i$. En revanche, si $p>0$ et $s_n\to+\infty$, le taux sur la diagonale reste strictement positif à partir d’un certain rang.
+
+$$
+\frac{\log f(n,n)}{s_n}=p>0.
+$$
+
+Une borne de taux zéro pour chaque entrée fixe ne suffit donc pas à garantir une borne uniforme de taux zéro.
 
 Pour interpréter le quotient comme un taux de croissance, on utilise une échelle finalement positive. L'équivalence formelle elle-même ne demande aucune croissance de s. Elle ne démontre ni borne de complexité pour un algorithme concret ni résolution de l'ECDLP.
 

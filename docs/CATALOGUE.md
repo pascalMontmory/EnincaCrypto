@@ -2,7 +2,7 @@
 
 ## ArithmeticPacking (8)
 
-Exact Cooley-Tukey phase/sum factorization under w^(a*b)=1, finite weighted convolution and carry identities, bounded residue uniqueness, and explicit real parameter inequalities. No complete FFT implementation, finite-field construction, contraction algorithm or ECDLP runtime bound.
+Exact Cooley-Tukey phase/sum factorization under $w^{ab}=1$, finite weighted convolution and carry identities, bounded residue uniqueness, and explicit real parameter inequalities. No complete FFT implementation, finite-field construction, contraction algorithm or ECDLP runtime bound.
 
 - [`ECDLPArithmetic.block_count_tradeoff`](../lean/ECDLP/ArithmeticPacking.lean#L99)
 - [`ECDLPArithmetic.bounded_residue_unique`](../lean/ECDLP/ArithmeticPacking.lean#L63)
@@ -15,7 +15,7 @@ Exact Cooley-Tukey phase/sum factorization under w^(a*b)=1, finite weighted conv
 
 ## Obstructions (9)
 
-Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identity; CM-orbit zero under beta^2+beta+1=0; finite parity-completion and locality obstructions, complement parity, and a Boolean prediction-pair identity. No elliptic-curve group formalization, cryptanalytic attack or speedup.
+Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev identity; CM-orbit zero under $\beta^2+\beta+1=0$; finite parity-completion and locality obstructions, complement parity, and a Boolean prediction-pair identity. No elliptic-curve group formalization, cryptanalytic attack or speedup.
 
 - [`ECDLPCompression.cm_orbit_automatic_zero`](../lean/ECDLP/Obstructions.lean#L49)
 - [`ECDLPCompression.even_completion`](../lean/ECDLP/Obstructions.lean#L64)
@@ -29,8 +29,6 @@ Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identit
 
 ## ExponentEnvelope (9)
 
-
-
 - [`ExponentEnvelope.gap`](../lean/ECDLP/ExponentEnvelope.lean#L12)
 - [`ExponentEnvelope.unique_min`](../lean/ECDLP/ExponentEnvelope.lean#L20)
 - [`ExponentEnvelope.sqrt12_min`](../lean/ECDLP/ExponentEnvelope.lean#L37)
@@ -43,7 +41,7 @@ Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identit
 
 ## CostTransfer (11)
 
-
+[Transfert des bornes](TRANSFER.md)
 
 - [`CostTransfer.of_limit`](../lean/ECDLP/CostTransfer.lean#L17)
 - [`CostTransfer.dominated`](../lean/ECDLP/CostTransfer.lean#L22)
@@ -59,7 +57,7 @@ Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identit
 
 ## MeanWorst (7)
 
-
+[Espérance et pire cas](MEAN-WORST.md)
 
 - [`MeanWorst.mean_le_cap`](../lean/ECDLP/MeanWorst.lean#L14)
 - [`MeanWorst.event_bound`](../lean/ECDLP/MeanWorst.lean#L21)
@@ -71,7 +69,7 @@ Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identit
 
 ## Uniformity (4)
 
-
+[Garantie uniforme](../README.md#résultat-sur-les-seuils-communs)
 
 - [`EnincaCrypto.uniform_selection`](../lean/EnincaCrypto/Uniformity.lean#L10)
 - [`EnincaCrypto.uniform_iff_selections`](../lean/EnincaCrypto/Uniformity.lean#L18)
@@ -80,11 +78,15 @@ Exact exponent-envelope inequality for b>=0 and m,t>0; polynomial Semaev identit
 
 ## EC-01 · FiniteThreshold
 
+[Seuil commun](programs/enincacrypto/EC-01.md)
+
 - [`EnincaCrypto.empty_threshold_zero`](../lean/EnincaCrypto/FiniteThreshold.lean#L12)
 - [`EnincaCrypto.finite_common_threshold`](../lean/EnincaCrypto/FiniteThreshold.lean#L18)
 - [`EnincaCrypto.finite_cost_lt`](../lean/EnincaCrypto/FiniteThreshold.lean#L26)
 
 ## EC-02 · VariableThreshold
+
+[Familles variables](programs/enincacrypto/EC-02.md)
 
 - [`EnincaCrypto.variable_threshold`](../lean/EnincaCrypto/VariableThreshold.lean#L10)
 - [`EnincaCrypto.variable_threshold_not_necessary`](../lean/EnincaCrypto/VariableThreshold.lean#L21)

@@ -8,7 +8,7 @@ EC-01 et EC-02 ont été vérifiées en Lean. EC-03 et EC-04 restent des objecti
 
 [Trois théorèmes et leurs hypothèses](programs/enincacrypto/EC-01.md)
 
-Sur une famille finie de prédicats P i n, établir dans Lean que chaque prédicat finalement vrai admet un seuil commun. Appliquer à un seuil strict sur des coûts réels, traiter la famille vide et séparer famille fixe et famille croissante. Utiliser un énoncé local autonome. Ne pas reproduire la diagonale infinie déjà vérifiée.
+Sur une famille finie de prédicats $P(i,n)$, établir dans Lean que chaque prédicat finalement vrai admet un seuil commun. Appliquer à un seuil strict sur des coûts réels, traiter la famille vide et séparer famille fixe et famille croissante. Utiliser un énoncé local autonome. Ne pas reproduire la diagonale infinie déjà vérifiée.
 
 Théorème Lean pour ensemble fini arbitraire, application à une majoration stricte, domaine et seuil commun explicites.
 
