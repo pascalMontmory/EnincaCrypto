@@ -66,4 +66,6 @@ python3 scripts/verify.py
 
 ## Research notes
 
+- [Stability of Bitcoin Confirmations over a Finite Horizon](preprints/note-47083a21bb23e5fa/note.en.md) · [PDF](preprints/note-47083a21bb23e5fa/paper.pdf)
+
 - [The Maximum of Bernoulli Random Variables and the Probability of a Union](preprints/note-e0352545be7edafd/note.en.md) · [PDF](preprints/note-e0352545be7edafd/paper.pdf)

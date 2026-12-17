@@ -6,3 +6,5 @@
 | 2026-12-17 | EC-05 · Variation totale / Total variation | [PDF](total-variation/paper.fr.pdf) | [PDF](total-variation/paper.pdf) | Preuve analytique / Analytical proof |
 
 - [Français](note-e0352545be7edafd/note.md) · [PDF](note-e0352545be7edafd/paper.fr.pdf) · [English](note-e0352545be7edafd/note.en.md) · [PDF](note-e0352545be7edafd/paper.pdf)
+
+- [Français](note-47083a21bb23e5fa/note.md) · [PDF](note-47083a21bb23e5fa/paper.fr.pdf) · [English](note-47083a21bb23e5fa/note.en.md) · [PDF](note-47083a21bb23e5fa/paper.pdf)

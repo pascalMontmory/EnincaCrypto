@@ -121,4 +121,6 @@ Pour approfondir, lire [le transfert des bornes](docs/TRANSFER.md) puis [la dist
 
 ## Notes de recherche
 
+- [Stabilité des confirmations Bitcoin sur un horizon fini](preprints/note-47083a21bb23e5fa/note.md) · [PDF](preprints/note-47083a21bb23e5fa/paper.fr.pdf)
+
 - [Maximum de variables de Bernoulli et probabilité d’une réunion](preprints/note-e0352545be7edafd/note.md) · [PDF](preprints/note-e0352545be7edafd/paper.fr.pdf)
