@@ -66,6 +66,8 @@ python3 scripts/verify.py
 
 ## Research notes
 
+- [Temporal Coverage and Prefix Stability in a Blockchain Model](preprints/note-9244db78f0a7afc8/note.en.md) · [PDF](preprints/note-9244db78f0a7afc8/paper.pdf)
+
 - [Common Prefix and Preservation of the Genesis Block](preprints/note-eb9313aa61069ffe/note.en.md) · [PDF](preprints/note-eb9313aa61069ffe/paper.pdf)
 
 - [Stability of Bitcoin Confirmations over a Finite Horizon](preprints/note-47083a21bb23e5fa/note.en.md) · [PDF](preprints/note-47083a21bb23e5fa/paper.pdf)

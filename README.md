@@ -121,6 +121,8 @@ Pour approfondir, lire [le transfert des bornes](docs/TRANSFER.md) puis [la dist
 
 ## Notes de recherche
 
+- [Couverture temporelle et stabilité des préfixes dans un modèle de blockchain](preprints/note-9244db78f0a7afc8/note.md) · [PDF](preprints/note-9244db78f0a7afc8/paper.fr.pdf)
+
 - [Préfixe commun et conservation du bloc de genèse](preprints/note-eb9313aa61069ffe/note.md) · [PDF](preprints/note-eb9313aa61069ffe/paper.fr.pdf)
 
 - [Stabilité des confirmations Bitcoin sur un horizon fini](preprints/note-47083a21bb23e5fa/note.md) · [PDF](preprints/note-47083a21bb23e5fa/paper.fr.pdf)
