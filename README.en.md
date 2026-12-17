@@ -63,3 +63,7 @@ python3 scripts/verify.py
 ```
 
 [Verification report](verification/latest.json) · [Axiom audit](verification/axioms.txt) · [Credits](ATTRIBUTION.md#sources-and-attribution) · [Licensing](LICENSING.md)
+
+## Research notes
+
+- [The Maximum of Bernoulli Random Variables and the Probability of a Union](preprints/note-e0352545be7edafd/note.en.md) · [PDF](preprints/note-e0352545be7edafd/paper.pdf)

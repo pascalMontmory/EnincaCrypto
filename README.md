@@ -118,3 +118,7 @@ python3 scripts/verify.py
 Le vérificateur reconstruit les modules dans un espace séparé et produit [le rapport](verification/latest.json), [le journal](verification/build.log) et [l'audit des axiomes](verification/axioms.txt). Une nouvelle exécution modifie les horodatages locaux.
 
 Pour approfondir, lire [le transfert des bornes](docs/TRANSFER.md) puis [la distinction entre moyenne et pire cas](docs/MEAN-WORST.md). Voir les [licences](LICENSING.md).
+
+## Notes de recherche
+
+- [Maximum de variables de Bernoulli et probabilité d’une réunion](preprints/note-e0352545be7edafd/note.md) · [PDF](preprints/note-e0352545be7edafd/paper.fr.pdf)
