@@ -125,3 +125,5 @@ Le hachage étiqueté employé dans Bitcoin ajoute au message un préfixe consti
 Tagged hashing in Bitcoin prepends two copies of a tag digest to the message. This construction allows an exact characterization of the tag–message pairs that produce the same byte sequence before the final hash operation.
 
 [PDF français](note-e2587a0b2c798901/paper.fr.pdf) · [English PDF](note-e2587a0b2c798901/paper.pdf) · [Lean](../lean/EnincaCrypto/TaggedInput.lean)
+
+- [Français](note-9550a1dc0733fe83/note.md) · [PDF](note-9550a1dc0733fe83/paper.fr.pdf) · [English](note-9550a1dc0733fe83/note.en.md) · [PDF](note-9550a1dc0733fe83/paper.pdf)

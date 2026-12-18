@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [BIP 340 — Correction de la signature avant autovérification](preprints/note-9550a1dc0733fe83/note.md) · [PDF](preprints/note-9550a1dc0733fe83/paper.fr.pdf)
+
 - [Séparation des entrées du hachage étiqueté dans Bitcoin](preprints/note-e2587a0b2c798901/note.md) · [PDF](preprints/note-e2587a0b2c798901/paper.fr.pdf)
 
 - [La stabilité future des chaînes implique-t-elle leur accord simultané ?](preprints/note-f99bf66978ab79ec/note.md) · [PDF](preprints/note-f99bf66978ab79ec/paper.fr.pdf)

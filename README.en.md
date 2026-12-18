@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [BIP 340 — Signature Correctness Before Self-Verification](preprints/note-9550a1dc0733fe83/note.en.md) · [PDF](preprints/note-9550a1dc0733fe83/paper.pdf)
+
 - [Separation of Tagged Hash Inputs in Bitcoin](preprints/note-e2587a0b2c798901/note.en.md) · [PDF](preprints/note-e2587a0b2c798901/paper.pdf)
 
 - [Does Future Chain Stability Imply Simultaneous Agreement?](preprints/note-f99bf66978ab79ec/note.en.md) · [PDF](preprints/note-f99bf66978ab79ec/paper.pdf)
