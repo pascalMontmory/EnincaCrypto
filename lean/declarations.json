@@ -264,6 +264,28 @@
         "EnincaCrypto.bip_restore",
         "EnincaCrypto.bip_opposites"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Precheck.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.sig_opposite",
+        "EnincaCrypto.sig_normalized",
+        "EnincaCrypto.sig_split",
+        "EnincaCrypto.sig_reconstruct",
+        "EnincaCrypto.sig_lift_challenge",
+        "EnincaCrypto.sig_guards",
+        "EnincaCrypto.sig_before_selfcheck",
+        "EnincaCrypto.sig_raw_nonce",
+        "EnincaCrypto.sig_raw_key",
+        "EnincaCrypto.sig_raw_key_witness",
+        "EnincaCrypto.sig_zero_challenge",
+        "EnincaCrypto.sig_zero_response",
+        "EnincaCrypto.sig_bad_width"
+      ]
     }
   ]
 }

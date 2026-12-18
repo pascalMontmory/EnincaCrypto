@@ -8,6 +8,10 @@ Choose a question to read the result and find each proof in the Lean source.
 
 - [Canonical](EC-B01-Canonical.en.md) · Canonical (12)
 
+## EC-B03
+
+- [Precheck](EC-B03-Precheck.en.md) · Precheck (13)
+
 ## EC-B04
 
 - [Separation of Tagged Hash Inputs in Bitcoin](EC-B04-TaggedInput.en.md) · TaggedInput (4)

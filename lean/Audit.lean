@@ -116,3 +116,16 @@ import EnincaCrypto
 #print axioms EnincaCrypto.bip_odd
 #print axioms EnincaCrypto.bip_restore
 #print axioms EnincaCrypto.bip_opposites
+#print axioms EnincaCrypto.sig_opposite
+#print axioms EnincaCrypto.sig_normalized
+#print axioms EnincaCrypto.sig_split
+#print axioms EnincaCrypto.sig_reconstruct
+#print axioms EnincaCrypto.sig_lift_challenge
+#print axioms EnincaCrypto.sig_guards
+#print axioms EnincaCrypto.sig_before_selfcheck
+#print axioms EnincaCrypto.sig_raw_nonce
+#print axioms EnincaCrypto.sig_raw_key
+#print axioms EnincaCrypto.sig_raw_key_witness
+#print axioms EnincaCrypto.sig_zero_challenge
+#print axioms EnincaCrypto.sig_zero_response
+#print axioms EnincaCrypto.sig_bad_width

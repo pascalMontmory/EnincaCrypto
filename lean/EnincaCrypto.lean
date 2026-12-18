@@ -12,3 +12,4 @@ import EnincaCrypto.LongPrefix
 import EnincaCrypto.Simultaneous
 import EnincaCrypto.TaggedInput
 import EnincaCrypto.Canonical
+import EnincaCrypto.Precheck

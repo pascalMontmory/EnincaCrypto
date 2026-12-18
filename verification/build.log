@@ -1,5 +1,5 @@
 Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
-[1/20] ECDLP/ArithmeticPacking.lean
+[1/21] ECDLP/ArithmeticPacking.lean
 'ECDLPArithmetic.cooley_tukey_phase' depends on axioms: [propext]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'ECDLPArithmetic.cooley_tukey_sum' depends on axioms: [propext, Quot.sound]
@@ -16,7 +16,7 @@ Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'ECDLPArithmetic.block_count_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[2/20] ECDLP/Obstructions.lean
+[2/21] ECDLP/Obstructions.lean
 'ECDLPCompression.semaev3_symmetric' depends on axioms: [propext, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'ECDLPCompression.exponent_balance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -35,24 +35,25 @@ Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'ECDLPCompression.invariant_predictor_pair' depends on axioms: [propext]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
-[3/20] ECDLP/ExponentEnvelope.lean
-[4/20] ECDLP/CostTransfer.lean
-[5/20] ECDLP/MeanWorst.lean
-[6/20] ECDLP.lean
-[7/20] EnincaCrypto/Uniformity.lean
-[8/20] EnincaCrypto/FiniteThreshold.lean
-[9/20] EnincaCrypto/VariableThreshold.lean
-[10/20] EnincaCrypto/QuantileMean.lean
-[11/20] EnincaCrypto/UniformTruncation.lean
-[12/20] EnincaCrypto/Prefix.lean
-[13/20] EnincaCrypto/Genesis.lean
-[14/20] EnincaCrypto/Coverage.lean
-[15/20] EnincaCrypto/Observation.lean
-[16/20] EnincaCrypto/LongPrefix.lean
-[17/20] EnincaCrypto/Simultaneous.lean
-[18/20] EnincaCrypto/TaggedInput.lean
-[19/20] EnincaCrypto/Canonical.lean
-[20/20] EnincaCrypto.lean
+[3/21] ECDLP/ExponentEnvelope.lean
+[4/21] ECDLP/CostTransfer.lean
+[5/21] ECDLP/MeanWorst.lean
+[6/21] ECDLP.lean
+[7/21] EnincaCrypto/Uniformity.lean
+[8/21] EnincaCrypto/FiniteThreshold.lean
+[9/21] EnincaCrypto/VariableThreshold.lean
+[10/21] EnincaCrypto/QuantileMean.lean
+[11/21] EnincaCrypto/UniformTruncation.lean
+[12/21] EnincaCrypto/Prefix.lean
+[13/21] EnincaCrypto/Genesis.lean
+[14/21] EnincaCrypto/Coverage.lean
+[15/21] EnincaCrypto/Observation.lean
+[16/21] EnincaCrypto/LongPrefix.lean
+[17/21] EnincaCrypto/Simultaneous.lean
+[18/21] EnincaCrypto/TaggedInput.lean
+[19/21] EnincaCrypto/Canonical.lean
+[20/21] EnincaCrypto/Precheck.lean
+[21/21] EnincaCrypto.lean
 'ECDLPArithmetic.block_count_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'ECDLPArithmetic.bounded_residue_unique' does not depend on any axioms
@@ -284,4 +285,30 @@ Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
 'EnincaCrypto.bip_restore' depends on axioms: [propext, Quot.sound, Classical.choice]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
 'EnincaCrypto.bip_opposites' depends on axioms: [propext, Quot.sound, Classical.choice]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_opposite' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_normalized' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_split' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_reconstruct' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_lift_challenge' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_guards' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_before_selfcheck' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_raw_nonce' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_raw_key' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_raw_key_witness' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_zero_challenge' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_zero_response' depends on axioms: [Classical.choice, propext, Quot.sound]
+`#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
+'EnincaCrypto.sig_bad_width' depends on axioms: [Classical.choice, propext, Quot.sound]
 `#`-commands, such as '#print', are not allowed in 'Mathlib' [linter.hashCommand]
