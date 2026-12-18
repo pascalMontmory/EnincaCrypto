@@ -243,6 +243,27 @@
         "EnincaCrypto.tagged_constant_empty",
         "EnincaCrypto.tagged_variable_width"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Canonical.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.evenRoot_zero",
+        "EnincaCrypto.evenRoot_sq",
+        "EnincaCrypto.neg_even_iff",
+        "EnincaCrypto.evenRoot_even",
+        "EnincaCrypto.evenRoot_unique",
+        "EnincaCrypto.checkedLift_reject",
+        "EnincaCrypto.checkedLift_no_root",
+        "EnincaCrypto.checkedLift_restore",
+        "EnincaCrypto.bip_generator",
+        "EnincaCrypto.bip_odd",
+        "EnincaCrypto.bip_restore",
+        "EnincaCrypto.bip_opposites"
+      ]
     }
   ]
 }

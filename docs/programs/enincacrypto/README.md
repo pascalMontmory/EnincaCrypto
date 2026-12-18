@@ -4,6 +4,10 @@
 
 Choisir une question pour lire le résultat et retrouver chaque preuve dans le code Lean.
 
+## EC-B01
+
+- [Canonical](EC-B01-Canonical.md) · Canonical (12)
+
 ## EC-B04
 
 - [Séparation des entrées du hachage étiqueté dans Bitcoin](EC-B04-TaggedInput.md) · TaggedInput (4)

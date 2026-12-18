@@ -104,3 +104,15 @@ import EnincaCrypto
 #print axioms EnincaCrypto.tagged_input_injective_iff
 #print axioms EnincaCrypto.tagged_constant_empty
 #print axioms EnincaCrypto.tagged_variable_width
+#print axioms EnincaCrypto.evenRoot_zero
+#print axioms EnincaCrypto.evenRoot_sq
+#print axioms EnincaCrypto.neg_even_iff
+#print axioms EnincaCrypto.evenRoot_even
+#print axioms EnincaCrypto.evenRoot_unique
+#print axioms EnincaCrypto.checkedLift_reject
+#print axioms EnincaCrypto.checkedLift_no_root
+#print axioms EnincaCrypto.checkedLift_restore
+#print axioms EnincaCrypto.bip_generator
+#print axioms EnincaCrypto.bip_odd
+#print axioms EnincaCrypto.bip_restore
+#print axioms EnincaCrypto.bip_opposites

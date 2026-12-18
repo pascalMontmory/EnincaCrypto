@@ -11,7 +11,7 @@ Chaque branche indique le nombre de preuves rattachées explicitement à cet axe
 ```mermaid
 flowchart TB
   P["Bitcoin"]
-  A0["EC-B01 · Clés x-only · 0"]
+  A0["EC-B01 · Clés x-only · 12"]
   P --> A0
   A1["EC-B02 · Difficulté computationnelle · 0"]
   P --> A1
@@ -33,9 +33,9 @@ Le corpus initial réunit 44 résultats historiques et 4 sur l’uniformité. Le
 
 ```mermaid
 flowchart TB
-  T["Lean · 104"]
+  T["Lean · 116"]
   H["Corpus historique · 48"]
-  R["Résultats intégrés · 56"]
+  R["Résultats intégrés · 68"]
   T --> H
   T --> R
   G0["EC-01 · 3"]
@@ -46,10 +46,12 @@ flowchart TB
   R --> G2
   G3["EC-04 · 1"]
   R --> G3
-  G4["EC-B04 · 4"]
+  G4["EC-B01 · 12"]
   R --> G4
-  G5["EC-B05 · 43"]
+  G5["EC-B04 · 4"]
   R --> G5
+  G6["EC-B05 · 43"]
+  R --> G6
 ```
 
 ## 3. Dépendances documentées

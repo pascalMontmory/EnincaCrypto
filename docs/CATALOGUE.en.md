@@ -192,3 +192,18 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.tagged_input_injective_iff`](../lean/EnincaCrypto/TaggedInput.lean#L27)
 - [`EnincaCrypto.tagged_constant_empty`](../lean/EnincaCrypto/TaggedInput.lean#L36)
 - [`EnincaCrypto.tagged_variable_width`](../lean/EnincaCrypto/TaggedInput.lean#L47)
+
+## Canonical (12)
+
+- [`EnincaCrypto.evenRoot_zero`](../lean/EnincaCrypto/Canonical.lean#L13)
+- [`EnincaCrypto.evenRoot_sq`](../lean/EnincaCrypto/Canonical.lean#L16)
+- [`EnincaCrypto.neg_even_iff`](../lean/EnincaCrypto/Canonical.lean#L22)
+- [`EnincaCrypto.evenRoot_even`](../lean/EnincaCrypto/Canonical.lean#L28)
+- [`EnincaCrypto.evenRoot_unique`](../lean/EnincaCrypto/Canonical.lean#L39)
+- [`EnincaCrypto.checkedLift_reject`](../lean/EnincaCrypto/Canonical.lean#L56)
+- [`EnincaCrypto.checkedLift_no_root`](../lean/EnincaCrypto/Canonical.lean#L62)
+- [`EnincaCrypto.checkedLift_restore`](../lean/EnincaCrypto/Canonical.lean#L67)
+- [`EnincaCrypto.bip_generator`](../lean/EnincaCrypto/Canonical.lean#L85)
+- [`EnincaCrypto.bip_odd`](../lean/EnincaCrypto/Canonical.lean#L93)
+- [`EnincaCrypto.bip_restore`](../lean/EnincaCrypto/Canonical.lean#L97)
+- [`EnincaCrypto.bip_opposites`](../lean/EnincaCrypto/Canonical.lean#L103)
