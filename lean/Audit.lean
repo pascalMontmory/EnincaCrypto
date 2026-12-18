@@ -90,3 +90,13 @@ import EnincaCrypto
 #print axioms EnincaCrypto.long_position
 #print axioms EnincaCrypto.long_last
 #print axioms EnincaCrypto.long_target_iff
+#print axioms EnincaCrypto.same_of_reread
+#print axioms EnincaCrypto.admissible_of_reread
+#print axioms EnincaCrypto.terminal_reread_iff
+#print axioms EnincaCrypto.inclusive_iff_terminal
+#print axioms EnincaCrypto.staggered_strict
+#print axioms EnincaCrypto.staggered_gap
+#print axioms EnincaCrypto.interior_separation
+#print axioms EnincaCrypto.terminal_separation
+#print axioms EnincaCrypto.strict_adoption
+#print axioms EnincaCrypto.historical_separation

@@ -10,7 +10,7 @@ Le programme étudie les fondements mathématiques et la sécurité à long term
 
 **Quand une estimation du coût pour chaque entrée vaut-elle pour toutes les entrées à la fois ?** Ce dépôt étudie la question en Lean 4, à partir de modèles mathématiques de coût issus des discussions sur le logarithme discret elliptique.
 
-[90 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
+[100 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
 
 [Chronologie et reçus / Evidence timeline](evidence/README.md) · 17 théorèmes horodatés via Bitcoin le 12 décembre 2026, inclus dans les 44 enregistrés via Securaw le 16 décembre.
 

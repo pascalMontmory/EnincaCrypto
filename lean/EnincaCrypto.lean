@@ -9,3 +9,4 @@ import EnincaCrypto.Genesis
 import EnincaCrypto.Coverage
 import EnincaCrypto.Observation
 import EnincaCrypto.LongPrefix
+import EnincaCrypto.Simultaneous

@@ -211,6 +211,25 @@
         "EnincaCrypto.long_last",
         "EnincaCrypto.long_target_iff"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Simultaneous.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.same_of_reread",
+        "EnincaCrypto.admissible_of_reread",
+        "EnincaCrypto.terminal_reread_iff",
+        "EnincaCrypto.inclusive_iff_terminal",
+        "EnincaCrypto.staggered_strict",
+        "EnincaCrypto.staggered_gap",
+        "EnincaCrypto.interior_separation",
+        "EnincaCrypto.terminal_separation",
+        "EnincaCrypto.strict_adoption",
+        "EnincaCrypto.historical_separation"
+      ]
     }
   ]
 }

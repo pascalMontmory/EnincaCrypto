@@ -154,3 +154,16 @@ Inégalité sur les exposants pour $b\ge 0$ et $m,t>0$, identité polynomiale de
 - [`EnincaCrypto.long_position`](../lean/EnincaCrypto/LongPrefix.lean#L31)
 - [`EnincaCrypto.long_last`](../lean/EnincaCrypto/LongPrefix.lean#L41)
 - [`EnincaCrypto.long_target_iff`](../lean/EnincaCrypto/LongPrefix.lean#L51)
+
+## Simultaneous (10)
+
+- [`EnincaCrypto.same_of_reread`](../lean/EnincaCrypto/Simultaneous.lean#L18)
+- [`EnincaCrypto.admissible_of_reread`](../lean/EnincaCrypto/Simultaneous.lean#L25)
+- [`EnincaCrypto.terminal_reread_iff`](../lean/EnincaCrypto/Simultaneous.lean#L36)
+- [`EnincaCrypto.inclusive_iff_terminal`](../lean/EnincaCrypto/Simultaneous.lean#L45)
+- [`EnincaCrypto.staggered_strict`](../lean/EnincaCrypto/Simultaneous.lean#L77)
+- [`EnincaCrypto.staggered_gap`](../lean/EnincaCrypto/Simultaneous.lean#L89)
+- [`EnincaCrypto.interior_separation`](../lean/EnincaCrypto/Simultaneous.lean#L98)
+- [`EnincaCrypto.terminal_separation`](../lean/EnincaCrypto/Simultaneous.lean#L111)
+- [`EnincaCrypto.strict_adoption`](../lean/EnincaCrypto/Simultaneous.lean#L124)
+- [`EnincaCrypto.historical_separation`](../lean/EnincaCrypto/Simultaneous.lean#L132)
