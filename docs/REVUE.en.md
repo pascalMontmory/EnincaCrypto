@@ -2,6 +2,10 @@
 
 [Français](REVUE.md) · **English**
 
+## Current verification
+
+The [latest report](../verification/latest.json) records the verified theorem count and source hashes. The [catalogue](CATALOGUE.en.md) links each statement to its Lean source. [Historical timestamps](../evidence/README.md) cover the original 44 theorems only.
+
 ## First version
 
 Two AI-assisted internal reviews examined the same compiled version. The first checked classical choice and the difference between fixed inputs and varying selections. The second compared the 16 report entries, eight recompiled modules and 48 axiom reports. The only reported dependencies were `propext`, `Classical.choice` and `Quot.sound`. The project has no independent human peer review on record here.
@@ -36,4 +40,9 @@ Module SHA-256 `76dc860017bcc2dc1a87ed87d0ea56746d0ddc5a4a97db41739fda9e56ef9226
 
 Module SHA-256 `1e193db0519a986ee789fa821df726355b0ec445fc2231b9a15d9bfea3cc2176`.
 
-The [verification report](../verification/latest.json) covers all 57 theorems. The [bilingual guide](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) maps the nine EC-01 through EC-04 results to their Lean declarations. The internal reviews cover the mathematical results. The PDFs have no external peer review on record here. The note’s checksums support local integrity checks without a new timestamp.
+The [17 December report](https://github.com/pascalMontmory/EnincaCrypto/blob/93d89d2a7fb2132af6078e5e5794a11c97eeaa93/verification/latest.json) covered 57 theorems. The [bilingual guide](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) maps the nine EC-01 through EC-04 results to their Lean declarations. The internal reviews cover the mathematical results. The PDFs have no external peer review on record here. The note’s checksums support local integrity checks without a new timestamp.
+
+## Bitcoin consensus · 18 December 2026
+
+- [90 theorems](https://github.com/pascalMontmory/EnincaCrypto/blob/86a909cbc394b36f53a18098fbc4c78170dd9a0e/verification/latest.json) after 33 additions on prefixes, genesis, time coverage and the origin of observed chains.
+- [100 theorems](https://github.com/pascalMontmory/EnincaCrypto/blob/ae5c00bc9bcf305507a9a9332267d4b79af1abe2/verification/latest.json) after 10 further results on simultaneous observations. These results concern a finite model. They do not quantify the risk of a Bitcoin reorganisation.

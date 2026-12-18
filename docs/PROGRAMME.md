@@ -2,11 +2,19 @@
 
 **Français** · [English](PROGRAMME.en.md)
 
-Le programme étudie les fondements mathématiques et la sécurité à long terme de Bitcoin. Lire le [référentiel Bitcoin](BITCOIN.md) et la [note analytique EC-05](programs/enincacrypto/EC-05.md) sur la variation totale. Sa formalisation Lean reste à faire.
+[Référentiel Bitcoin](BITCOIN.md) · [Historique des vérifications](REVUE.md)
+
+## Consensus Bitcoin
+
+Quand un bloc observé par un participant honnête reste-t-il à la même position dans la chaîne d’un autre participant ? La [synthèse sur les confirmations](../preprints/note-47083a21bb23e5fa/note.md) distingue l’accord à une ronde donnée de la stabilité au fil du temps. Les [notes sur le consensus](../preprints/README.md#bitcoin--consensus) précisent les hypothèses nécessaires pour comparer les chaînes. Les [résultats Lean sur les observations simultanées](CATALOGUE.md#simultaneous-10) étudient les conditions permettant de passer de rondes distinctes à une même ronde.
+
+## Coût des calculs
+
+[EC-05](programs/enincacrypto/EC-05.md) étudie l’effet d’un changement de loi sur le coût moyen. Sa preuve analytique reste à formaliser en Lean.
 
 EC-01 à EC-04 ont été vérifiées en Lean. Le [guide des preuves](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) relie les neuf théorèmes aux énoncés de la note. Les initiatives proposent des tests complémentaires.
 
-## Missions
+## Études EC-01 à EC-04
 
 ### EC-01 · Uniformité sur une famille finie
 

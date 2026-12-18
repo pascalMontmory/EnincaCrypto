@@ -2,6 +2,10 @@
 
 **Français** · [English](REVUE.en.md)
 
+## Vérification actuelle
+
+Le [dernier rapport](../verification/latest.json) indique le nombre de théorèmes vérifiés et les empreintes des sources. Le [catalogue](CATALOGUE.md) relie chaque énoncé à son code Lean. Les [horodatages historiques](../evidence/README.md) couvrent uniquement les 44 premiers théorèmes.
+
 ## Contrôle de la première version
 
 Deux relectures distinctes assistées par IA ont porté sur la même version compilée. La première a contrôlé la portée du choix classique et la différence entre une entrée fixe et une sélection variable. La seconde a rapproché les 16 entrées du rapport, les huit modules recompilés et les 48 résultats de l'audit. Les seules dépendances axiomatiques signalées sont propext, Classical.choice et Quot.sound. Ces contrôles internes ne constituent pas une évaluation indépendante par des pairs humains.
@@ -42,4 +46,9 @@ Le module [UniformTruncation](../lean/EnincaCrypto/UniformTruncation.lean) a re�
 
 Empreinte SHA-256 du module `1e193db0519a986ee789fa821df726355b0ec445fc2231b9a15d9bfea3cc2176`.
 
-Le [rapport de vérification](../verification/latest.json) couvre les 57 théorèmes du dépôt. Le [guide bilingue](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) relie les neuf résultats EC-01 à EC-04 aux sources Lean. Les avis internes concernent les résultats mathématiques et ne constituent pas une évaluation externe des deux PDF. Les empreintes de la note permettent un contrôle d’intégrité local, sans nouvel horodatage.
+Le [rapport du 17 décembre](https://github.com/pascalMontmory/EnincaCrypto/blob/93d89d2a7fb2132af6078e5e5794a11c97eeaa93/verification/latest.json) couvrait 57 théorèmes. Le [guide bilingue](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) relie les neuf résultats EC-01 à EC-04 aux sources Lean. Les avis internes concernent les résultats mathématiques et ne constituent pas une évaluation externe des deux PDF. Les empreintes de la note permettent un contrôle d’intégrité local, sans nouvel horodatage.
+
+## Consensus Bitcoin · 18 décembre 2026
+
+- [90 théorèmes](https://github.com/pascalMontmory/EnincaCrypto/blob/86a909cbc394b36f53a18098fbc4c78170dd9a0e/verification/latest.json) après 33 ajouts sur les préfixes, la genèse, la couverture temporelle et la provenance des chaînes observées.
+- [100 théorèmes](https://github.com/pascalMontmory/EnincaCrypto/blob/ae5c00bc9bcf305507a9a9332267d4b79af1abe2/verification/latest.json) après 10 résultats supplémentaires sur les observations simultanées. Ces résultats portent sur un modèle fini. Ils ne chiffrent pas le risque de réorganisation sur Bitcoin.

@@ -2,11 +2,19 @@
 
 [Français](PROGRAMME.md) · **English**
 
-The programme studies the mathematical foundations and long-term security of Bitcoin. See the [Bitcoin research framework](BITCOIN.en.md) and [analytical note EC-05](programs/enincacrypto/EC-05.en.md) on total variation. Lean formalization remains pending.
+[Bitcoin research framework](BITCOIN.en.md) · [Verification history](REVUE.en.md)
+
+## Bitcoin consensus
+
+When does a block seen by one honest participant remain at the same position in another participant’s chain? The [confirmation study](../preprints/note-47083a21bb23e5fa/note.en.md) separates guarantees at one round from guarantees over time. The [consensus notes](../preprints/README.md#bitcoin--consensus) explain the assumptions needed to compare chains. The [Lean results on simultaneous observations](CATALOGUE.en.md#simultaneous-10) examine when a guarantee across distinct rounds extends to the same round.
+
+## Computational costs
+
+[EC-05](programs/enincacrypto/EC-05.en.md) studies how a change of distribution affects mean cost. Its analytical proof awaits Lean formalisation.
 
 The [proof guide](../preprints/uniform-thresholds-and-mean-cost/proof-guide.md) connects nine Lean theorems to the four sections of the note. The initiatives below are research questions.
 
-## Studies
+## Studies EC-01 to EC-04
 
 ### [EC-01 · Uniformity over a fixed finite family](programs/enincacrypto/EC-01.en.md)
 
