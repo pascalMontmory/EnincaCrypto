@@ -1,8 +1,10 @@
-# EC-B05 · Accord entre observations simultanées
+# EC-B05 · Stabilité des préfixes lors de lectures simultanées
 
 [Français](EC-B05-Simultaneous.md) · [English](EC-B05-Simultaneous.en.md) · [Index](README.md)
 
-Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la garantie de préfixe entre rondes strictement ordonnées s’étend aux observations de cette même ronde.
+Une garantie de préfixe commun portant sur toutes les observations strictement ultérieures suffit-elle à garantir l’accord de deux mineurs honnêtes au même instant ? Dans le modèle déterministe fini étudié ici, la réponse est négative. Une condition supplémentaire de relecture exacte permet cependant de retrouver cet accord avant la dernière observation.
+
+[Lire la note](../../../preprints/note-ff77bb96024e36a6/note.md) · [PDF](../../../preprints/note-ff77bb96024e36a6/paper.fr.pdf)
 
 Ces résultats dépendent des hypothèses du modèle fini. Ils ne certifient pas la sécurité du réseau Bitcoin.
 

@@ -58,6 +58,16 @@ The note characterises when a single favourable event covers several observation
 
 [PDF français](note-9244db78f0a7afc8/paper.fr.pdf) · [English PDF](note-9244db78f0a7afc8/paper.pdf) · [Lean](../lean/EnincaCrypto/Coverage.lean)
 
+### [Stabilité des préfixes lors de lectures simultanées](note-ff77bb96024e36a6/note.md)
+
+Une garantie de préfixe commun portant sur toutes les observations strictement ultérieures suffit-elle à garantir l’accord de deux mineurs honnêtes au même instant ? Dans le modèle déterministe fini étudié ici, la réponse est négative. Une condition supplémentaire de relecture exacte permet cependant de retrouver cet accord avant la dernière observation.
+
+**[Prefix Stability Under Simultaneous Reads](note-ff77bb96024e36a6/note.en.md)**
+
+Does a common-prefix guarantee covering all strictly later observations suffice to ensure agreement between two honest miners at the same instant? In the finite deterministic model studied here, the answer is negative. An additional exact rereading condition nevertheless allows us to recover this agreement before the final observation.
+
+[PDF français](note-ff77bb96024e36a6/paper.fr.pdf) · [English PDF](note-ff77bb96024e36a6/paper.pdf) · [Lean](../lean/EnincaCrypto/Simultaneous.lean)
+
 ## Coûts et probabilités · Costs and probability
 
 ### EC-01 – EC-04 · Seuils uniformes et coût moyen dans les familles finies
@@ -93,5 +103,3 @@ Sans hypothèse d’indépendance, la probabilité d’au moins un succès peut 
 Without independence, the probability of at least one success ranges from the largest individual probability to the sum capped at one. The note constructs a joint distribution for each value. The construction still awaits Lean formalisation.
 
 [PDF français](note-e0352545be7edafd/paper.fr.pdf) · [English PDF](note-e0352545be7edafd/paper.pdf)
-
-- [Français](note-ff77bb96024e36a6/note.md) · [PDF](note-ff77bb96024e36a6/paper.fr.pdf) · [English](note-ff77bb96024e36a6/note.en.md) · [PDF](note-ff77bb96024e36a6/paper.pdf)

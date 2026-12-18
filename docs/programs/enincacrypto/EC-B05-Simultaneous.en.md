@@ -1,8 +1,10 @@
-# EC-B05 · Agreement between simultaneous observations
+# EC-B05 · Prefix Stability Under Simultaneous Reads
 
 [Français](EC-B05-Simultaneous.md) · [English](EC-B05-Simultaneous.en.md) · [Index](README.en.md)
 
-If every chain observed in a round is observed again later, the prefix guarantee across strictly ordered rounds extends to observations within that round.
+Does a common-prefix guarantee covering all strictly later observations suffice to ensure agreement between two honest miners at the same instant? In the finite deterministic model studied here, the answer is negative. An additional exact rereading condition nevertheless allows us to recover this agreement before the final observation.
+
+[Read the study](../../../preprints/note-ff77bb96024e36a6/note.en.md) · [PDF](../../../preprints/note-ff77bb96024e36a6/paper.pdf)
 
 These results depend on the finite model assumptions. They do not certify the security of the Bitcoin network.
 

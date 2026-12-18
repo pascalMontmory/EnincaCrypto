@@ -11,7 +11,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Temporal Coverage and Prefix Stability in a Blockchain Model](EC-B05-Coverage.en.md) · Coverage (7)
 - [Temporal Provenance of Honest Chains and the Common Prefix Property](EC-B05-Observation.en.md) · Observation (9)
 - [Removing the Last Blocks and Preserving the Prefix of a Chain](EC-B05-LongPrefix.en.md) · LongPrefix (5)
-- [Agreement between simultaneous observations](EC-B05-Simultaneous.en.md) · Simultaneous (10)
+- [Prefix Stability Under Simultaneous Reads](EC-B05-Simultaneous.en.md) · Simultaneous (10)
 
 ## Thresholds, means and probability
 
