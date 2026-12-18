@@ -68,6 +68,16 @@ Does a common-prefix guarantee covering all strictly later observations suffice 
 
 [PDF français](note-ff77bb96024e36a6/paper.fr.pdf) · [English PDF](note-ff77bb96024e36a6/paper.pdf) · [Lean](../lean/EnincaCrypto/Simultaneous.lean)
 
+### [La stabilité future des chaînes implique-t-elle leur accord simultané ?](note-f99bf66978ab79ec/note.md)
+
+Une propriété de stabilité affirme qu'après le retrait des $k$ derniers blocs d'une chaîne honnête, le préfixe obtenu est un préfixe de toute chaîne honnête observée ultérieurement. Si les observations considérées sont strictement postérieures à l'observation initiale, cette propriété suffit-elle à garantir également l'accord au même instant ?
+
+**[Does Future Chain Stability Imply Simultaneous Agreement?](note-f99bf66978ab79ec/note.en.md)**
+
+A stability property states that, after removing the last $k$ blocks from an honest chain, the resulting prefix is a prefix of every honest chain observed subsequently. If the observations under consideration occur strictly after the initial observation, is this property sufficient to guarantee agreement at the same instant as well?
+
+[PDF français](note-f99bf66978ab79ec/paper.fr.pdf) · [English PDF](note-f99bf66978ab79ec/paper.pdf) · [Lean](../lean/EnincaCrypto/Simultaneous.lean)
+
 ## Coûts et probabilités · Costs and probability
 
 ### EC-01 – EC-04 · Seuils uniformes et coût moyen dans les familles finies
@@ -103,5 +113,3 @@ Sans hypothèse d’indépendance, la probabilité d’au moins un succès peut 
 Without independence, the probability of at least one success ranges from the largest individual probability to the sum capped at one. The note constructs a joint distribution for each value. The construction still awaits Lean formalisation.
 
 [PDF français](note-e0352545be7edafd/paper.fr.pdf) · [English PDF](note-e0352545be7edafd/paper.pdf)
-
-- [Français](note-f99bf66978ab79ec/note.md) · [PDF](note-f99bf66978ab79ec/paper.fr.pdf) · [English](note-f99bf66978ab79ec/note.en.md) · [PDF](note-f99bf66978ab79ec/paper.pdf)

@@ -1,10 +1,10 @@
-# EC-B05 · Stabilité des préfixes lors de lectures simultanées
+# EC-B05 · La stabilité future des chaînes implique-t-elle leur accord simultané ?
 
 [Français](EC-B05-Simultaneous.md) · [English](EC-B05-Simultaneous.en.md) · [Index](README.md)
 
-Une garantie de préfixe commun portant sur toutes les observations strictement ultérieures suffit-elle à garantir l’accord de deux mineurs honnêtes au même instant ? Dans le modèle déterministe fini étudié ici, la réponse est négative. Une condition supplémentaire de relecture exacte permet cependant de retrouver cet accord avant la dernière observation.
+Une propriété de stabilité affirme qu'après le retrait des $k$ derniers blocs d'une chaîne honnête, le préfixe obtenu est un préfixe de toute chaîne honnête observée ultérieurement. Si les observations considérées sont strictement postérieures à l'observation initiale, cette propriété suffit-elle à garantir également l'accord au même instant ?
 
-[Lire la note](../../../preprints/note-ff77bb96024e36a6/note.md) · [PDF](../../../preprints/note-ff77bb96024e36a6/paper.fr.pdf)
+[Lire la note](../../../preprints/note-f99bf66978ab79ec/note.md) · [PDF](../../../preprints/note-f99bf66978ab79ec/paper.fr.pdf)
 
 Ces résultats dépendent des hypothèses du modèle fini. Ils ne certifient pas la sécurité du réseau Bitcoin.
 

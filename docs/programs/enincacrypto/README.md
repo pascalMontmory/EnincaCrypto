@@ -11,7 +11,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Couverture temporelle et stabilité des préfixes dans un modèle de blockchain](EC-B05-Coverage.md) · Coverage (7)
 - [Provenance temporelle des chaînes honnêtes et préfixe commun](EC-B05-Observation.md) · Observation (9)
 - [Retrait des derniers blocs et conservation du préfixe d’une chaîne](EC-B05-LongPrefix.md) · LongPrefix (5)
-- [Stabilité des préfixes lors de lectures simultanées](EC-B05-Simultaneous.md) · Simultaneous (10)
+- [La stabilité future des chaînes implique-t-elle leur accord simultané ?](EC-B05-Simultaneous.md) · Simultaneous (10)
 
 ## Seuils, moyennes et probabilités
 

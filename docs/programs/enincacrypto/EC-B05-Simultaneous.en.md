@@ -1,10 +1,10 @@
-# EC-B05 · Prefix Stability Under Simultaneous Reads
+# EC-B05 · Does Future Chain Stability Imply Simultaneous Agreement?
 
 [Français](EC-B05-Simultaneous.md) · [English](EC-B05-Simultaneous.en.md) · [Index](README.en.md)
 
-Does a common-prefix guarantee covering all strictly later observations suffice to ensure agreement between two honest miners at the same instant? In the finite deterministic model studied here, the answer is negative. An additional exact rereading condition nevertheless allows us to recover this agreement before the final observation.
+A stability property states that, after removing the last $k$ blocks from an honest chain, the resulting prefix is a prefix of every honest chain observed subsequently. If the observations under consideration occur strictly after the initial observation, is this property sufficient to guarantee agreement at the same instant as well?
 
-[Read the study](../../../preprints/note-ff77bb96024e36a6/note.en.md) · [PDF](../../../preprints/note-ff77bb96024e36a6/paper.pdf)
+[Read the study](../../../preprints/note-f99bf66978ab79ec/note.en.md) · [PDF](../../../preprints/note-f99bf66978ab79ec/paper.pdf)
 
 These results depend on the finite model assumptions. They do not certify the security of the Bitcoin network.
 

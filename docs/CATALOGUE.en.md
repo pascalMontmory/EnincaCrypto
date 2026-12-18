@@ -167,6 +167,8 @@ Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev i
 
 ## Simultaneous (10)
 
+[Does Future Chain Stability Imply Simultaneous Agreement?](../preprints/note-f99bf66978ab79ec/note.en.md)
+
 [Prefix Stability Under Simultaneous Reads](../preprints/note-ff77bb96024e36a6/note.en.md)
 
 If every chain observed in a round is observed again later, the prefix guarantee across strictly ordered rounds extends to observations within that round.

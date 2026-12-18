@@ -167,6 +167,8 @@ Inégalité sur les exposants pour $b\ge 0$ et $m,t>0$, identité polynomiale de
 
 ## Simultaneous (10)
 
+[La stabilité future des chaînes implique-t-elle leur accord simultané ?](../preprints/note-f99bf66978ab79ec/note.md)
+
 [Stabilité des préfixes lors de lectures simultanées](../preprints/note-ff77bb96024e36a6/note.md)
 
 Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la garantie de préfixe entre rondes strictement ordonnées s’étend aux observations de cette même ronde.
