@@ -121,6 +121,8 @@ Pour approfondir, lire [le transfert des bornes](docs/TRANSFER.md) puis [la dist
 
 ## Notes de recherche
 
+- [Retrait des derniers blocs et conservation du préfixe d’une chaîne](preprints/note-f95bc88be9d2fde3/note.md) · [PDF](preprints/note-f95bc88be9d2fde3/paper.fr.pdf)
+
 - [Provenance temporelle des chaînes honnêtes et préfixe commun](preprints/note-bb14b65274b1dc10/note.md) · [PDF](preprints/note-bb14b65274b1dc10/paper.fr.pdf)
 
 - [Couverture temporelle et stabilité des préfixes dans un modèle de blockchain](preprints/note-9244db78f0a7afc8/note.md) · [PDF](preprints/note-9244db78f0a7afc8/paper.fr.pdf)

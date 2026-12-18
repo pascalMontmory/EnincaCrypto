@@ -66,6 +66,8 @@ python3 scripts/verify.py
 
 ## Research notes
 
+- [Removing the Last Blocks and Preserving the Prefix of a Chain](preprints/note-f95bc88be9d2fde3/note.en.md) · [PDF](preprints/note-f95bc88be9d2fde3/paper.pdf)
+
 - [Temporal Provenance of Honest Chains and the Common Prefix Property](preprints/note-bb14b65274b1dc10/note.en.md) · [PDF](preprints/note-bb14b65274b1dc10/paper.pdf)
 
 - [Temporal Coverage and Prefix Stability in a Blockchain Model](preprints/note-9244db78f0a7afc8/note.en.md) · [PDF](preprints/note-9244db78f0a7afc8/paper.pdf)
