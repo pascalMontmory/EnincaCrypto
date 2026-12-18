@@ -1,0 +1,28 @@
+# EnincaCrypto · Studies and proofs
+
+[Français](README.md) · [English](README.en.md) · [Lean](../../CATALOGUE.en.md) · [Graphs](../../GRAPHES.en.md)
+
+Choose a question to read the result and find each proof in the Lean source.
+
+## EC-B05 · Consensus and confirmations
+
+- [Stability of Bitcoin Confirmations over a Finite Horizon](EC-B05.en.md) · Prefix (8)
+- [Common Prefix and Preservation of the Genesis Block](EC-B05-Genesis.en.md) · Genesis (4)
+- [Temporal Coverage and Prefix Stability in a Blockchain Model](EC-B05-Coverage.en.md) · Coverage (7)
+- [Temporal Provenance of Honest Chains and the Common Prefix Property](EC-B05-Observation.en.md) · Observation (9)
+- [Removing the Last Blocks and Preserving the Prefix of a Chain](EC-B05-LongPrefix.en.md) · LongPrefix (5)
+- [Agreement between simultaneous observations](EC-B05-Simultaneous.en.md) · Simultaneous (10)
+
+## Thresholds, means and probability
+
+- [EC-01 — A common threshold for a fixed finite family](EC-01.en.md) · Lean (3)
+- [EC-02 — Varying families and supplied thresholds](EC-02.en.md) · Lean (2)
+- [EC-03 — Quantiles and mean cost](EC-03.en.md) · Lean (3)
+- [EC-04 — A uniform truncation criterion](EC-04.en.md) · Lean (1)
+- [EC-05 · Total variation and stability of mean cost](EC-05.en.md) · Analytical proof
+
+[Bernoulli](../../../preprints/note-e0352545be7edafd/note.en.md) · Analytical proof
+
+## Initial corpus
+
+[ArithmeticPacking](../../../lean/ECDLP/ArithmeticPacking.lean) (8) · [Obstructions](../../../lean/ECDLP/Obstructions.lean) (9) · [ExponentEnvelope](../../../lean/ECDLP/ExponentEnvelope.lean) (9) · [CostTransfer](../../../lean/ECDLP/CostTransfer.lean) (11) · [MeanWorst](../../../lean/ECDLP/MeanWorst.lean) (7) · [Uniformity](../../../lean/EnincaCrypto/Uniformity.lean) (4)

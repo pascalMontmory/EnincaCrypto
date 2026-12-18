@@ -1,6 +1,6 @@
 # Research programme
 
-[Français](PROGRAMME.md) · **English**
+[Français](PROGRAMME.md) · **English** · [Studies and proofs](programs/enincacrypto/README.en.md)
 
 [Bitcoin research framework](BITCOIN.en.md) · [Verification history](REVUE.en.md)
 

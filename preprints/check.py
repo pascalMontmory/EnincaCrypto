@@ -64,3 +64,4 @@ for lang, ext in [('', '.fr'), ('.en', '')]:
 # Compare both public diagrams with the verified corpus on every CI run.
 import runpy
 runpy.run_path(str(root/'scripts/graphs.py'))['check']()
+runpy.run_path(str(root/'preprints/program_index.py'))['check']()

@@ -1,6 +1,6 @@
 # Programme de recherche
 
-**Français** · [English](PROGRAMME.en.md)
+**Français** · [English](PROGRAMME.en.md) · [Études et preuves](programs/enincacrypto/README.md)
 
 [Référentiel Bitcoin](BITCOIN.md) · [Historique des vérifications](REVUE.md)
 

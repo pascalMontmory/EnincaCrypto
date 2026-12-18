@@ -1,0 +1,28 @@
+# EnincaCrypto · Études et preuves
+
+[Français](README.md) · [English](README.en.md) · [Lean](../../CATALOGUE.md) · [Graphes](../../GRAPHES.md)
+
+Choisir une question pour lire le résultat et retrouver chaque preuve dans le code Lean.
+
+## EC-B05 · Consensus et confirmations
+
+- [Stabilité des confirmations Bitcoin sur un horizon fini](EC-B05.md) · Prefix (8)
+- [Préfixe commun et conservation du bloc de genèse](EC-B05-Genesis.md) · Genesis (4)
+- [Couverture temporelle et stabilité des préfixes dans un modèle de blockchain](EC-B05-Coverage.md) · Coverage (7)
+- [Provenance temporelle des chaînes honnêtes et préfixe commun](EC-B05-Observation.md) · Observation (9)
+- [Retrait des derniers blocs et conservation du préfixe d’une chaîne](EC-B05-LongPrefix.md) · LongPrefix (5)
+- [Accord entre observations simultanées](EC-B05-Simultaneous.md) · Simultaneous (10)
+
+## Seuils, moyennes et probabilités
+
+- [EC-01 — Seuil commun pour une famille finie fixée](EC-01.md) · Lean (3)
+- [EC-02 — Familles variables et seuils d’entrée](EC-02.md) · Lean (2)
+- [EC-03 — Quantiles et coût moyen](EC-03.md) · Lean (3)
+- [EC-04 — Critère uniforme de troncature](EC-04.md) · Lean (1)
+- [EC-05 · Variation totale et stabilité du coût moyen](EC-05.md) · Preuve analytique
+
+[Bernoulli](../../../preprints/note-e0352545be7edafd/note.md) · Preuve analytique
+
+## Corpus initial
+
+[ArithmeticPacking](../../../lean/ECDLP/ArithmeticPacking.lean) (8) · [Obstructions](../../../lean/ECDLP/Obstructions.lean) (9) · [ExponentEnvelope](../../../lean/ECDLP/ExponentEnvelope.lean) (9) · [CostTransfer](../../../lean/ECDLP/CostTransfer.lean) (11) · [MeanWorst](../../../lean/ECDLP/MeanWorst.lean) (7) · [Uniformity](../../../lean/EnincaCrypto/Uniformity.lean) (4)
