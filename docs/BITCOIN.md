@@ -1,6 +1,6 @@
 # Bitcoin · Hypothèses et garanties
 
-**Français** · [English](BITCOIN.en.md)
+**Français** · [English](BITCOIN.en.md) · [Graphes de recherche](GRAPHES.md)
 
 **Aucune garantie de sécurité ne doit être héritée par simple citation. Son transfert doit être justifié.** Chaque étude part d’un mécanisme de Bitcoin et distingue la spécification, le théorème publié et les hypothèses à vérifier.
 

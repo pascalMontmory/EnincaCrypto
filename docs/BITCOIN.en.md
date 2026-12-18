@@ -1,6 +1,6 @@
 # Bitcoin · Assumptions and guarantees
 
-[Français](BITCOIN.md) · **English**
+[Français](BITCOIN.md) · **English** · [Research graphs](GRAPHES.en.md)
 
 **A citation alone cannot transfer a security guarantee. The transfer requires justification.** Each study starts from a Bitcoin mechanism and distinguishes its specification, the published theorem and the assumptions that need checking.
 

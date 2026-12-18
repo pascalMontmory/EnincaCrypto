@@ -60,3 +60,7 @@ for lang, ext in [('', '.fr'), ('.en', '')]:
     def math_content(text):
         return [(a.strip(),b.strip()) for a,b in formulas(text)]
     require(len(formulas(note))>15 and math_content(note)==math_content(tex.replace(r'\[','$$').replace(r'\]','$$')), 'EC-05 TeX parity')
+
+# Compare both public diagrams with the verified corpus on every CI run.
+import runpy
+runpy.run_path(str(root/'scripts/graphs.py'))['check']()

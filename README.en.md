@@ -1,6 +1,6 @@
 # EnincaCrypto
 
-[Français](README.md) · **English** · [Publications and abstracts](preprints/) · [Lean catalogue](docs/CATALOGUE.en.md) · [Programme](docs/PROGRAMME.en.md)
+[Français](README.md) · **English** · [Publications and abstracts](preprints/) · [Lean catalogue](docs/CATALOGUE.en.md) · [Programme](docs/PROGRAMME.en.md) · [Research graphs](docs/GRAPHES.en.md)
 
 **What does a mathematical guarantee tell us about Bitcoin?** A transaction may look stable at one point in time. A computation may be inexpensive on average. In each case, what further assumptions make the guarantee hold across all observations or inputs under consideration?
 

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-18T11:03:15.594690+00:00",
+  "started_at": "2026-12-18T11:16:28.582249+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -60,6 +60,7 @@
     "lean/programs.json": "62f4563fae483783f81a4778004f08e9f776401b891ebf2929970eeedac26ee5",
     "lean/declarations.json": "a3f624d3e1c07e2bbfef3323e2017111a9b0734528a3d4bf3171dc421ea84f84",
     "scripts/check_evidence.py": "808377cd07beceea6b9effd3fa060107b9492bdb00c0a3786fb73114da4c446e",
+    "scripts/graphs.py": "6aa589bbbffb6a93dda5eb907cd84436c02b043df3e851796dec91e7ccf5da6e",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
@@ -570,5 +571,5 @@
     "EnincaCrypto/Simultaneous": "caed7b2d9d4c234db030997b11f3dfb73522e49d57c1c3f386e82cf7e4e8bcb2",
     "EnincaCrypto": "fa87af3a7976328dd977099eca68e5a070bc0082bd2578a84a4c52f001987e54"
   },
-  "finished_at": "2026-12-18T11:04:21.409370+00:00"
+  "finished_at": "2026-12-18T11:17:32.376099+00:00"
 }
