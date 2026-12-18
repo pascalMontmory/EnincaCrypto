@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Séparation des entrées du hachage étiqueté dans Bitcoin](preprints/note-e2587a0b2c798901/note.md) · [PDF](preprints/note-e2587a0b2c798901/paper.fr.pdf)
+
 - [La stabilité future des chaînes implique-t-elle leur accord simultané ?](preprints/note-f99bf66978ab79ec/note.md) · [PDF](preprints/note-f99bf66978ab79ec/paper.fr.pdf)
 
 - [Stabilité des préfixes lors de lectures simultanées](preprints/note-ff77bb96024e36a6/note.md) · [PDF](preprints/note-ff77bb96024e36a6/paper.fr.pdf)

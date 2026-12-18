@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Separation of Tagged Hash Inputs in Bitcoin](preprints/note-e2587a0b2c798901/note.en.md) · [PDF](preprints/note-e2587a0b2c798901/paper.pdf)
+
 - [Does Future Chain Stability Imply Simultaneous Agreement?](preprints/note-f99bf66978ab79ec/note.en.md) · [PDF](preprints/note-f99bf66978ab79ec/paper.pdf)
 
 - [Prefix Stability Under Simultaneous Reads](preprints/note-ff77bb96024e36a6/note.en.md) · [PDF](preprints/note-ff77bb96024e36a6/paper.pdf)

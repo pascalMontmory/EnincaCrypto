@@ -113,3 +113,5 @@ Sans hypothèse d’indépendance, la probabilité d’au moins un succès peut 
 Without independence, the probability of at least one success ranges from the largest individual probability to the sum capped at one. The note constructs a joint distribution for each value. The construction still awaits Lean formalisation.
 
 [PDF français](note-e0352545be7edafd/paper.fr.pdf) · [English PDF](note-e0352545be7edafd/paper.pdf)
+
+- [Français](note-e2587a0b2c798901/note.md) · [PDF](note-e2587a0b2c798901/paper.fr.pdf) · [English](note-e2587a0b2c798901/note.en.md) · [PDF](note-e2587a0b2c798901/paper.pdf)
