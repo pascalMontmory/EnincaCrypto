@@ -186,6 +186,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## TaggedInput (4)
 
+[Séparation des entrées du hachage étiqueté dans Bitcoin](../preprints/note-e2587a0b2c798901/note.md)
+
 - [`EnincaCrypto.tagged_input_eq_iff`](../lean/EnincaCrypto/TaggedInput.lean#L13)
 - [`EnincaCrypto.tagged_input_injective_iff`](../lean/EnincaCrypto/TaggedInput.lean#L27)
 - [`EnincaCrypto.tagged_constant_empty`](../lean/EnincaCrypto/TaggedInput.lean#L36)

@@ -6,7 +6,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 
 ## EC-B04
 
-- [TaggedInput](EC-B04-TaggedInput.md) · TaggedInput (4)
+- [Séparation des entrées du hachage étiqueté dans Bitcoin](EC-B04-TaggedInput.md) · TaggedInput (4)
 
 ## EC-B05 · Consensus et confirmations
 

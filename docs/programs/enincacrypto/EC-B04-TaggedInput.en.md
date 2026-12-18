@@ -1,8 +1,10 @@
-# EC-B04 · TaggedInput
+# EC-B04 · Separation of Tagged Hash Inputs in Bitcoin
 
 [Français](EC-B04-TaggedInput.md) · [English](EC-B04-TaggedInput.en.md) · [Index](README.en.md)
 
+Tagged hashing in Bitcoin prepends two copies of a tag digest to the message. This construction allows an exact characterization of the tag–message pairs that produce the same byte sequence before the final hash operation.
 
+[Read the study](../../../preprints/note-e2587a0b2c798901/note.en.md) · [PDF](../../../preprints/note-e2587a0b2c798901/paper.pdf)
 
 ## Lean 4 · TaggedInput (4)
 

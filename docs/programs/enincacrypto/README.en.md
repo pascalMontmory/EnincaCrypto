@@ -6,7 +6,7 @@ Choose a question to read the result and find each proof in the Lean source.
 
 ## EC-B04
 
-- [TaggedInput](EC-B04-TaggedInput.en.md) · TaggedInput (4)
+- [Separation of Tagged Hash Inputs in Bitcoin](EC-B04-TaggedInput.en.md) · TaggedInput (4)
 
 ## EC-B05 · Consensus and confirmations
 

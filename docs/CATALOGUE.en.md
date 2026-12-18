@@ -186,6 +186,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## TaggedInput (4)
 
+[Separation of Tagged Hash Inputs in Bitcoin](../preprints/note-e2587a0b2c798901/note.en.md)
+
 - [`EnincaCrypto.tagged_input_eq_iff`](../lean/EnincaCrypto/TaggedInput.lean#L13)
 - [`EnincaCrypto.tagged_input_injective_iff`](../lean/EnincaCrypto/TaggedInput.lean#L27)
 - [`EnincaCrypto.tagged_constant_empty`](../lean/EnincaCrypto/TaggedInput.lean#L36)
