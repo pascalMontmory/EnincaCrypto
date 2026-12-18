@@ -33,6 +33,7 @@ Choose a question to read the result and find each proof in the Lean source.
 
 - [Composition](EC-B07-Composition.en.md) · Composition (17)
 - [Taproot — Fidelity of the Input Index in the Signature Message](EC-B07-InputIndex.en.md) · InputIndex (8)
+- [Witness](EC-B07-Witness.en.md) · Witness (7)
 
 ## Thresholds, means and probability
 

@@ -273,3 +273,13 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.KeyPath.InputIndex.constructed`](../lean/EnincaCrypto/InputIndex.lean#L57)
 - [`EnincaCrypto.KeyPath.InputIndex.canonical_message`](../lean/EnincaCrypto/InputIndex.lean#L81)
 - [`EnincaCrypto.KeyPath.InputIndex.independent`](../lean/EnincaCrypto/InputIndex.lean#L103)
+
+## Witness (7)
+
+- [`EnincaCrypto.KeyPath.Witness.many`](../lean/EnincaCrypto/Witness.lean#L22)
+- [`EnincaCrypto.KeyPath.Witness.select_exact`](../lean/EnincaCrypto/Witness.lean#L33)
+- [`EnincaCrypto.KeyPath.Witness.stack_exact`](../lean/EnincaCrypto/Witness.lean#L55)
+- [`EnincaCrypto.KeyPath.Witness.boundaries`](../lean/EnincaCrypto/Witness.lean#L61)
+- [`EnincaCrypto.KeyPath.Witness.empty_signature`](../lean/EnincaCrypto/Witness.lean#L68)
+- [`EnincaCrypto.KeyPath.Witness.annex_bytes`](../lean/EnincaCrypto/Witness.lean#L77)
+- [`EnincaCrypto.KeyPath.Witness.stale`](../lean/EnincaCrypto/Witness.lean#L93)

@@ -348,6 +348,22 @@
         "EnincaCrypto.KeyPath.InputIndex.canonical_message",
         "EnincaCrypto.KeyPath.InputIndex.independent"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Witness.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.Witness.many",
+        "EnincaCrypto.KeyPath.Witness.select_exact",
+        "EnincaCrypto.KeyPath.Witness.stack_exact",
+        "EnincaCrypto.KeyPath.Witness.boundaries",
+        "EnincaCrypto.KeyPath.Witness.empty_signature",
+        "EnincaCrypto.KeyPath.Witness.annex_bytes",
+        "EnincaCrypto.KeyPath.Witness.stale"
+      ]
     }
   ]
 }

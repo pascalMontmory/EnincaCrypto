@@ -164,3 +164,10 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.InputIndex.constructed
 #print axioms EnincaCrypto.KeyPath.InputIndex.canonical_message
 #print axioms EnincaCrypto.KeyPath.InputIndex.independent
+#print axioms EnincaCrypto.KeyPath.Witness.many
+#print axioms EnincaCrypto.KeyPath.Witness.select_exact
+#print axioms EnincaCrypto.KeyPath.Witness.stack_exact
+#print axioms EnincaCrypto.KeyPath.Witness.boundaries
+#print axioms EnincaCrypto.KeyPath.Witness.empty_signature
+#print axioms EnincaCrypto.KeyPath.Witness.annex_bytes
+#print axioms EnincaCrypto.KeyPath.Witness.stale
