@@ -29,6 +29,10 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Removing the Last Blocks and Preserving the Prefix of a Chain](EC-B05-LongPrefix.en.md) · LongPrefix (5)
 - [Does Future Chain Stability Imply Simultaneous Agreement?](EC-B05-Simultaneous.en.md) · Simultaneous (10)
 
+## EC-B07
+
+- [Composition](EC-B07-Composition.en.md) · Composition (17)
+
 ## Thresholds, means and probability
 
 - [EC-01 — A common threshold for a fixed finite family](EC-01.en.md) · Lean (3)

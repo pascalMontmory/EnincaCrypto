@@ -29,6 +29,10 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Retrait des derniers blocs et conservation du préfixe d’une chaîne](EC-B05-LongPrefix.md) · LongPrefix (5)
 - [La stabilité future des chaînes implique-t-elle leur accord simultané ?](EC-B05-Simultaneous.md) · Simultaneous (10)
 
+## EC-B07
+
+- [Composition](EC-B07-Composition.md) · Composition (17)
+
 ## Seuils, moyennes et probabilités
 
 - [EC-01 — Seuil commun pour une famille finie fixée](EC-01.md) · Lean (3)

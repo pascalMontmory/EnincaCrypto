@@ -305,6 +305,32 @@
         "EnincaCrypto.Scope.transfer",
         "EnincaCrypto.Scope.history_guard_needed"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Composition.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.decode_exact",
+        "EnincaCrypto.KeyPath.modes",
+        "EnincaCrypto.KeyPath.payload_exact",
+        "EnincaCrypto.KeyPath.build_exact",
+        "EnincaCrypto.KeyPath.input_exact",
+        "EnincaCrypto.KeyPath.digest_exact",
+        "EnincaCrypto.KeyPath.accept_exact",
+        "EnincaCrypto.KeyPath.composition",
+        "EnincaCrypto.KeyPath.bad_length",
+        "EnincaCrypto.KeyPath.short",
+        "EnincaCrypto.KeyPath.long",
+        "EnincaCrypto.KeyPath.length65",
+        "EnincaCrypto.KeyPath.zero_suffix",
+        "EnincaCrypto.KeyPath.undefined_type",
+        "EnincaCrypto.KeyPath.single",
+        "EnincaCrypto.KeyPath.always_true",
+        "EnincaCrypto.KeyPath.long_domain"
+      ]
     }
   ]
 }
