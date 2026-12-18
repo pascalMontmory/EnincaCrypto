@@ -32,7 +32,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 ## EC-B07
 
 - [Composition](EC-B07-Composition.md) · Composition (17)
-- [InputIndex](EC-B07-InputIndex.md) · InputIndex (8)
+- [Taproot — Fidélité de l’index d’entrée dans le message de signature](EC-B07-InputIndex.md) · InputIndex (8)
 
 ## Seuils, moyennes et probabilités
 

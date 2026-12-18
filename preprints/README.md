@@ -146,4 +146,12 @@ The BIP 340 specification represents a public key by the 32-byte encoding of its
 
 [PDF français](note-c018ff6be3de1dba/paper.fr.pdf) · [English PDF](note-c018ff6be3de1dba/paper.pdf) · [Lean](../lean/EnincaCrypto/Canonical.lean)
 
-- [Français](note-47380f7842e18eb5/note.md) · [PDF](note-47380f7842e18eb5/paper.fr.pdf) · [English](note-47380f7842e18eb5/note.en.md) · [PDF](note-47380f7842e18eb5/paper.pdf)
+### [Taproot — Fidélité de l’index d’entrée dans le message de signature](note-47380f7842e18eb5/note.md)
+
+Dans une dépense Taproot par clé, le message de signature doit identifier l’entrée concernée. Pour les quatre types de signature sans ANYONECANPAY, nous démontrons que l’encodage canonique de son index sur quatre octets permet de retrouver exactement cet index dans le message construit, sous la borne stricte $2^{32}$. Le champ commence à la position 170 ou 138 selon le type de signature. Un contre-exemple montre pourquoi la seule vérification de sa longueur ne garantit pas sa fidélité. Ce résultat établit une propriété locale de sérialisation dans un modèle formel de Bitcoin.
+
+**[Taproot — Fidelity of the Input Index in the Signature Message](note-47380f7842e18eb5/note.en.md)**
+
+In a Taproot key path spend, the signature message must identify the input being spent. For the four signature hash types without ANYONECANPAY, we prove that the canonical four-byte encoding of the input index allows that index to be recovered exactly from the constructed message, subject to the strict upper bound $2^{32}$. The field starts at offset 170 or 138, depending on the signature hash type. A counterexample shows why checking the field length alone cannot guarantee its fidelity. This result establishes a local serialization property in a formal model of Bitcoin.
+
+[PDF français](note-47380f7842e18eb5/paper.fr.pdf) · [English PDF](note-47380f7842e18eb5/paper.pdf) · [Lean](../lean/EnincaCrypto/InputIndex.lean)

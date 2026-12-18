@@ -263,6 +263,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## InputIndex (8)
 
+[Taproot — Fidélité de l’index d’entrée dans le message de signature](../preprints/note-47380f7842e18eb5/note.md)
+
 - [`EnincaCrypto.KeyPath.InputIndex.byte`](../lean/EnincaCrypto/InputIndex.lean#L15)
 - [`EnincaCrypto.KeyPath.InputIndex.width`](../lean/EnincaCrypto/InputIndex.lean#L17)
 - [`EnincaCrypto.KeyPath.InputIndex.restore`](../lean/EnincaCrypto/InputIndex.lean#L19)

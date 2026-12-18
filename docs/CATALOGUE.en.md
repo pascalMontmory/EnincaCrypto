@@ -263,6 +263,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## InputIndex (8)
 
+[Taproot — Fidelity of the Input Index in the Signature Message](../preprints/note-47380f7842e18eb5/note.en.md)
+
 - [`EnincaCrypto.KeyPath.InputIndex.byte`](../lean/EnincaCrypto/InputIndex.lean#L15)
 - [`EnincaCrypto.KeyPath.InputIndex.width`](../lean/EnincaCrypto/InputIndex.lean#L17)
 - [`EnincaCrypto.KeyPath.InputIndex.restore`](../lean/EnincaCrypto/InputIndex.lean#L19)
