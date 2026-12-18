@@ -1,8 +1,10 @@
-# EC-B03 · Precheck
+# EC-B03 · BIP 340 — Signature Correctness Before Self-Verification
 
 [Français](EC-B03-Precheck.md) · [English](EC-B03-Precheck.en.md) · [Index](README.en.md)
 
+The BIP 340 — Schnorr Signatures for secp256k1 specification describes an algorithm that constructs a 64-byte signature and then verifies it before returning it. The question addressed here is whether the intermediate signature already satisfies all verification conditions.
 
+[Read the study](../../../preprints/note-9550a1dc0733fe83/note.en.md) · [PDF](../../../preprints/note-9550a1dc0733fe83/paper.pdf)
 
 ## Lean 4 · Precheck (13)
 

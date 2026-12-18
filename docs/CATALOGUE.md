@@ -210,6 +210,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## Precheck (13)
 
+[BIP 340 — Correction de la signature avant autovérification](../preprints/note-9550a1dc0733fe83/note.md)
+
 - [`EnincaCrypto.sig_opposite`](../lean/EnincaCrypto/Precheck.lean#L53)
 - [`EnincaCrypto.sig_normalized`](../lean/EnincaCrypto/Precheck.lean#L58)
 - [`EnincaCrypto.sig_split`](../lean/EnincaCrypto/Precheck.lean#L72)
@@ -223,3 +225,16 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.sig_zero_challenge`](../lean/EnincaCrypto/Precheck.lean#L159)
 - [`EnincaCrypto.sig_zero_response`](../lean/EnincaCrypto/Precheck.lean#L163)
 - [`EnincaCrypto.sig_bad_width`](../lean/EnincaCrypto/Precheck.lean#L170)
+
+## Scope (10)
+
+- [`EnincaCrypto.Scope.forward`](../lean/EnincaCrypto/Scope.lean#L33)
+- [`EnincaCrypto.Scope.backward`](../lean/EnincaCrypto/Scope.lean#L38)
+- [`EnincaCrypto.Scope.fresh_map`](../lean/EnincaCrypto/Scope.lean#L51)
+- [`EnincaCrypto.Scope.fresh_both`](../lean/EnincaCrypto/Scope.lean#L61)
+- [`EnincaCrypto.Scope.single`](../lean/EnincaCrypto/Scope.lean#L69)
+- [`EnincaCrypto.Scope.distinguish`](../lean/EnincaCrypto/Scope.lean#L81)
+- [`EnincaCrypto.Scope.guard_needed`](../lean/EnincaCrypto/Scope.lean#L89)
+- [`EnincaCrypto.Scope.width`](../lean/EnincaCrypto/Scope.lean#L98)
+- [`EnincaCrypto.Scope.transfer`](../lean/EnincaCrypto/Scope.lean#L111)
+- [`EnincaCrypto.Scope.history_guard_needed`](../lean/EnincaCrypto/Scope.lean#L118)

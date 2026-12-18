@@ -126,4 +126,12 @@ Tagged hashing in Bitcoin prepends two copies of a tag digest to the message. Th
 
 [PDF français](note-e2587a0b2c798901/paper.fr.pdf) · [English PDF](note-e2587a0b2c798901/paper.pdf) · [Lean](../lean/EnincaCrypto/TaggedInput.lean)
 
-- [Français](note-9550a1dc0733fe83/note.md) · [PDF](note-9550a1dc0733fe83/paper.fr.pdf) · [English](note-9550a1dc0733fe83/note.en.md) · [PDF](note-9550a1dc0733fe83/paper.pdf)
+### [BIP 340 — Correction de la signature avant autovérification](note-9550a1dc0733fe83/note.md)
+
+La spécification BIP 340 — Schnorr Signatures for secp256k1 décrit un algorithme qui construit une signature de 64 octets, puis vérifie cette signature avant de la restituer. La question étudiée consiste à établir que la signature intermédiaire satisfait déjà toutes les conditions de vérification.
+
+**[BIP 340 — Signature Correctness Before Self-Verification](note-9550a1dc0733fe83/note.en.md)**
+
+The BIP 340 — Schnorr Signatures for secp256k1 specification describes an algorithm that constructs a 64-byte signature and then verifies it before returning it. The question addressed here is whether the intermediate signature already satisfies all verification conditions.
+
+[PDF français](note-9550a1dc0733fe83/paper.fr.pdf) · [English PDF](note-9550a1dc0733fe83/paper.pdf) · [Lean](../lean/EnincaCrypto/Precheck.lean)

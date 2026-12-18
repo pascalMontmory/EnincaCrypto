@@ -286,6 +286,25 @@
         "EnincaCrypto.sig_zero_response",
         "EnincaCrypto.sig_bad_width"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Scope.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.Scope.forward",
+        "EnincaCrypto.Scope.backward",
+        "EnincaCrypto.Scope.fresh_map",
+        "EnincaCrypto.Scope.fresh_both",
+        "EnincaCrypto.Scope.single",
+        "EnincaCrypto.Scope.distinguish",
+        "EnincaCrypto.Scope.guard_needed",
+        "EnincaCrypto.Scope.width",
+        "EnincaCrypto.Scope.transfer",
+        "EnincaCrypto.Scope.history_guard_needed"
+      ]
     }
   ]
 }

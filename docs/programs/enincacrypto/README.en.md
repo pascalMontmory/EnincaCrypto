@@ -8,9 +8,13 @@ Choose a question to read the result and find each proof in the Lean source.
 
 - [Canonical](EC-B01-Canonical.en.md) · Canonical (12)
 
+## EC-B02
+
+- [Scope](EC-B02-Scope.en.md) · Scope (10)
+
 ## EC-B03
 
-- [Precheck](EC-B03-Precheck.en.md) · Precheck (13)
+- [BIP 340 — Signature Correctness Before Self-Verification](EC-B03-Precheck.en.md) · Precheck (13)
 
 ## EC-B04
 

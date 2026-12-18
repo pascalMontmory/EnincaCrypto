@@ -129,3 +129,13 @@ import EnincaCrypto
 #print axioms EnincaCrypto.sig_zero_challenge
 #print axioms EnincaCrypto.sig_zero_response
 #print axioms EnincaCrypto.sig_bad_width
+#print axioms EnincaCrypto.Scope.forward
+#print axioms EnincaCrypto.Scope.backward
+#print axioms EnincaCrypto.Scope.fresh_map
+#print axioms EnincaCrypto.Scope.fresh_both
+#print axioms EnincaCrypto.Scope.single
+#print axioms EnincaCrypto.Scope.distinguish
+#print axioms EnincaCrypto.Scope.guard_needed
+#print axioms EnincaCrypto.Scope.width
+#print axioms EnincaCrypto.Scope.transfer
+#print axioms EnincaCrypto.Scope.history_guard_needed

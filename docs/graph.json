@@ -59,6 +59,16 @@
     "MeanWorst.uniform_factor_iff"
   ],
   "reviewed": {
+    "EnincaCrypto.Scope.backward": "EC-B02",
+    "EnincaCrypto.Scope.distinguish": "EC-B02",
+    "EnincaCrypto.Scope.forward": "EC-B02",
+    "EnincaCrypto.Scope.fresh_both": "EC-B02",
+    "EnincaCrypto.Scope.fresh_map": "EC-B02",
+    "EnincaCrypto.Scope.guard_needed": "EC-B02",
+    "EnincaCrypto.Scope.history_guard_needed": "EC-B02",
+    "EnincaCrypto.Scope.single": "EC-B02",
+    "EnincaCrypto.Scope.transfer": "EC-B02",
+    "EnincaCrypto.Scope.width": "EC-B02",
     "EnincaCrypto.admissible_of_reread": "EC-B05",
     "EnincaCrypto.bip_generator": "EC-B01",
     "EnincaCrypto.bip_odd": "EC-B01",

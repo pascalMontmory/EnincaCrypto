@@ -8,9 +8,13 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 
 - [Canonical](EC-B01-Canonical.md) · Canonical (12)
 
+## EC-B02
+
+- [Scope](EC-B02-Scope.md) · Scope (10)
+
 ## EC-B03
 
-- [Precheck](EC-B03-Precheck.md) · Precheck (13)
+- [BIP 340 — Correction de la signature avant autovérification](EC-B03-Precheck.md) · Precheck (13)
 
 ## EC-B04
 

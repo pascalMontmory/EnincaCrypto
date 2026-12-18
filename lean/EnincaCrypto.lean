@@ -13,3 +13,4 @@ import EnincaCrypto.Simultaneous
 import EnincaCrypto.TaggedInput
 import EnincaCrypto.Canonical
 import EnincaCrypto.Precheck
+import EnincaCrypto.Scope
