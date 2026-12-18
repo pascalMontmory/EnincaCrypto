@@ -109,6 +109,8 @@ Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev i
 
 ## Prefix (8)
 
+[Finite-horizon stability and failure bounds](../preprints/note-47083a21bb23e5fa/note.en.md)
+
 - [`EnincaCrypto.prune_short`](../lean/EnincaCrypto/Prefix.lean#L33)
 - [`EnincaCrypto.ordered_inRound`](../lean/EnincaCrypto/Prefix.lean#L36)
 - [`EnincaCrypto.ordered_persists`](../lean/EnincaCrypto/Prefix.lean#L40)
@@ -120,12 +122,16 @@ Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev i
 
 ## Genesis (4)
 
+[Two conventions for a shared genesis block](../preprints/note-eb9313aa61069ffe/note.en.md)
+
 - [`EnincaCrypto.genesis_prefix_iff`](../lean/EnincaCrypto/Genesis.lean#L16)
 - [`EnincaCrypto.ordered_genesis_iff`](../lean/EnincaCrypto/Genesis.lean#L25)
 - [`EnincaCrypto.distinct_genesis`](../lean/EnincaCrypto/Genesis.lean#L38)
 - [`EnincaCrypto.ordered_genesis_separation`](../lean/EnincaCrypto/Genesis.lean#L45)
 
 ## Coverage (7)
+
+[Conditions for covering several observations](../preprints/note-9244db78f0a7afc8/note.en.md)
 
 - [`EnincaCrypto.intervalGood_offsets`](../lean/EnincaCrypto/Coverage.lean#L9)
 - [`EnincaCrypto.intervalGood_separate`](../lean/EnincaCrypto/Coverage.lean#L21)
@@ -136,6 +142,8 @@ Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev i
 - [`EnincaCrypto.covered_prefix`](../lean/EnincaCrypto/Coverage.lean#L68)
 
 ## Observation (9)
+
+[Tracing an observed chain to its adoption](../preprints/note-bb14b65274b1dc10/note.en.md)
 
 - [`EnincaCrypto.state_origin`](../lean/EnincaCrypto/Observation.lean#L28)
 - [`EnincaCrypto.history_admissible`](../lean/EnincaCrypto/Observation.lean#L67)
@@ -149,6 +157,8 @@ Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev i
 
 ## LongPrefix (5)
 
+[Position of the last retained block](../preprints/note-f95bc88be9d2fde3/note.en.md)
+
 - [`EnincaCrypto.long_split_iff`](../lean/EnincaCrypto/LongPrefix.lean#L9)
 - [`EnincaCrypto.long_length`](../lean/EnincaCrypto/LongPrefix.lean#L24)
 - [`EnincaCrypto.long_position`](../lean/EnincaCrypto/LongPrefix.lean#L31)
@@ -156,6 +166,8 @@ Exact exponent-envelope inequality for $b\ge 0$ and $m,t>0$; polynomial Semaev i
 - [`EnincaCrypto.long_target_iff`](../lean/EnincaCrypto/LongPrefix.lean#L51)
 
 ## Simultaneous (10)
+
+If every chain observed in a round is observed again later, the prefix guarantee across strictly ordered rounds extends to observations within that round.
 
 - [`EnincaCrypto.same_of_reread`](../lean/EnincaCrypto/Simultaneous.lean#L18)
 - [`EnincaCrypto.admissible_of_reread`](../lean/EnincaCrypto/Simultaneous.lean#L25)

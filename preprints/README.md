@@ -1,18 +1,95 @@
-# Preprints · Notes de recherche
+# Publications · EnincaCrypto
 
-| Date | Étude / Study | Français | English | Lean |
-|---|---|---|---|---|
-| 2026-12-17 | [EC-01 – EC-04 · Seuils uniformes et coût moyen](uniform-thresholds-and-mean-cost/) | [PDF](uniform-thresholds-and-mean-cost/paper.fr.pdf) | [PDF](uniform-thresholds-and-mean-cost/paper.pdf) | [9 preuves / proofs](uniform-thresholds-and-mean-cost/proof-guide.md) |
-| 2026-12-17 | EC-05 · Variation totale / Total variation | [PDF](total-variation/paper.fr.pdf) | [PDF](total-variation/paper.pdf) | Preuve analytique / Analytical proof |
+[Accueil](../README.md) · [English home](../README.en.md) · [Catalogue Lean](../docs/CATALOGUE.md) · [Lean catalogue](../docs/CATALOGUE.en.md)
 
-- [Français](note-e0352545be7edafd/note.md) · [PDF](note-e0352545be7edafd/paper.fr.pdf) · [English](note-e0352545be7edafd/note.en.md) · [PDF](note-e0352545be7edafd/paper.pdf)
+**Ordre de lecture conseillé.** Commencer par la synthèse sur les confirmations. Les quatre notes suivantes précisent les hypothèses de cette synthèse. Les études sur les coûts et les probabilités peuvent se lire indépendamment.
 
-- [Français](note-47083a21bb23e5fa/note.md) · [PDF](note-47083a21bb23e5fa/paper.fr.pdf) · [English](note-47083a21bb23e5fa/note.en.md) · [PDF](note-47083a21bb23e5fa/paper.pdf)
+**Suggested reading order.** Start with the overview of confirmations. The next four notes explain the assumptions behind it. The cost and probability studies can be read independently.
 
-- [Français](note-eb9313aa61069ffe/note.md) · [PDF](note-eb9313aa61069ffe/paper.fr.pdf) · [English](note-eb9313aa61069ffe/note.en.md) · [PDF](note-eb9313aa61069ffe/paper.pdf)
+## Bitcoin · Consensus
 
-- [Français](note-9244db78f0a7afc8/note.md) · [PDF](note-9244db78f0a7afc8/paper.fr.pdf) · [English](note-9244db78f0a7afc8/note.en.md) · [PDF](note-9244db78f0a7afc8/paper.pdf)
+### [Stabilité des confirmations Bitcoin sur un horizon fini](note-47083a21bb23e5fa/note.md)
 
-- [Français](note-bb14b65274b1dc10/note.md) · [PDF](note-bb14b65274b1dc10/paper.fr.pdf) · [English](note-bb14b65274b1dc10/note.en.md) · [PDF](note-bb14b65274b1dc10/paper.pdf)
+Une garantie à chaque ronde suffit-elle pour tout un intervalle ? La synthèse distingue le cumul des risques et la garantie issue d’un événement commun. Le transfert au protocole complet reste à établir.
 
-- [Français](note-f95bc88be9d2fde3/note.md) · [PDF](note-f95bc88be9d2fde3/paper.fr.pdf) · [English](note-f95bc88be9d2fde3/note.en.md) · [PDF](note-f95bc88be9d2fde3/paper.pdf)
+**[Stability of Bitcoin Confirmations over a Finite Horizon](note-47083a21bb23e5fa/note.en.md)**
+
+The overview compares adding per-round failure bounds with using one event covering the entire interval. Applying the full argument to the protocol remains open.
+
+[PDF français](note-47083a21bb23e5fa/paper.fr.pdf) · [English PDF](note-47083a21bb23e5fa/paper.pdf) · [Lean](../lean/EnincaCrypto/Prefix.lean)
+
+### [Retrait des derniers blocs et conservation du préfixe d’une chaîne](note-f95bc88be9d2fde3/note.md)
+
+Lorsque la chaîne contient plus de k blocs, retirer les k derniers détermine un préfixe unique. La note identifie son dernier bloc et les positions à comparer dans la seconde chaîne.
+
+**[Removing the Last Blocks and Preserving the Prefix of a Chain](note-f95bc88be9d2fde3/note.en.md)**
+
+For a chain longer than k blocks, removing the last k determines a unique prefix. The note identifies its last block and the positions to compare in the second chain.
+
+[PDF français](note-f95bc88be9d2fde3/paper.fr.pdf) · [English PDF](note-f95bc88be9d2fde3/paper.pdf) · [Lean](../lean/EnincaCrypto/LongPrefix.lean)
+
+### [Préfixe commun et conservation du bloc de genèse](note-eb9313aa61069ffe/note.md)
+
+Faut-il conserver la genèse lorsqu’on retire tous les blocs ? Les deux conventions donnent le même test de préfixe si les chaînes partagent leur genèse et que la cible reste entière.
+
+**[Common Prefix and Preservation of the Genesis Block](note-eb9313aa61069ffe/note.en.md)**
+
+Keeping the genesis block or allowing an empty prefix gives the same prefix test when the chains share their genesis and the target chain remains intact.
+
+[PDF français](note-eb9313aa61069ffe/paper.fr.pdf) · [English PDF](note-eb9313aa61069ffe/paper.pdf) · [Lean](../lean/EnincaCrypto/Genesis.lean)
+
+### [Provenance temporelle des chaînes honnêtes et préfixe commun](note-bb14b65274b1dc10/note.md)
+
+Le modèle relie la chaîne détenue par un mineur honnête à une adoption honnête antérieure ou simultanée. Cette correspondance permet de traiter aussi deux lectures à la même ronde.
+
+**[Temporal Provenance of Honest Chains and the Common Prefix Property](note-bb14b65274b1dc10/note.en.md)**
+
+The model traces an honest miner’s chain to an honest adoption at or before the observation. This also covers two observations in the same round.
+
+[PDF français](note-bb14b65274b1dc10/paper.fr.pdf) · [English PDF](note-bb14b65274b1dc10/paper.pdf) · [Lean](../lean/EnincaCrypto/Observation.lean)
+
+### [Couverture temporelle et stabilité des préfixes dans un modèle de blockchain](note-9244db78f0a7afc8/note.md)
+
+La note caractérise les conditions qui permettent à un événement favorable de couvrir plusieurs observations. La conservation des préfixes exige aussi des hypothèses individuelles de permanence.
+
+**[Temporal Coverage and Prefix Stability in a Blockchain Model](note-9244db78f0a7afc8/note.en.md)**
+
+The note characterises when a single favourable event covers several observations. Preserving the prefixes also requires individual permanence assumptions.
+
+[PDF français](note-9244db78f0a7afc8/paper.fr.pdf) · [English PDF](note-9244db78f0a7afc8/paper.pdf) · [Lean](../lean/EnincaCrypto/Coverage.lean)
+
+## Coûts et probabilités · Costs and probability
+
+### EC-01 – EC-04 · Seuils uniformes et coût moyen dans les familles finies
+
+*17 décembre 2026 · 17 December 2026*
+
+Pour une famille finie fixée, le maximum des seuils individuels fournit un seuil commun. Lorsque la famille varie, la note précise les contrôles supplémentaires et explique pourquoi la fréquence des coûts élevés ne suffit pas à borner la moyenne.
+
+**Uniform thresholds and mean cost in finite families**
+
+Taking the largest individual threshold works for a fixed finite family. The study examines changing families and explains why the frequency of high costs alone cannot bound the mean.
+
+[PDF français](uniform-thresholds-and-mean-cost/paper.fr.pdf) · [English PDF](uniform-thresholds-and-mean-cost/paper.pdf) · [9 preuves Lean / proofs](uniform-thresholds-and-mean-cost/proof-guide.md)
+
+### EC-05 · [Variation totale et stabilité du coût moyen](../docs/programs/enincacrypto/EC-05.md)
+
+*17 décembre 2026 · 17 December 2026*
+
+Pour un même coût non négatif, si les deux seconds moments sont au plus M et la variation totale vaut δ, l’écart des moyennes est au plus √(Mδ). La constante 1 est optimale. La preuve est analytique.
+
+**[Total variation and stability of mean cost](../docs/programs/enincacrypto/EC-05.en.md)**
+
+For the same nonnegative cost, if both second moments are at most M and total variation is δ, the means differ by at most √(Mδ). The constant 1 is sharp. The proof is analytical.
+
+[PDF français](total-variation/paper.fr.pdf) · [English PDF](total-variation/paper.pdf)
+
+### [Maximum de variables de Bernoulli et probabilité d’une réunion](note-e0352545be7edafd/note.md)
+
+Sans hypothèse d’indépendance, la probabilité d’au moins un succès peut prendre toute valeur entre la plus grande probabilité individuelle et la somme des probabilités plafonnée à 1. La note donne une construction pour chaque valeur. Cette construction reste à formaliser en Lean.
+
+**[The Maximum of Bernoulli Random Variables and the Probability of a Union](note-e0352545be7edafd/note.en.md)**
+
+Without independence, the probability of at least one success ranges from the largest individual probability to the sum capped at one. The note constructs a joint distribution for each value. The construction still awaits Lean formalisation.
+
+[PDF français](note-e0352545be7edafd/paper.fr.pdf) · [English PDF](note-e0352545be7edafd/paper.pdf)

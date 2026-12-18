@@ -1,10 +1,52 @@
 # EnincaCrypto
 
-[Français](README.md) · **English**
+[Français](README.md) · **English** · [Publications and abstracts](preprints/) · [Lean catalogue](docs/CATALOGUE.en.md) · [Programme](docs/PROGRAMME.en.md)
 
-The programme studies the mathematical foundations and long-term security of Bitcoin. See the [Bitcoin research framework](docs/BITCOIN.en.md) and [analytical note EC-05](docs/programs/enincacrypto/EC-05.en.md) on total variation. Lean formalization remains pending.
+**What does a mathematical guarantee tell us about Bitcoin?** A transaction may look stable at one point in time. A computation may be inexpensive on average. In each case, what further assumptions make the guarantee hold across all observations or inputs under consideration?
 
-**When does a cost bound for each input hold uniformly across a family?** EnincaCrypto studies this question with Lean 4. The results address abstract costs and finite probability distributions. They establish no running time for a concrete cryptographic algorithm.
+## Bitcoin · When does a confirmation persist?
+
+Alice sees a transaction in a block followed by six more blocks. Later, Bob checks his own chain. Will he find Alice’s block at the same position?
+
+1. **Identify what must persist.** Removing the last six blocks of Alice’s chain leaves the part to compare with the start of Bob’s chain. This is the [prefix to preserve](preprints/note-f95bc88be9d2fde3/note.en.md).
+2. **Connect the observations.** The model [traces an observed chain back to an honest adoption](preprints/note-bb14b65274b1dc10/note.en.md). This step determines whether a guarantee about adoptions applies to observed chains.
+3. **Cover multiple observations.** If one event guarantees stability for all relevant observations, its failure bound applies to the whole collection. Separate guarantees may require adding up failure probabilities. [Read the overview](preprints/note-47083a21bb23e5fa/note.en.md) · [Check the coverage conditions](preprints/note-9244db78f0a7afc8/note.en.md)
+
+**Scope.** The proofs establish implications in a finite model. Six is an example. These results do not estimate the risk of a reorganisation after six confirmations on the Bitcoin network.
+
+## Computational cost · Is an average enough?
+
+A computation costs 100 units in 1% of cases and zero otherwise. Its mean is 1. Multiplying the rare cost by ten and dividing its probability by ten leaves the mean unchanged while the worst case rises to 1,000.
+
+[When does the mean control the worst case?](docs/MEAN-WORST.en.md) [When does one threshold work for every input?](preprints/uniform-thresholds-and-mean-cost/) [What happens if the probability distribution changes?](docs/programs/enincacrypto/EC-05.en.md)
+
+The [elliptic curve discrete logarithm studies](docs/CATALOGUE.en.md#obstructions-9) examine limitations of specific projections. They establish no attack on Bitcoin keys.
+
+## Reading and verification
+
+[Abstracts and PDFs](preprints/) · [Bitcoin assumptions](docs/BITCOIN.en.md) · [Reviews](docs/REVUE.en.md) · [Credits](ATTRIBUTION.md) · [Licensing](LICENSING.md)
+
+The [catalogue](docs/CATALOGUE.en.md) lists 100 theorems separately verified in Lean 4. The [historical timestamps](evidence/README.md) cover the original 44 only.
+
+<details>
+<summary>Reproduce the Lean checks</summary>
+
+## Reproduce
+
+With Git, Python 3.11 and Elan installed, run the following from the repository root.
+
+```sh
+python3 scripts/check_evidence.py
+(cd lean && lake exe cache get)
+python3 scripts/verify.py
+```
+
+[Verification report](verification/latest.json) · [Axiom audit](verification/axioms.txt) · [Credits](ATTRIBUTION.md#sources-and-attribution) · [Licensing](LICENSING.md)
+
+</details>
+
+<details>
+<summary>Mathematical details on thresholds and costs</summary>
 
 ## [Uniform thresholds and mean cost in finite families](preprints/uniform-thresholds-and-mean-cost/)
 
@@ -23,7 +65,6 @@ $$
 \Pr(C>0)=\frac12,\qquad \mathbb{E}[C]=t.
 $$
 
-The [catalogue](docs/CATALOGUE.en.md) lists 100 theorems separately verified in Lean 4. The [historical timestamps](evidence/README.md) cover the original 44 only.
 
 ## Uniformity
 
@@ -52,17 +93,7 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 [From charged to observed cost](docs/TRANSFER.en.md) · [Expected cost and the worst case](docs/MEAN-WORST.en.md) · [Review history](docs/REVUE.en.md)
 
-## Reproduce
-
-With Git, Python 3.11 and Elan installed, run the following from the repository root.
-
-```sh
-python3 scripts/check_evidence.py
-(cd lean && lake exe cache get)
-python3 scripts/verify.py
-```
-
-[Verification report](verification/latest.json) · [Axiom audit](verification/axioms.txt) · [Credits](ATTRIBUTION.md#sources-and-attribution) · [Licensing](LICENSING.md)
+</details>
 
 ## Research notes
 

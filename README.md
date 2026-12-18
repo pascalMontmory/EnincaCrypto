@@ -1,8 +1,53 @@
 # EnincaCrypto
 
-**Français · [English](README.en.md)**
+**Français** · [English](README.en.md) · [Publications et résumés](preprints/) · [100 théorèmes](docs/CATALOGUE.md) · [Programme](docs/PROGRAMME.md)
 
-Le programme étudie les fondements mathématiques et la sécurité à long terme de Bitcoin. Lire le [référentiel Bitcoin](docs/BITCOIN.md) et la [note analytique EC-05](docs/programs/enincacrypto/EC-05.md) sur la variation totale. Sa formalisation Lean reste à faire.
+**Que peut-on déduire d’une garantie mathématique sur Bitcoin ?** EnincaCrypto étudie deux situations où la réponse dépend des hypothèses. Une transaction peut sembler stable à un instant donné. Un calcul peut être peu coûteux en moyenne. Dans chaque cas, que faut-il de plus pour que la garantie tienne dans toutes les situations considérées ?
+
+## Bitcoin · Quand une confirmation reste-t-elle acquise ?
+
+Alice voit une transaction dans un bloc suivi de six autres blocs. Plus tard, Bob consulte sa propre chaîne. Retrouvera-t-il le bloc d’Alice à la même position ?
+
+1. **Définir ce qui doit rester.** En retirant les six derniers blocs de la chaîne d’Alice, on obtient la partie à comparer au début de la chaîne de Bob. C’est le [préfixe à conserver](preprints/note-f95bc88be9d2fde3/note.md).
+2. **Relier les observations.** Le modèle explique comment [retracer l’adoption d’une chaîne](preprints/note-bb14b65274b1dc10/note.md) par un participant honnête. Cette étape permet de vérifier si une garantie sur les adoptions s’applique aux chaînes observées.
+3. **Passer à plusieurs observations.** Si un même événement garantit la stabilité pour toutes les observations visées, sa borne d’échec vaut pour l’ensemble. Des garanties séparées peuvent imposer de cumuler les risques. [Lire la synthèse](preprints/note-47083a21bb23e5fa/note.md) · [Voir les conditions de couverture](preprints/note-9244db78f0a7afc8/note.md)
+
+**Portée du résultat.** Les preuves établissent des implications dans un modèle fini. Le nombre six illustre la comparaison. Ces travaux ne chiffrent pas le risque de réorganisation après six confirmations sur le réseau Bitcoin.
+
+## Coût des calculs · Une moyenne suffit-elle ?
+
+Un calcul coûte 100 unités dans 1 % des cas et zéro ailleurs. Sa moyenne vaut 1. En multipliant le coût rare par dix et en divisant sa probabilité par dix, on conserve la moyenne tandis que le pire cas passe à 1 000.
+
+Cette séparation motive trois questions. [Quand la moyenne contrôle-t-elle le pire cas ?](docs/MEAN-WORST.md) [Quand un même seuil convient-il à toutes les entrées ?](preprints/uniform-thresholds-and-mean-cost/) [Que devient la moyenne si la loi de probabilité change ?](docs/programs/enincacrypto/EC-05.md)
+
+Les travaux sur le [logarithme discret elliptique](docs/CATALOGUE.md#obstructions-9) examinent les limites de certaines projections. Ils ne démontrent aucune attaque contre les clés Bitcoin.
+
+## Lire et vérifier
+
+[Résumés et PDF](preprints/) · [Hypothèses sur Bitcoin](docs/BITCOIN.md) · [Relectures](docs/REVUE.md) · [Sources](ATTRIBUTION.md) · [Licences](LICENSING.md)
+
+Le [catalogue](docs/CATALOGUE.md) relie chaque théorème à son code Lean. Les notes précisent les hypothèses et les étapes encore analytiques. Les [horodatages historiques](evidence/README.md) couvrent les 44 premiers théorèmes, dont 17 horodatés via Bitcoin le 12 décembre 2026.
+
+<details>
+<summary>Reproduire les vérifications Lean</summary>
+
+## Reproduire
+
+Avec Git, Python 3.11 et Elan, depuis la racine du dépôt, exécuter les commandes suivantes. Le manifeste fige les dépendances de Lean 4.8.0.
+
+```sh
+(cd lean && lake exe cache get)
+python3 scripts/verify.py
+```
+
+Le vérificateur reconstruit les modules dans un espace séparé et produit [le rapport](verification/latest.json), [le journal](verification/build.log) et [l'audit des axiomes](verification/axioms.txt). Une nouvelle exécution modifie les horodatages locaux.
+
+Pour approfondir, lire [le transfert des bornes](docs/TRANSFER.md) puis [la distinction entre moyenne et pire cas](docs/MEAN-WORST.md). Voir les [licences](LICENSING.md).
+
+</details>
+
+<details>
+<summary>Détail mathématique des seuils et des coûts</summary>
 
 ## [Seuils uniformes et coût moyen dans les familles finies](preprints/uniform-thresholds-and-mean-cost/)
 
@@ -10,9 +55,7 @@ Le programme étudie les fondements mathématiques et la sécurité à long term
 
 **Quand une estimation du coût pour chaque entrée vaut-elle pour toutes les entrées à la fois ?** Ce dépôt étudie la question en Lean 4, à partir de modèles mathématiques de coût issus des discussions sur le logarithme discret elliptique.
 
-[100 théorèmes](docs/CATALOGUE.md) · [Programme et initiatives](docs/PROGRAMME.md) · [Relectures et preuves](docs/REVUE.md) · [Sources](ATTRIBUTION.md)
 
-[Chronologie et reçus / Evidence timeline](evidence/README.md) · 17 théorèmes horodatés via Bitcoin le 12 décembre 2026, inclus dans les 44 enregistrés via Securaw le 16 décembre.
 
 ## Que dit un quantile sur la moyenne ?
 
@@ -106,18 +149,7 @@ Une borne de taux zéro pour chaque entrée fixe ne suffit donc pas à garantir 
 
 Pour interpréter le quotient comme un taux de croissance, on utilise une échelle finalement positive. L'équivalence formelle elle-même ne demande aucune croissance de s. Elle ne démontre ni borne de complexité pour un algorithme concret ni résolution de l'ECDLP.
 
-## Reproduire
-
-Avec Git, Python 3.11 et Elan, depuis la racine du dépôt, exécuter les commandes suivantes. Le manifeste fige les dépendances de Lean 4.8.0.
-
-```sh
-(cd lean && lake exe cache get)
-python3 scripts/verify.py
-```
-
-Le vérificateur reconstruit les modules dans un espace séparé et produit [le rapport](verification/latest.json), [le journal](verification/build.log) et [l'audit des axiomes](verification/axioms.txt). Une nouvelle exécution modifie les horodatages locaux.
-
-Pour approfondir, lire [le transfert des bornes](docs/TRANSFER.md) puis [la distinction entre moyenne et pire cas](docs/MEAN-WORST.md). Voir les [licences](LICENSING.md).
+</details>
 
 ## Notes de recherche
 
