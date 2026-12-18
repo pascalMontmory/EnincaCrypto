@@ -17,7 +17,7 @@ flowchart TB
   P --> A1
   A2["EC-B03 · Schnorr signatures · 0"]
   P --> A2
-  A3["EC-B04 · Tagged hashing · 0"]
+  A3["EC-B04 · Tagged hashing · 4"]
   P --> A3
   A4["EC-B05 · Probabilistic consensus · 43"]
   P --> A4
@@ -33,9 +33,9 @@ The initial corpus includes 44 historical results and 4 on uniformity. Laborator
 
 ```mermaid
 flowchart TB
-  T["Lean · 100"]
+  T["Lean · 104"]
   H["Historical corpus · 48"]
-  R["Integrated results · 52"]
+  R["Integrated results · 56"]
   T --> H
   T --> R
   G0["EC-01 · 3"]
@@ -46,8 +46,10 @@ flowchart TB
   R --> G2
   G3["EC-04 · 1"]
   R --> G3
-  G4["EC-B05 · 43"]
+  G4["EC-B04 · 4"]
   R --> G4
+  G5["EC-B05 · 43"]
+  R --> G5
 ```
 
 ## 3. Documented dependencies

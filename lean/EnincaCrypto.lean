@@ -10,3 +10,4 @@ import EnincaCrypto.Coverage
 import EnincaCrypto.Observation
 import EnincaCrypto.LongPrefix
 import EnincaCrypto.Simultaneous
+import EnincaCrypto.TaggedInput

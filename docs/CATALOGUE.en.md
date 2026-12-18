@@ -183,3 +183,10 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.terminal_separation`](../lean/EnincaCrypto/Simultaneous.lean#L111)
 - [`EnincaCrypto.strict_adoption`](../lean/EnincaCrypto/Simultaneous.lean#L124)
 - [`EnincaCrypto.historical_separation`](../lean/EnincaCrypto/Simultaneous.lean#L132)
+
+## TaggedInput (4)
+
+- [`EnincaCrypto.tagged_input_eq_iff`](../lean/EnincaCrypto/TaggedInput.lean#L13)
+- [`EnincaCrypto.tagged_input_injective_iff`](../lean/EnincaCrypto/TaggedInput.lean#L27)
+- [`EnincaCrypto.tagged_constant_empty`](../lean/EnincaCrypto/TaggedInput.lean#L36)
+- [`EnincaCrypto.tagged_variable_width`](../lean/EnincaCrypto/TaggedInput.lean#L47)

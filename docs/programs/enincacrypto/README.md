@@ -4,6 +4,10 @@
 
 Choisir une question pour lire le résultat et retrouver chaque preuve dans le code Lean.
 
+## EC-B04
+
+- [TaggedInput](EC-B04-TaggedInput.md) · TaggedInput (4)
+
 ## EC-B05 · Consensus et confirmations
 
 - [Stabilité des confirmations Bitcoin sur un horizon fini](EC-B05.md) · Prefix (8)

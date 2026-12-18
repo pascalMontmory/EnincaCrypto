@@ -230,6 +230,19 @@
         "EnincaCrypto.strict_adoption",
         "EnincaCrypto.historical_separation"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/TaggedInput.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.tagged_input_eq_iff",
+        "EnincaCrypto.tagged_input_injective_iff",
+        "EnincaCrypto.tagged_constant_empty",
+        "EnincaCrypto.tagged_variable_width"
+      ]
     }
   ]
 }

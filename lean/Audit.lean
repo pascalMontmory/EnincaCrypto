@@ -100,3 +100,7 @@ import EnincaCrypto
 #print axioms EnincaCrypto.terminal_separation
 #print axioms EnincaCrypto.strict_adoption
 #print axioms EnincaCrypto.historical_separation
+#print axioms EnincaCrypto.tagged_input_eq_iff
+#print axioms EnincaCrypto.tagged_input_injective_iff
+#print axioms EnincaCrypto.tagged_constant_empty
+#print axioms EnincaCrypto.tagged_variable_width
