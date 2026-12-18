@@ -59,6 +59,14 @@
     "MeanWorst.uniform_factor_iff"
   ],
   "reviewed": {
+    "EnincaCrypto.KeyPath.InputIndex.boundaries": "EC-B07",
+    "EnincaCrypto.KeyPath.InputIndex.byte": "EC-B07",
+    "EnincaCrypto.KeyPath.InputIndex.canonical_message": "EC-B07",
+    "EnincaCrypto.KeyPath.InputIndex.constructed": "EC-B07",
+    "EnincaCrypto.KeyPath.InputIndex.field_slice": "EC-B07",
+    "EnincaCrypto.KeyPath.InputIndex.independent": "EC-B07",
+    "EnincaCrypto.KeyPath.InputIndex.restore": "EC-B07",
+    "EnincaCrypto.KeyPath.InputIndex.width": "EC-B07",
     "EnincaCrypto.KeyPath.accept_exact": "EC-B07",
     "EnincaCrypto.KeyPath.always_true": "EC-B07",
     "EnincaCrypto.KeyPath.bad_length": "EC-B07",

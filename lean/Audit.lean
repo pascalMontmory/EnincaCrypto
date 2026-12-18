@@ -156,3 +156,11 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.single
 #print axioms EnincaCrypto.KeyPath.always_true
 #print axioms EnincaCrypto.KeyPath.long_domain
+#print axioms EnincaCrypto.KeyPath.InputIndex.byte
+#print axioms EnincaCrypto.KeyPath.InputIndex.width
+#print axioms EnincaCrypto.KeyPath.InputIndex.restore
+#print axioms EnincaCrypto.KeyPath.InputIndex.boundaries
+#print axioms EnincaCrypto.KeyPath.InputIndex.field_slice
+#print axioms EnincaCrypto.KeyPath.InputIndex.constructed
+#print axioms EnincaCrypto.KeyPath.InputIndex.canonical_message
+#print axioms EnincaCrypto.KeyPath.InputIndex.independent

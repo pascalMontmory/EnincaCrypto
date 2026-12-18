@@ -15,3 +15,4 @@ import EnincaCrypto.Canonical
 import EnincaCrypto.Precheck
 import EnincaCrypto.Scope
 import EnincaCrypto.Composition
+import EnincaCrypto.InputIndex

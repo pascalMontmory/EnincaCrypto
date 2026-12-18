@@ -32,6 +32,7 @@ Choose a question to read the result and find each proof in the Lean source.
 ## EC-B07
 
 - [Composition](EC-B07-Composition.en.md) · Composition (17)
+- [InputIndex](EC-B07-InputIndex.en.md) · InputIndex (8)
 
 ## Thresholds, means and probability
 

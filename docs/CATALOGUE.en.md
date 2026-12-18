@@ -260,3 +260,14 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.single`](../lean/EnincaCrypto/Composition.lean#L248)
 - [`EnincaCrypto.KeyPath.always_true`](../lean/EnincaCrypto/Composition.lean#L261)
 - [`EnincaCrypto.KeyPath.long_domain`](../lean/EnincaCrypto/Composition.lean#L266)
+
+## InputIndex (8)
+
+- [`EnincaCrypto.KeyPath.InputIndex.byte`](../lean/EnincaCrypto/InputIndex.lean#L15)
+- [`EnincaCrypto.KeyPath.InputIndex.width`](../lean/EnincaCrypto/InputIndex.lean#L17)
+- [`EnincaCrypto.KeyPath.InputIndex.restore`](../lean/EnincaCrypto/InputIndex.lean#L19)
+- [`EnincaCrypto.KeyPath.InputIndex.boundaries`](../lean/EnincaCrypto/InputIndex.lean#L24)
+- [`EnincaCrypto.KeyPath.InputIndex.field_slice`](../lean/EnincaCrypto/InputIndex.lean#L35)
+- [`EnincaCrypto.KeyPath.InputIndex.constructed`](../lean/EnincaCrypto/InputIndex.lean#L57)
+- [`EnincaCrypto.KeyPath.InputIndex.canonical_message`](../lean/EnincaCrypto/InputIndex.lean#L81)
+- [`EnincaCrypto.KeyPath.InputIndex.independent`](../lean/EnincaCrypto/InputIndex.lean#L103)

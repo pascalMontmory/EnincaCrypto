@@ -331,6 +331,23 @@
         "EnincaCrypto.KeyPath.always_true",
         "EnincaCrypto.KeyPath.long_domain"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/InputIndex.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.InputIndex.byte",
+        "EnincaCrypto.KeyPath.InputIndex.width",
+        "EnincaCrypto.KeyPath.InputIndex.restore",
+        "EnincaCrypto.KeyPath.InputIndex.boundaries",
+        "EnincaCrypto.KeyPath.InputIndex.field_slice",
+        "EnincaCrypto.KeyPath.InputIndex.constructed",
+        "EnincaCrypto.KeyPath.InputIndex.canonical_message",
+        "EnincaCrypto.KeyPath.InputIndex.independent"
+      ]
     }
   ]
 }
