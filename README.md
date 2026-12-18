@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [La stabilité future des chaînes implique-t-elle leur accord simultané ?](preprints/note-f99bf66978ab79ec/note.md) · [PDF](preprints/note-f99bf66978ab79ec/paper.fr.pdf)
+
 - [Stabilité des préfixes lors de lectures simultanées](preprints/note-ff77bb96024e36a6/note.md) · [PDF](preprints/note-ff77bb96024e36a6/paper.fr.pdf)
 
 - [Retrait des derniers blocs et conservation du préfixe d’une chaîne](preprints/note-f95bc88be9d2fde3/note.md) · [PDF](preprints/note-f95bc88be9d2fde3/paper.fr.pdf)
