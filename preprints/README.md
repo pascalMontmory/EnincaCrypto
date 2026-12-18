@@ -135,3 +135,5 @@ La spécification BIP 340 — Schnorr Signatures for secp256k1 décrit un algori
 The BIP 340 — Schnorr Signatures for secp256k1 specification describes an algorithm that constructs a 64-byte signature and then verifies it before returning it. The question addressed here is whether the intermediate signature already satisfies all verification conditions.
 
 [PDF français](note-9550a1dc0733fe83/paper.fr.pdf) · [English PDF](note-9550a1dc0733fe83/paper.pdf) · [Lean](../lean/EnincaCrypto/Precheck.lean)
+
+- [Français](note-c018ff6be3de1dba/note.md) · [PDF](note-c018ff6be3de1dba/paper.fr.pdf) · [English](note-c018ff6be3de1dba/note.en.md) · [PDF](note-c018ff6be3de1dba/paper.pdf)

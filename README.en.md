@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [BIP 340 — When Is the x-Coordinate Sufficient to Recover a Point?](preprints/note-c018ff6be3de1dba/note.en.md) · [PDF](preprints/note-c018ff6be3de1dba/paper.pdf)
+
 - [BIP 340 — Signature Correctness Before Self-Verification](preprints/note-9550a1dc0733fe83/note.en.md) · [PDF](preprints/note-9550a1dc0733fe83/paper.pdf)
 
 - [Separation of Tagged Hash Inputs in Bitcoin](preprints/note-e2587a0b2c798901/note.en.md) · [PDF](preprints/note-e2587a0b2c798901/paper.pdf)
