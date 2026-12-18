@@ -66,6 +66,8 @@ python3 scripts/verify.py
 
 ## Research notes
 
+- [Temporal Provenance of Honest Chains and the Common Prefix Property](preprints/note-bb14b65274b1dc10/note.en.md) · [PDF](preprints/note-bb14b65274b1dc10/paper.pdf)
+
 - [Temporal Coverage and Prefix Stability in a Blockchain Model](preprints/note-9244db78f0a7afc8/note.en.md) · [PDF](preprints/note-9244db78f0a7afc8/paper.pdf)
 
 - [Common Prefix and Preservation of the Genesis Block](preprints/note-eb9313aa61069ffe/note.en.md) · [PDF](preprints/note-eb9313aa61069ffe/paper.pdf)

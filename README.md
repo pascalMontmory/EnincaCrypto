@@ -121,6 +121,8 @@ Pour approfondir, lire [le transfert des bornes](docs/TRANSFER.md) puis [la dist
 
 ## Notes de recherche
 
+- [Provenance temporelle des chaînes honnêtes et préfixe commun](preprints/note-bb14b65274b1dc10/note.md) · [PDF](preprints/note-bb14b65274b1dc10/paper.fr.pdf)
+
 - [Couverture temporelle et stabilité des préfixes dans un modèle de blockchain](preprints/note-9244db78f0a7afc8/note.md) · [PDF](preprints/note-9244db78f0a7afc8/paper.fr.pdf)
 
 - [Préfixe commun et conservation du bloc de genèse](preprints/note-eb9313aa61069ffe/note.md) · [PDF](preprints/note-eb9313aa61069ffe/paper.fr.pdf)

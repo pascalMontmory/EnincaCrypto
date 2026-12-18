@@ -12,3 +12,5 @@
 - [Français](note-eb9313aa61069ffe/note.md) · [PDF](note-eb9313aa61069ffe/paper.fr.pdf) · [English](note-eb9313aa61069ffe/note.en.md) · [PDF](note-eb9313aa61069ffe/paper.pdf)
 
 - [Français](note-9244db78f0a7afc8/note.md) · [PDF](note-9244db78f0a7afc8/paper.fr.pdf) · [English](note-9244db78f0a7afc8/note.en.md) · [PDF](note-9244db78f0a7afc8/paper.pdf)
+
+- [Français](note-bb14b65274b1dc10/note.md) · [PDF](note-bb14b65274b1dc10/paper.fr.pdf) · [English](note-bb14b65274b1dc10/note.en.md) · [PDF](note-bb14b65274b1dc10/paper.pdf)
