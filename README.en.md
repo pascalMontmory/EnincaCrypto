@@ -23,7 +23,7 @@ $$
 \Pr(C>0)=\frac12,\qquad \mathbb{E}[C]=t.
 $$
 
-The [catalogue](docs/CATALOGUE.en.md) lists 57 theorems, including 44 historical results, four [uniformity results](lean/EnincaCrypto/Uniformity.lean) and the nine above. The [historical timestamps](evidence/README.md) cover the original 44 only.
+The [catalogue](docs/CATALOGUE.en.md) lists 90 theorems separately verified in Lean 4. The [historical timestamps](evidence/README.md) cover the original 44 only.
 
 ## Uniformity
 

@@ -106,3 +106,51 @@ Inégalité sur les exposants pour $b\ge 0$ et $m,t>0$, identité polynomiale de
 [Critère uniforme de troncature](programs/enincacrypto/EC-04.md)
 
 - [`EnincaCrypto.uniform_truncation_iff`](../lean/EnincaCrypto/UniformTruncation.lean#L11)
+
+## Prefix (8)
+
+- [`EnincaCrypto.prune_short`](../lean/EnincaCrypto/Prefix.lean#L33)
+- [`EnincaCrypto.ordered_inRound`](../lean/EnincaCrypto/Prefix.lean#L36)
+- [`EnincaCrypto.ordered_persists`](../lean/EnincaCrypto/Prefix.lean#L40)
+- [`EnincaCrypto.round_separation`](../lean/EnincaCrypto/Prefix.lean#L51)
+- [`EnincaCrypto.round_failure_bound`](../lean/EnincaCrypto/Prefix.lean#L72)
+- [`EnincaCrypto.shared_event_bound`](../lean/EnincaCrypto/Prefix.lean#L83)
+- [`EnincaCrypto.intervalGood_subset`](../lean/EnincaCrypto/Prefix.lean#L93)
+- [`EnincaCrypto.two_event_loss`](../lean/EnincaCrypto/Prefix.lean#L100)
+
+## Genesis (4)
+
+- [`EnincaCrypto.genesis_prefix_iff`](../lean/EnincaCrypto/Genesis.lean#L16)
+- [`EnincaCrypto.ordered_genesis_iff`](../lean/EnincaCrypto/Genesis.lean#L25)
+- [`EnincaCrypto.distinct_genesis`](../lean/EnincaCrypto/Genesis.lean#L38)
+- [`EnincaCrypto.ordered_genesis_separation`](../lean/EnincaCrypto/Genesis.lean#L45)
+
+## Coverage (7)
+
+- [`EnincaCrypto.intervalGood_offsets`](../lean/EnincaCrypto/Coverage.lean#L9)
+- [`EnincaCrypto.intervalGood_separate`](../lean/EnincaCrypto/Coverage.lean#L21)
+- [`EnincaCrypto.intervalGood_cover_iff`](../lean/EnincaCrypto/Coverage.lean#L31)
+- [`EnincaCrypto.intervalGood_left_gap`](../lean/EnincaCrypto/Coverage.lean#L45)
+- [`EnincaCrypto.intervalGood_right_gap`](../lean/EnincaCrypto/Coverage.lean#L50)
+- [`EnincaCrypto.intervalGood_empty`](../lean/EnincaCrypto/Coverage.lean#L55)
+- [`EnincaCrypto.covered_prefix`](../lean/EnincaCrypto/Coverage.lean#L68)
+
+## Observation (9)
+
+- [`EnincaCrypto.state_origin`](../lean/EnincaCrypto/Observation.lean#L28)
+- [`EnincaCrypto.history_admissible`](../lean/EnincaCrypto/Observation.lean#L67)
+- [`EnincaCrypto.observed_admissible`](../lean/EnincaCrypto/Observation.lean#L77)
+- [`EnincaCrypto.simultaneous_admissible`](../lean/EnincaCrypto/Observation.lean#L88)
+- [`EnincaCrypto.initial_prefix`](../lean/EnincaCrypto/Observation.lean#L93)
+- [`EnincaCrypto.observed_prefix`](../lean/EnincaCrypto/Observation.lean#L103)
+- [`EnincaCrypto.initial_without_adoption`](../lean/EnincaCrypto/Observation.lean#L130)
+- [`EnincaCrypto.single_round_shift`](../lean/EnincaCrypto/Observation.lean#L146)
+- [`EnincaCrypto.replaced_chain`](../lean/EnincaCrypto/Observation.lean#L162)
+
+## LongPrefix (5)
+
+- [`EnincaCrypto.long_split_iff`](../lean/EnincaCrypto/LongPrefix.lean#L9)
+- [`EnincaCrypto.long_length`](../lean/EnincaCrypto/LongPrefix.lean#L24)
+- [`EnincaCrypto.long_position`](../lean/EnincaCrypto/LongPrefix.lean#L31)
+- [`EnincaCrypto.long_last`](../lean/EnincaCrypto/LongPrefix.lean#L41)
+- [`EnincaCrypto.long_target_iff`](../lean/EnincaCrypto/LongPrefix.lean#L51)

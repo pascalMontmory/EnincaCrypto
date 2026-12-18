@@ -133,6 +133,84 @@
       "declarations": [
         "EnincaCrypto.uniform_truncation_iff"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Prefix.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.prune_short",
+        "EnincaCrypto.ordered_inRound",
+        "EnincaCrypto.ordered_persists",
+        "EnincaCrypto.round_separation",
+        "EnincaCrypto.round_failure_bound",
+        "EnincaCrypto.shared_event_bound",
+        "EnincaCrypto.intervalGood_subset",
+        "EnincaCrypto.two_event_loss"
+      ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Genesis.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.genesis_prefix_iff",
+        "EnincaCrypto.ordered_genesis_iff",
+        "EnincaCrypto.distinct_genesis",
+        "EnincaCrypto.ordered_genesis_separation"
+      ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Coverage.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.intervalGood_offsets",
+        "EnincaCrypto.intervalGood_separate",
+        "EnincaCrypto.intervalGood_cover_iff",
+        "EnincaCrypto.intervalGood_left_gap",
+        "EnincaCrypto.intervalGood_right_gap",
+        "EnincaCrypto.intervalGood_empty",
+        "EnincaCrypto.covered_prefix"
+      ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Observation.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.state_origin",
+        "EnincaCrypto.history_admissible",
+        "EnincaCrypto.observed_admissible",
+        "EnincaCrypto.simultaneous_admissible",
+        "EnincaCrypto.initial_prefix",
+        "EnincaCrypto.observed_prefix",
+        "EnincaCrypto.initial_without_adoption",
+        "EnincaCrypto.single_round_shift",
+        "EnincaCrypto.replaced_chain"
+      ]
+    },
+    {
+      "file": "lean/EnincaCrypto/LongPrefix.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.long_split_iff",
+        "EnincaCrypto.long_length",
+        "EnincaCrypto.long_position",
+        "EnincaCrypto.long_last",
+        "EnincaCrypto.long_target_iff"
+      ]
     }
   ]
 }
