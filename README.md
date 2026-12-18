@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Stabilité des préfixes lors de lectures simultanées](preprints/note-ff77bb96024e36a6/note.md) · [PDF](preprints/note-ff77bb96024e36a6/paper.fr.pdf)
+
 - [Retrait des derniers blocs et conservation du préfixe d’une chaîne](preprints/note-f95bc88be9d2fde3/note.md) · [PDF](preprints/note-f95bc88be9d2fde3/paper.fr.pdf)
 
 - [Provenance temporelle des chaînes honnêtes et préfixe commun](preprints/note-bb14b65274b1dc10/note.md) · [PDF](preprints/note-bb14b65274b1dc10/paper.fr.pdf)

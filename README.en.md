@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Prefix Stability Under Simultaneous Reads](preprints/note-ff77bb96024e36a6/note.en.md) · [PDF](preprints/note-ff77bb96024e36a6/paper.pdf)
+
 - [Removing the Last Blocks and Preserving the Prefix of a Chain](preprints/note-f95bc88be9d2fde3/note.en.md) · [PDF](preprints/note-f95bc88be9d2fde3/paper.pdf)
 
 - [Temporal Provenance of Honest Chains and the Common Prefix Property](preprints/note-bb14b65274b1dc10/note.en.md) · [PDF](preprints/note-bb14b65274b1dc10/paper.pdf)
