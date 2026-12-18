@@ -6,7 +6,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 
 ## EC-B01
 
-- [Canonical](EC-B01-Canonical.md) · Canonical (12)
+- [BIP 340 — Quand l’abscisse suffit-elle à restituer un point ?](EC-B01-Canonical.md) · Canonical (12)
 
 ## EC-B02
 

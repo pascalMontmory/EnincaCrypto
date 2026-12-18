@@ -195,6 +195,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## Canonical (12)
 
+[BIP 340 — When Is the x-Coordinate Sufficient to Recover a Point?](../preprints/note-c018ff6be3de1dba/note.en.md)
+
 - [`EnincaCrypto.evenRoot_zero`](../lean/EnincaCrypto/Canonical.lean#L13)
 - [`EnincaCrypto.evenRoot_sq`](../lean/EnincaCrypto/Canonical.lean#L16)
 - [`EnincaCrypto.neg_even_iff`](../lean/EnincaCrypto/Canonical.lean#L22)

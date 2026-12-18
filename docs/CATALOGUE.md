@@ -195,6 +195,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## Canonical (12)
 
+[BIP 340 — Quand l’abscisse suffit-elle à restituer un point ?](../preprints/note-c018ff6be3de1dba/note.md)
+
 - [`EnincaCrypto.evenRoot_zero`](../lean/EnincaCrypto/Canonical.lean#L13)
 - [`EnincaCrypto.evenRoot_sq`](../lean/EnincaCrypto/Canonical.lean#L16)
 - [`EnincaCrypto.neg_even_iff`](../lean/EnincaCrypto/Canonical.lean#L22)

@@ -1,8 +1,10 @@
-# EC-B01 · Canonical
+# EC-B01 · BIP 340 — When Is the x-Coordinate Sufficient to Recover a Point?
 
 [Français](EC-B01-Canonical.md) · [English](EC-B01-Canonical.en.md) · [Index](README.en.md)
 
+The BIP 340 specification represents a public key by the 32-byte encoding of its x-coordinate. During decoding, the `lift_x` function selects the point whose canonical y-coordinate is even. This convention is used in Schnorr signature verification and in the reconstruction of the Taproot internal key.
 
+[Read the study](../../../preprints/note-c018ff6be3de1dba/note.en.md) · [PDF](../../../preprints/note-c018ff6be3de1dba/paper.pdf)
 
 ## Lean 4 · Canonical (12)
 

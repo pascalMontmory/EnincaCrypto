@@ -6,7 +6,7 @@ Choose a question to read the result and find each proof in the Lean source.
 
 ## EC-B01
 
-- [Canonical](EC-B01-Canonical.en.md) · Canonical (12)
+- [BIP 340 — When Is the x-Coordinate Sufficient to Recover a Point?](EC-B01-Canonical.en.md) · Canonical (12)
 
 ## EC-B02
 

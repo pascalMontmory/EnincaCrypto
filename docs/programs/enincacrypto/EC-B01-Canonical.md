@@ -1,8 +1,10 @@
-# EC-B01 · Canonical
+# EC-B01 · BIP 340 — Quand l’abscisse suffit-elle à restituer un point ?
 
 [Français](EC-B01-Canonical.md) · [English](EC-B01-Canonical.en.md) · [Index](README.md)
 
+La spécification BIP 340 représente une clé publique par les 32 octets de son abscisse. Lors du décodage, la fonction `lift_x` sélectionne le point dont l’ordonnée canonique est paire. Cette convention intervient dans la vérification des signatures de Schnorr et dans la reconstruction de la clé interne de Taproot.
 
+[Lire la note](../../../preprints/note-c018ff6be3de1dba/note.md) · [PDF](../../../preprints/note-c018ff6be3de1dba/paper.fr.pdf)
 
 ## Lean 4 · Canonical (12)
 

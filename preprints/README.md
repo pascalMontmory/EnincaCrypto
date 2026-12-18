@@ -136,4 +136,12 @@ The BIP 340 — Schnorr Signatures for secp256k1 specification describes an algo
 
 [PDF français](note-9550a1dc0733fe83/paper.fr.pdf) · [English PDF](note-9550a1dc0733fe83/paper.pdf) · [Lean](../lean/EnincaCrypto/Precheck.lean)
 
-- [Français](note-c018ff6be3de1dba/note.md) · [PDF](note-c018ff6be3de1dba/paper.fr.pdf) · [English](note-c018ff6be3de1dba/note.en.md) · [PDF](note-c018ff6be3de1dba/paper.pdf)
+### [BIP 340 — Quand l’abscisse suffit-elle à restituer un point ?](note-c018ff6be3de1dba/note.md)
+
+La spécification BIP 340 représente une clé publique par les 32 octets de son abscisse. Lors du décodage, la fonction `lift_x` sélectionne le point dont l’ordonnée canonique est paire. Cette convention intervient dans la vérification des signatures de Schnorr et dans la reconstruction de la clé interne de Taproot.
+
+**[BIP 340 — When Is the x-Coordinate Sufficient to Recover a Point?](note-c018ff6be3de1dba/note.en.md)**
+
+The BIP 340 specification represents a public key by the 32-byte encoding of its x-coordinate. During decoding, the `lift_x` function selects the point whose canonical y-coordinate is even. This convention is used in Schnorr signature verification and in the reconstruction of the Taproot internal key.
+
+[PDF français](note-c018ff6be3de1dba/paper.fr.pdf) · [English PDF](note-c018ff6be3de1dba/paper.pdf) · [Lean](../lean/EnincaCrypto/Canonical.lean)
