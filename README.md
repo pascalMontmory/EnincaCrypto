@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Taproot — Fidélité de l’index d’entrée dans le message de signature](preprints/note-47380f7842e18eb5/note.md) · [PDF](preprints/note-47380f7842e18eb5/paper.fr.pdf)
+
 - [BIP 340 — Quand l’abscisse suffit-elle à restituer un point ?](preprints/note-c018ff6be3de1dba/note.md) · [PDF](preprints/note-c018ff6be3de1dba/paper.fr.pdf)
 
 - [BIP 340 — Correction de la signature avant autovérification](preprints/note-9550a1dc0733fe83/note.md) · [PDF](preprints/note-9550a1dc0733fe83/paper.fr.pdf)

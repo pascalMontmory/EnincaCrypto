@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Taproot — Fidelity of the Input Index in the Signature Message](preprints/note-47380f7842e18eb5/note.en.md) · [PDF](preprints/note-47380f7842e18eb5/paper.pdf)
+
 - [BIP 340 — When Is the x-Coordinate Sufficient to Recover a Point?](preprints/note-c018ff6be3de1dba/note.en.md) · [PDF](preprints/note-c018ff6be3de1dba/paper.pdf)
 
 - [BIP 340 — Signature Correctness Before Self-Verification](preprints/note-9550a1dc0733fe83/note.en.md) · [PDF](preprints/note-9550a1dc0733fe83/paper.pdf)

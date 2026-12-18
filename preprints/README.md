@@ -145,3 +145,5 @@ La spécification BIP 340 représente une clé publique par les 32 octets de son
 The BIP 340 specification represents a public key by the 32-byte encoding of its x-coordinate. During decoding, the `lift_x` function selects the point whose canonical y-coordinate is even. This convention is used in Schnorr signature verification and in the reconstruction of the Taproot internal key.
 
 [PDF français](note-c018ff6be3de1dba/paper.fr.pdf) · [English PDF](note-c018ff6be3de1dba/paper.pdf) · [Lean](../lean/EnincaCrypto/Canonical.lean)
+
+- [Français](note-47380f7842e18eb5/note.md) · [PDF](note-47380f7842e18eb5/paper.fr.pdf) · [English](note-47380f7842e18eb5/note.en.md) · [PDF](note-47380f7842e18eb5/paper.pdf)
