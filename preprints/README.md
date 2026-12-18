@@ -114,4 +114,14 @@ Without independence, the probability of at least one success ranges from the la
 
 [PDF français](note-e0352545be7edafd/paper.fr.pdf) · [English PDF](note-e0352545be7edafd/paper.pdf)
 
-- [Français](note-e2587a0b2c798901/note.md) · [PDF](note-e2587a0b2c798901/paper.fr.pdf) · [English](note-e2587a0b2c798901/note.en.md) · [PDF](note-e2587a0b2c798901/paper.pdf)
+## Autres études · Other studies
+
+### [Séparation des entrées du hachage étiqueté dans Bitcoin](note-e2587a0b2c798901/note.md)
+
+Le hachage étiqueté employé dans Bitcoin ajoute au message un préfixe constitué de deux copies de l’empreinte d’une étiquette. Cette construction permet de caractériser exactement les couples formés d’une étiquette et d’un message qui produisent la même suite d’octets avant le hachage final.
+
+**[Separation of Tagged Hash Inputs in Bitcoin](note-e2587a0b2c798901/note.en.md)**
+
+Tagged hashing in Bitcoin prepends two copies of a tag digest to the message. This construction allows an exact characterization of the tag–message pairs that produce the same byte sequence before the final hash operation.
+
+[PDF français](note-e2587a0b2c798901/paper.fr.pdf) · [English PDF](note-e2587a0b2c798901/paper.pdf)
