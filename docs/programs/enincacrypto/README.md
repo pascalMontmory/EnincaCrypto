@@ -35,6 +35,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Taproot — Fidélité de l’index d’entrée dans le message de signature](EC-B07-InputIndex.md) · InputIndex (8)
 - [Witness](EC-B07-Witness.md) · Witness (7)
 - [CompactSize](EC-B07-CompactSize.md) · CompactSize (16)
+- [SigMsgLength](EC-B07-SigMsgLength.md) · SigMsgLength (5)
 
 ## Seuils, moyennes et probabilités
 

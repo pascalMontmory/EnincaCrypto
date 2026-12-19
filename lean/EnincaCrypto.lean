@@ -18,3 +18,4 @@ import EnincaCrypto.Composition
 import EnincaCrypto.InputIndex
 import EnincaCrypto.Witness
 import EnincaCrypto.CompactSize
+import EnincaCrypto.SigMsgLength

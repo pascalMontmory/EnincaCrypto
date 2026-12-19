@@ -302,3 +302,11 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.CompactSize.marked`](../lean/EnincaCrypto/CompactSize.lean#L191)
 - [`EnincaCrypto.KeyPath.CompactSize.tables`](../lean/EnincaCrypto/CompactSize.lean#L202)
 - [`EnincaCrypto.KeyPath.CompactSize.boundaries`](../lean/EnincaCrypto/CompactSize.lean#L212)
+
+## SigMsgLength (5)
+
+- [`EnincaCrypto.KeyPath.SigMsgLength.length_exact`](../lean/EnincaCrypto/SigMsgLength.lean#L20)
+- [`EnincaCrypto.KeyPath.SigMsgLength.maximum`](../lean/EnincaCrypto/SigMsgLength.lean#L33)
+- [`EnincaCrypto.KeyPath.SigMsgLength.realized`](../lean/EnincaCrypto/SigMsgLength.lean#L55)
+- [`EnincaCrypto.KeyPath.SigMsgLength.oversized`](../lean/EnincaCrypto/SigMsgLength.lean#L73)
+- [`EnincaCrypto.KeyPath.SigMsgLength.single`](../lean/EnincaCrypto/SigMsgLength.lean#L79)

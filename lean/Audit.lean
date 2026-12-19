@@ -187,3 +187,8 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.CompactSize.marked
 #print axioms EnincaCrypto.KeyPath.CompactSize.tables
 #print axioms EnincaCrypto.KeyPath.CompactSize.boundaries
+#print axioms EnincaCrypto.KeyPath.SigMsgLength.length_exact
+#print axioms EnincaCrypto.KeyPath.SigMsgLength.maximum
+#print axioms EnincaCrypto.KeyPath.SigMsgLength.realized
+#print axioms EnincaCrypto.KeyPath.SigMsgLength.oversized
+#print axioms EnincaCrypto.KeyPath.SigMsgLength.single

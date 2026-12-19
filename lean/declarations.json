@@ -389,6 +389,20 @@
         "EnincaCrypto.KeyPath.CompactSize.tables",
         "EnincaCrypto.KeyPath.CompactSize.boundaries"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/SigMsgLength.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.SigMsgLength.length_exact",
+        "EnincaCrypto.KeyPath.SigMsgLength.maximum",
+        "EnincaCrypto.KeyPath.SigMsgLength.realized",
+        "EnincaCrypto.KeyPath.SigMsgLength.oversized",
+        "EnincaCrypto.KeyPath.SigMsgLength.single"
+      ]
     }
   ]
 }
