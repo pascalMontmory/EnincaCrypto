@@ -364,6 +364,31 @@
         "EnincaCrypto.KeyPath.Witness.annex_bytes",
         "EnincaCrypto.KeyPath.Witness.stale"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/CompactSize.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.CompactSize.byte_bound",
+        "EnincaCrypto.KeyPath.CompactSize.byte_back",
+        "EnincaCrypto.KeyPath.CompactSize.size",
+        "EnincaCrypto.KeyPath.CompactSize.recover",
+        "EnincaCrypto.KeyPath.CompactSize.reconstruct",
+        "EnincaCrypto.KeyPath.CompactSize.body_exact",
+        "EnincaCrypto.KeyPath.CompactSize.restore",
+        "EnincaCrypto.KeyPath.CompactSize.read_exact",
+        "EnincaCrypto.KeyPath.CompactSize.limited_exact",
+        "EnincaCrypto.KeyPath.CompactSize.fe_body",
+        "EnincaCrypto.KeyPath.CompactSize.width",
+        "EnincaCrypto.KeyPath.CompactSize.jumps",
+        "EnincaCrypto.KeyPath.CompactSize.bit_domain",
+        "EnincaCrypto.KeyPath.CompactSize.marked",
+        "EnincaCrypto.KeyPath.CompactSize.tables",
+        "EnincaCrypto.KeyPath.CompactSize.boundaries"
+      ]
     }
   ]
 }

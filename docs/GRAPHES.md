@@ -23,7 +23,7 @@ flowchart TB
   P --> A4
   A5["EC-B06 · Transition post-quantique · 0"]
   P --> A5
-  A6["EC-B07 · Vérification formelle · 32"]
+  A6["EC-B07 · Vérification formelle · 48"]
   P --> A6
 ```
 
@@ -33,9 +33,9 @@ Le corpus initial réunit 44 résultats historiques et 4 sur l’uniformité. Le
 
 ```mermaid
 flowchart TB
-  T["Lean · 171"]
+  T["Lean · 187"]
   H["Corpus historique · 48"]
-  R["Résultats intégrés · 123"]
+  R["Résultats intégrés · 139"]
   T --> H
   T --> R
   G0["EC-01 · 3"]
@@ -56,7 +56,7 @@ flowchart TB
   R --> G7
   G8["EC-B05 · 43"]
   R --> G8
-  G9["EC-B07 · 32"]
+  G9["EC-B07 · 48"]
   R --> G9
 ```
 
