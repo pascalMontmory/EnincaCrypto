@@ -21,3 +21,4 @@ import EnincaCrypto.CompactSize
 import EnincaCrypto.SigMsgLength
 import EnincaCrypto.ScriptPubKey
 import EnincaCrypto.AmountOrigin
+import EnincaCrypto.Lookup

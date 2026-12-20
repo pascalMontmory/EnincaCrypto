@@ -444,6 +444,21 @@
         "EnincaCrypto.KeyPath.AmountOrigin.frame_example",
         "EnincaCrypto.KeyPath.AmountOrigin.rows"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Lookup.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.Lookup.success_iff",
+        "EnincaCrypto.KeyPath.Lookup.refusal_iff",
+        "EnincaCrypto.KeyPath.Lookup.disjoint",
+        "EnincaCrypto.KeyPath.Lookup.agreement",
+        "EnincaCrypto.KeyPath.Lookup.guard_insufficient",
+        "EnincaCrypto.KeyPath.Lookup.presence_insufficient"
+      ]
     }
   ]
 }

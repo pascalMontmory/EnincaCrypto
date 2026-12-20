@@ -215,3 +215,9 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.AmountOrigin.insufficient
 #print axioms EnincaCrypto.KeyPath.AmountOrigin.frame_example
 #print axioms EnincaCrypto.KeyPath.AmountOrigin.rows
+#print axioms EnincaCrypto.KeyPath.Lookup.success_iff
+#print axioms EnincaCrypto.KeyPath.Lookup.refusal_iff
+#print axioms EnincaCrypto.KeyPath.Lookup.disjoint
+#print axioms EnincaCrypto.KeyPath.Lookup.agreement
+#print axioms EnincaCrypto.KeyPath.Lookup.guard_insufficient
+#print axioms EnincaCrypto.KeyPath.Lookup.presence_insufficient

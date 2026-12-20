@@ -339,3 +339,12 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.KeyPath.AmountOrigin.insufficient`](../lean/EnincaCrypto/AmountOrigin.lean#L144)
 - [`EnincaCrypto.KeyPath.AmountOrigin.frame_example`](../lean/EnincaCrypto/AmountOrigin.lean#L172)
 - [`EnincaCrypto.KeyPath.AmountOrigin.rows`](../lean/EnincaCrypto/AmountOrigin.lean#L176)
+
+## Lookup (6)
+
+- [`EnincaCrypto.KeyPath.Lookup.success_iff`](../lean/EnincaCrypto/Lookup.lean#L14)
+- [`EnincaCrypto.KeyPath.Lookup.refusal_iff`](../lean/EnincaCrypto/Lookup.lean#L27)
+- [`EnincaCrypto.KeyPath.Lookup.disjoint`](../lean/EnincaCrypto/Lookup.lean#L49)
+- [`EnincaCrypto.KeyPath.Lookup.agreement`](../lean/EnincaCrypto/Lookup.lean#L55)
+- [`EnincaCrypto.KeyPath.Lookup.guard_insufficient`](../lean/EnincaCrypto/Lookup.lean#L61)
+- [`EnincaCrypto.KeyPath.Lookup.presence_insufficient`](../lean/EnincaCrypto/Lookup.lean#L68)
