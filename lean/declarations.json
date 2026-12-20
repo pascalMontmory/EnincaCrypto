@@ -487,6 +487,26 @@
         "EnincaCrypto.KeyPath.AmountOrigin.extract_range",
         "EnincaCrypto.KeyPath.AmountOrigin.boundaries"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Cache.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.Cache.normal_form",
+        "EnincaCrypto.KeyPath.Cache.fail_transfers",
+        "EnincaCrypto.KeyPath.Cache.fail_iff",
+        "EnincaCrypto.KeyPath.Cache.assert_iff",
+        "EnincaCrypto.KeyPath.Cache.assertion_iff",
+        "EnincaCrypto.KeyPath.Cache.projection",
+        "EnincaCrypto.KeyPath.Cache.fields",
+        "EnincaCrypto.KeyPath.Cache.availability",
+        "EnincaCrypto.KeyPath.Cache.single_boundary",
+        "EnincaCrypto.KeyPath.Cache.read_before_refusal",
+        "EnincaCrypto.KeyPath.Cache.permutation"
+      ]
     }
   ]
 }

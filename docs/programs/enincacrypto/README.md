@@ -41,6 +41,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Lookup](EC-B07-Lookup.md) · Lookup (6)
 - [AgreementConverse](EC-B07-AgreementConverse.md) · AgreementConverse (3)
 - [AmountRange](EC-B07-AmountRange.md) · AmountRange (7)
+- [Cache](EC-B07-Cache.md) · Cache (11)
 
 ## Seuils, moyennes et probabilités
 

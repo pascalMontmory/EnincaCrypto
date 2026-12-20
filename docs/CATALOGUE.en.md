@@ -364,3 +364,17 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.AmountOrigin.wire_byte`](../lean/EnincaCrypto/AmountRange.lean#L46)
 - [`EnincaCrypto.KeyPath.AmountOrigin.extract_range`](../lean/EnincaCrypto/AmountRange.lean#L57)
 - [`EnincaCrypto.KeyPath.AmountOrigin.boundaries`](../lean/EnincaCrypto/AmountRange.lean#L69)
+
+## Cache (11)
+
+- [`EnincaCrypto.KeyPath.Cache.normal_form`](../lean/EnincaCrypto/Cache.lean#L54)
+- [`EnincaCrypto.KeyPath.Cache.fail_transfers`](../lean/EnincaCrypto/Cache.lean#L72)
+- [`EnincaCrypto.KeyPath.Cache.fail_iff`](../lean/EnincaCrypto/Cache.lean#L81)
+- [`EnincaCrypto.KeyPath.Cache.assert_iff`](../lean/EnincaCrypto/Cache.lean#L87)
+- [`EnincaCrypto.KeyPath.Cache.assertion_iff`](../lean/EnincaCrypto/Cache.lean#L93)
+- [`EnincaCrypto.KeyPath.Cache.projection`](../lean/EnincaCrypto/Cache.lean#L102)
+- [`EnincaCrypto.KeyPath.Cache.fields`](../lean/EnincaCrypto/Cache.lean#L128)
+- [`EnincaCrypto.KeyPath.Cache.availability`](../lean/EnincaCrypto/Cache.lean#L165)
+- [`EnincaCrypto.KeyPath.Cache.single_boundary`](../lean/EnincaCrypto/Cache.lean#L179)
+- [`EnincaCrypto.KeyPath.Cache.read_before_refusal`](../lean/EnincaCrypto/Cache.lean#L190)
+- [`EnincaCrypto.KeyPath.Cache.permutation`](../lean/EnincaCrypto/Cache.lean#L201)

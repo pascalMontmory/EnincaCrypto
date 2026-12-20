@@ -231,3 +231,14 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.AmountOrigin.wire_byte
 #print axioms EnincaCrypto.KeyPath.AmountOrigin.extract_range
 #print axioms EnincaCrypto.KeyPath.AmountOrigin.boundaries
+#print axioms EnincaCrypto.KeyPath.Cache.normal_form
+#print axioms EnincaCrypto.KeyPath.Cache.fail_transfers
+#print axioms EnincaCrypto.KeyPath.Cache.fail_iff
+#print axioms EnincaCrypto.KeyPath.Cache.assert_iff
+#print axioms EnincaCrypto.KeyPath.Cache.assertion_iff
+#print axioms EnincaCrypto.KeyPath.Cache.projection
+#print axioms EnincaCrypto.KeyPath.Cache.fields
+#print axioms EnincaCrypto.KeyPath.Cache.availability
+#print axioms EnincaCrypto.KeyPath.Cache.single_boundary
+#print axioms EnincaCrypto.KeyPath.Cache.read_before_refusal
+#print axioms EnincaCrypto.KeyPath.Cache.permutation

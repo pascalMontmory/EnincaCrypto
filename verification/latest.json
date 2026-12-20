@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "started_at": "2026-12-20T05:58:49.109004+00:00",
+  "started_at": "2026-12-20T07:12:33.030369+00:00",
   "status": "passed",
   "lean_version": "Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)",
   "compiler_sha256": "c2059c8da4034467e5f391cfd07b81c4a7b32a7e04ff7e50c7c385993cd77010",
@@ -35,9 +35,9 @@
     }
   ],
   "source_hashes": {
-    "lean/Audit.lean": "3f0732a72b433e08d80b795b0f414458d3a2f3202445a29fd294553c7e9dea00",
+    "lean/Audit.lean": "0faec9b26e93360fcb66c0a77ab910784b58b44d25375d39538f6c524a16c729",
     "lean/ECDLP.lean": "856d405ae941616dd2c76b87ea6a0e1ebfc1cd508d73a084c259856657f62b11",
-    "lean/EnincaCrypto.lean": "85cd98b5f160650afe17c4219510036729bd426db587e032312721e7e6a62a7c",
+    "lean/EnincaCrypto.lean": "f4221a5f0ebfd65678d2cce8ef99fa0f14cbd9780cbcdfb858f333d9977ea83a",
     "lean/lakefile.lean": "7e762f57fa02a4444e648e8bf2833b80c07e146d82c60cef8da193ffb576ed42",
     "lean/ECDLP/ArithmeticPacking.lean": "8da1fffe4057ef10cf4d446d4ce8a62933d3a048a95d3ec09e448455d0f3dc0e",
     "lean/ECDLP/CostTransfer.lean": "99c0cd0ac6667f50bff0f0619e857ecb4a3c4ebf9110f565cd94375d3c0b9050",
@@ -47,6 +47,7 @@
     "lean/EnincaCrypto/AgreementConverse.lean": "54836adff4a9609b4b23fa3afbc2293ce4b028ee1e3c6322c763c041011c9c97",
     "lean/EnincaCrypto/AmountOrigin.lean": "0d8888e2319e0ef3480dbab0fd61e26a100b8b0ca8c4160034514b1bcb150201",
     "lean/EnincaCrypto/AmountRange.lean": "17441dee425435ca38171de51190aec825dae3e898d7dcd34b59e6c84cac1a78",
+    "lean/EnincaCrypto/Cache.lean": "b13edd4580393eca2f983506722740d54693dacf8b9b22b0f427cb5ac817dc4f",
     "lean/EnincaCrypto/Canonical.lean": "90187d1f924c7fc93d0b99ac997cc0b37b6c571dd52a9dc2645d1d478170f645",
     "lean/EnincaCrypto/CompactSize.lean": "52fb404635dbcec7d5acba6ea18a75f3daf47a7e76cbd535e660714dc659b543",
     "lean/EnincaCrypto/Composition.lean": "58ef3d285f189f2c5f3d3d4d72bca4874e2d707f52e9a7852670353e997ae0c0",
@@ -72,14 +73,14 @@
     "lean/lean-toolchain": "61561b06f5587e027815fac8f59bf6ca160dfbf3f7372fc6297664acfd85b8c0",
     "lean/lake-manifest.json": "c262a147fab86c1fbd451983cba801fb3c949303a97025499493ce519997596b",
     "lean/programs.json": "62f4563fae483783f81a4778004f08e9f776401b891ebf2929970eeedac26ee5",
-    "lean/declarations.json": "15d73f9fd75e86c1ac7b100ba186664632d2953316eb1cba4fc9cdbf24ae6131",
+    "lean/declarations.json": "575c29925c1c9be088131bd369008ce10998db9d8acf3997b3704996cdda79b3",
     "scripts/check_evidence.py": "808377cd07beceea6b9effd3fa060107b9492bdb00c0a3786fb73114da4c446e",
     "scripts/graphs.py": "6aa589bbbffb6a93dda5eb907cd84436c02b043df3e851796dec91e7ccf5da6e",
     "scripts/lean_modules.py": "004ccf6799cb92e8a229fa2c38abd5f7049af42d8bfb45b00a3ed0bb22ac4abf",
     "scripts/verify.py": "7ba893fdf1c8ca73ee2297c60ffafcc1f6ad6845b06427436677474c1dae44ea"
   },
-  "theorem_count": 231,
-  "module_count": 32,
+  "theorem_count": 242,
+  "module_count": 33,
   "compiled_modules": [
     "ECDLP/ArithmeticPacking",
     "ECDLP/Obstructions",
@@ -112,6 +113,7 @@
     "EnincaCrypto/Lookup",
     "EnincaCrypto/AgreementConverse",
     "EnincaCrypto/AmountRange",
+    "EnincaCrypto/Cache",
     "EnincaCrypto"
   ],
   "command": "python3 scripts/verify.py",
@@ -1090,6 +1092,53 @@
     "EnincaCrypto.KeyPath.AmountOrigin.boundaries": [
       "propext"
     ],
+    "EnincaCrypto.KeyPath.Cache.normal_form": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.KeyPath.Cache.fail_transfers": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.KeyPath.Cache.fail_iff": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.KeyPath.Cache.assert_iff": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.KeyPath.Cache.assertion_iff": [
+      "propext"
+    ],
+    "EnincaCrypto.KeyPath.Cache.projection": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.KeyPath.Cache.fields": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "EnincaCrypto.KeyPath.Cache.availability": [
+      "propext"
+    ],
+    "EnincaCrypto.KeyPath.Cache.single_boundary": [
+      "propext"
+    ],
+    "EnincaCrypto.KeyPath.Cache.read_before_refusal": [
+      "propext"
+    ],
+    "EnincaCrypto.KeyPath.Cache.permutation": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
     "ECDLPArithmetic.bounded_residue_unique": [],
     "EnincaCrypto.history_admissible": [],
     "EnincaCrypto.same_of_reread": [],
@@ -1142,7 +1191,8 @@
     "EnincaCrypto/Lookup": "8a6fe45d508dac2c147b636839712184d0e710b9d5dda11e631dbfe467b2f6f1",
     "EnincaCrypto/AgreementConverse": "dd68e2dbe9cfa05785ac36d3b44c44657d7292f7f91e7d414150233e7480da0d",
     "EnincaCrypto/AmountRange": "0e560d21aad26ccf55b54a2e911085bc97ec91fd7fe964e6f6e2e6b18a0a4282",
-    "EnincaCrypto": "63f6b25c038fe8d2549ecc543c5870b14d59aaa9a9a67e48bd273ea6dcf0802b"
+    "EnincaCrypto/Cache": "d122f3ce71b35aab795e42f26cfaa5f3c02106393229416923bed10174b2dce1",
+    "EnincaCrypto": "77cc9e3471a0260add011ecf0866a52ff65340b8fbbe5677ac5c2fcb6664aee5"
   },
-  "finished_at": "2026-12-20T06:00:26.349495+00:00"
+  "finished_at": "2026-12-20T07:14:14.928374+00:00"
 }
