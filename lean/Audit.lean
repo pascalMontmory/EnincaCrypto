@@ -203,3 +203,15 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.ScriptPubKey.different
 #print axioms EnincaCrypto.KeyPath.ScriptPubKey.wrong_prefix
 #print axioms EnincaCrypto.KeyPath.ScriptPubKey.truncated
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.filled
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.origin
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.other
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.amount_exact
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.split_table
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.slices
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.extract
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.success
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.single_refused
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.insufficient
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.frame_example
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.rows

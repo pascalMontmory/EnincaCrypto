@@ -37,6 +37,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [CompactSize](EC-B07-CompactSize.md) · CompactSize (16)
 - [SigMsgLength](EC-B07-SigMsgLength.md) · SigMsgLength (5)
 - [ScriptPubKey](EC-B07-ScriptPubKey.md) · ScriptPubKey (11)
+- [AmountOrigin](EC-B07-AmountOrigin.md) · AmountOrigin (12)
 
 ## Seuils, moyennes et probabilités
 

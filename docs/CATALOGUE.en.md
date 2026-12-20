@@ -324,3 +324,18 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.ScriptPubKey.different`](../lean/EnincaCrypto/ScriptPubKey.lean#L130)
 - [`EnincaCrypto.KeyPath.ScriptPubKey.wrong_prefix`](../lean/EnincaCrypto/ScriptPubKey.lean#L136)
 - [`EnincaCrypto.KeyPath.ScriptPubKey.truncated`](../lean/EnincaCrypto/ScriptPubKey.lean#L138)
+
+## AmountOrigin (12)
+
+- [`EnincaCrypto.KeyPath.AmountOrigin.filled`](../lean/EnincaCrypto/AmountOrigin.lean#L32)
+- [`EnincaCrypto.KeyPath.AmountOrigin.origin`](../lean/EnincaCrypto/AmountOrigin.lean#L37)
+- [`EnincaCrypto.KeyPath.AmountOrigin.other`](../lean/EnincaCrypto/AmountOrigin.lean#L46)
+- [`EnincaCrypto.KeyPath.AmountOrigin.amount_exact`](../lean/EnincaCrypto/AmountOrigin.lean#L51)
+- [`EnincaCrypto.KeyPath.AmountOrigin.split_table`](../lean/EnincaCrypto/AmountOrigin.lean#L66)
+- [`EnincaCrypto.KeyPath.AmountOrigin.slices`](../lean/EnincaCrypto/AmountOrigin.lean#L77)
+- [`EnincaCrypto.KeyPath.AmountOrigin.extract`](../lean/EnincaCrypto/AmountOrigin.lean#L86)
+- [`EnincaCrypto.KeyPath.AmountOrigin.success`](../lean/EnincaCrypto/AmountOrigin.lean#L116)
+- [`EnincaCrypto.KeyPath.AmountOrigin.single_refused`](../lean/EnincaCrypto/AmountOrigin.lean#L129)
+- [`EnincaCrypto.KeyPath.AmountOrigin.insufficient`](../lean/EnincaCrypto/AmountOrigin.lean#L144)
+- [`EnincaCrypto.KeyPath.AmountOrigin.frame_example`](../lean/EnincaCrypto/AmountOrigin.lean#L172)
+- [`EnincaCrypto.KeyPath.AmountOrigin.rows`](../lean/EnincaCrypto/AmountOrigin.lean#L176)

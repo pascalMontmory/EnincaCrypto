@@ -423,6 +423,27 @@
         "EnincaCrypto.KeyPath.ScriptPubKey.wrong_prefix",
         "EnincaCrypto.KeyPath.ScriptPubKey.truncated"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/AmountOrigin.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.AmountOrigin.filled",
+        "EnincaCrypto.KeyPath.AmountOrigin.origin",
+        "EnincaCrypto.KeyPath.AmountOrigin.other",
+        "EnincaCrypto.KeyPath.AmountOrigin.amount_exact",
+        "EnincaCrypto.KeyPath.AmountOrigin.split_table",
+        "EnincaCrypto.KeyPath.AmountOrigin.slices",
+        "EnincaCrypto.KeyPath.AmountOrigin.extract",
+        "EnincaCrypto.KeyPath.AmountOrigin.success",
+        "EnincaCrypto.KeyPath.AmountOrigin.single_refused",
+        "EnincaCrypto.KeyPath.AmountOrigin.insufficient",
+        "EnincaCrypto.KeyPath.AmountOrigin.frame_example",
+        "EnincaCrypto.KeyPath.AmountOrigin.rows"
+      ]
     }
   ]
 }

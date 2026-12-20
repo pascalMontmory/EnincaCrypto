@@ -59,6 +59,18 @@
     "MeanWorst.uniform_factor_iff"
   ],
   "reviewed": {
+    "EnincaCrypto.KeyPath.AmountOrigin.amount_exact": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.extract": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.filled": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.frame_example": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.insufficient": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.origin": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.other": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.rows": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.single_refused": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.slices": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.split_table": "EC-B07",
+    "EnincaCrypto.KeyPath.AmountOrigin.success": "EC-B07",
     "EnincaCrypto.KeyPath.CompactSize.bit_domain": "EC-B07",
     "EnincaCrypto.KeyPath.CompactSize.body_exact": "EC-B07",
     "EnincaCrypto.KeyPath.CompactSize.boundaries": "EC-B07",
