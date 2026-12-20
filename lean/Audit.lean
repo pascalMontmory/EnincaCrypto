@@ -242,3 +242,16 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.Cache.single_boundary
 #print axioms EnincaCrypto.KeyPath.Cache.read_before_refusal
 #print axioms EnincaCrypto.KeyPath.Cache.permutation
+#print axioms EnincaCrypto.Order.digits
+#print axioms EnincaCrypto.Order.canonical
+#print axioms EnincaCrypto.Order.head_value
+#print axioms EnincaCrypto.Order.head_lt
+#print axioms EnincaCrypto.Order.lex_iff
+#print axioms EnincaCrypto.Order.different_widths
+#print axioms EnincaCrypto.Order.threshold
+#print axioms EnincaCrypto.Order.limits
+#print axioms EnincaCrypto.Order.guards
+#print axioms EnincaCrypto.Order.equality_refused
+#print axioms EnincaCrypto.Order.checks_iff
+#print axioms EnincaCrypto.Order.verify_iff
+#print axioms EnincaCrypto.Order.verify_refuses

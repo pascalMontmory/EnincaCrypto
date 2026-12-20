@@ -15,6 +15,7 @@ Choose a question to read the result and find each proof in the Lean source.
 ## EC-B03
 
 - [BIP 340 — Signature Correctness Before Self-Verification](EC-B03-Precheck.en.md) · Precheck (13)
+- [Order](EC-B03-Order.en.md) · Order (13)
 
 ## EC-B04
 

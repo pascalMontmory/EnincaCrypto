@@ -507,6 +507,28 @@
         "EnincaCrypto.KeyPath.Cache.read_before_refusal",
         "EnincaCrypto.KeyPath.Cache.permutation"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Order.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.Order.digits",
+        "EnincaCrypto.Order.canonical",
+        "EnincaCrypto.Order.head_value",
+        "EnincaCrypto.Order.head_lt",
+        "EnincaCrypto.Order.lex_iff",
+        "EnincaCrypto.Order.different_widths",
+        "EnincaCrypto.Order.threshold",
+        "EnincaCrypto.Order.limits",
+        "EnincaCrypto.Order.guards",
+        "EnincaCrypto.Order.equality_refused",
+        "EnincaCrypto.Order.checks_iff",
+        "EnincaCrypto.Order.verify_iff",
+        "EnincaCrypto.Order.verify_refuses"
+      ]
     }
   ]
 }
