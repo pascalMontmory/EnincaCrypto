@@ -39,6 +39,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [ScriptPubKey](EC-B07-ScriptPubKey.en.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.en.md) · AmountOrigin (12)
 - [Lookup](EC-B07-Lookup.en.md) · Lookup (6)
+- [AgreementConverse](EC-B07-AgreementConverse.en.md) · AgreementConverse (3)
 
 ## Thresholds, means and probability
 

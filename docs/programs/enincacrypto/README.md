@@ -39,6 +39,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [ScriptPubKey](EC-B07-ScriptPubKey.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.md) · AmountOrigin (12)
 - [Lookup](EC-B07-Lookup.md) · Lookup (6)
+- [AgreementConverse](EC-B07-AgreementConverse.md) · AgreementConverse (3)
 
 ## Seuils, moyennes et probabilités
 

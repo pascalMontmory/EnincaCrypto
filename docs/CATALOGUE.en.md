@@ -348,3 +348,9 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.Lookup.agreement`](../lean/EnincaCrypto/Lookup.lean#L55)
 - [`EnincaCrypto.KeyPath.Lookup.guard_insufficient`](../lean/EnincaCrypto/Lookup.lean#L61)
 - [`EnincaCrypto.KeyPath.Lookup.presence_insufficient`](../lean/EnincaCrypto/Lookup.lean#L68)
+
+## AgreementConverse (3)
+
+- [`EnincaCrypto.KeyPath.Lookup.recover_coin`](../lean/EnincaCrypto/AgreementConverse.lean#L12)
+- [`EnincaCrypto.KeyPath.Lookup.agreement_iff`](../lean/EnincaCrypto/AgreementConverse.lean#L30)
+- [`EnincaCrypto.KeyPath.Lookup.masked_responses`](../lean/EnincaCrypto/AgreementConverse.lean#L57)

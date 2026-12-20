@@ -221,3 +221,6 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.Lookup.agreement
 #print axioms EnincaCrypto.KeyPath.Lookup.guard_insufficient
 #print axioms EnincaCrypto.KeyPath.Lookup.presence_insufficient
+#print axioms EnincaCrypto.KeyPath.Lookup.recover_coin
+#print axioms EnincaCrypto.KeyPath.Lookup.agreement_iff
+#print axioms EnincaCrypto.KeyPath.Lookup.masked_responses

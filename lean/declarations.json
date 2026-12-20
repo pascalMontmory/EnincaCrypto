@@ -459,6 +459,18 @@
         "EnincaCrypto.KeyPath.Lookup.guard_insufficient",
         "EnincaCrypto.KeyPath.Lookup.presence_insufficient"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/AgreementConverse.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.Lookup.recover_coin",
+        "EnincaCrypto.KeyPath.Lookup.agreement_iff",
+        "EnincaCrypto.KeyPath.Lookup.masked_responses"
+      ]
     }
   ]
 }
