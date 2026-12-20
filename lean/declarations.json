@@ -403,6 +403,26 @@
         "EnincaCrypto.KeyPath.SigMsgLength.oversized",
         "EnincaCrypto.KeyPath.SigMsgLength.single"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/ScriptPubKey.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.ScriptPubKey.layout",
+        "EnincaCrypto.KeyPath.ScriptPubKey.restore",
+        "EnincaCrypto.KeyPath.ScriptPubKey.parse_exact",
+        "EnincaCrypto.KeyPath.ScriptPubKey.unique",
+        "EnincaCrypto.KeyPath.ScriptPubKey.binding",
+        "EnincaCrypto.KeyPath.ScriptPubKey.widths",
+        "EnincaCrypto.KeyPath.ScriptPubKey.build",
+        "EnincaCrypto.KeyPath.ScriptPubKey.verify",
+        "EnincaCrypto.KeyPath.ScriptPubKey.different",
+        "EnincaCrypto.KeyPath.ScriptPubKey.wrong_prefix",
+        "EnincaCrypto.KeyPath.ScriptPubKey.truncated"
+      ]
     }
   ]
 }

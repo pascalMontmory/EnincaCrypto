@@ -192,3 +192,14 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.SigMsgLength.realized
 #print axioms EnincaCrypto.KeyPath.SigMsgLength.oversized
 #print axioms EnincaCrypto.KeyPath.SigMsgLength.single
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.layout
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.restore
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.parse_exact
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.unique
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.binding
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.widths
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.build
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.verify
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.different
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.wrong_prefix
+#print axioms EnincaCrypto.KeyPath.ScriptPubKey.truncated

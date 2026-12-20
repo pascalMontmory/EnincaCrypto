@@ -19,3 +19,4 @@ import EnincaCrypto.InputIndex
 import EnincaCrypto.Witness
 import EnincaCrypto.CompactSize
 import EnincaCrypto.SigMsgLength
+import EnincaCrypto.ScriptPubKey

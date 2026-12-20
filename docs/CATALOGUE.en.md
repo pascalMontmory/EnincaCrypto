@@ -310,3 +310,17 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.SigMsgLength.realized`](../lean/EnincaCrypto/SigMsgLength.lean#L55)
 - [`EnincaCrypto.KeyPath.SigMsgLength.oversized`](../lean/EnincaCrypto/SigMsgLength.lean#L73)
 - [`EnincaCrypto.KeyPath.SigMsgLength.single`](../lean/EnincaCrypto/SigMsgLength.lean#L79)
+
+## ScriptPubKey (11)
+
+- [`EnincaCrypto.KeyPath.ScriptPubKey.layout`](../lean/EnincaCrypto/ScriptPubKey.lean#L14)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.restore`](../lean/EnincaCrypto/ScriptPubKey.lean#L28)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.parse_exact`](../lean/EnincaCrypto/ScriptPubKey.lean#L37)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.unique`](../lean/EnincaCrypto/ScriptPubKey.lean#L52)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.binding`](../lean/EnincaCrypto/ScriptPubKey.lean#L67)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.widths`](../lean/EnincaCrypto/ScriptPubKey.lean#L84)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.build`](../lean/EnincaCrypto/ScriptPubKey.lean#L106)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.verify`](../lean/EnincaCrypto/ScriptPubKey.lean#L113)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.different`](../lean/EnincaCrypto/ScriptPubKey.lean#L130)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.wrong_prefix`](../lean/EnincaCrypto/ScriptPubKey.lean#L136)
+- [`EnincaCrypto.KeyPath.ScriptPubKey.truncated`](../lean/EnincaCrypto/ScriptPubKey.lean#L138)
