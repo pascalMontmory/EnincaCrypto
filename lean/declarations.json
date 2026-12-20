@@ -471,6 +471,22 @@
         "EnincaCrypto.KeyPath.Lookup.agreement_iff",
         "EnincaCrypto.KeyPath.Lookup.masked_responses"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/AmountRange.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.AmountOrigin.signed_cases",
+        "EnincaCrypto.KeyPath.AmountOrigin.signed_exact",
+        "EnincaCrypto.KeyPath.AmountOrigin.monetary_iff",
+        "EnincaCrypto.KeyPath.AmountOrigin.digit_at",
+        "EnincaCrypto.KeyPath.AmountOrigin.wire_byte",
+        "EnincaCrypto.KeyPath.AmountOrigin.extract_range",
+        "EnincaCrypto.KeyPath.AmountOrigin.boundaries"
+      ]
     }
   ]
 }

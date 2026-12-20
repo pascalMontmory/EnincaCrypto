@@ -354,3 +354,13 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.KeyPath.Lookup.recover_coin`](../lean/EnincaCrypto/AgreementConverse.lean#L12)
 - [`EnincaCrypto.KeyPath.Lookup.agreement_iff`](../lean/EnincaCrypto/AgreementConverse.lean#L30)
 - [`EnincaCrypto.KeyPath.Lookup.masked_responses`](../lean/EnincaCrypto/AgreementConverse.lean#L57)
+
+## AmountRange (7)
+
+- [`EnincaCrypto.KeyPath.AmountOrigin.signed_cases`](../lean/EnincaCrypto/AmountRange.lean#L16)
+- [`EnincaCrypto.KeyPath.AmountOrigin.signed_exact`](../lean/EnincaCrypto/AmountRange.lean#L22)
+- [`EnincaCrypto.KeyPath.AmountOrigin.monetary_iff`](../lean/EnincaCrypto/AmountRange.lean#L27)
+- [`EnincaCrypto.KeyPath.AmountOrigin.digit_at`](../lean/EnincaCrypto/AmountRange.lean#L34)
+- [`EnincaCrypto.KeyPath.AmountOrigin.wire_byte`](../lean/EnincaCrypto/AmountRange.lean#L46)
+- [`EnincaCrypto.KeyPath.AmountOrigin.extract_range`](../lean/EnincaCrypto/AmountRange.lean#L57)
+- [`EnincaCrypto.KeyPath.AmountOrigin.boundaries`](../lean/EnincaCrypto/AmountRange.lean#L69)

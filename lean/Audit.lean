@@ -224,3 +224,10 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.Lookup.recover_coin
 #print axioms EnincaCrypto.KeyPath.Lookup.agreement_iff
 #print axioms EnincaCrypto.KeyPath.Lookup.masked_responses
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.signed_cases
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.signed_exact
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.monetary_iff
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.digit_at
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.wire_byte
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.extract_range
+#print axioms EnincaCrypto.KeyPath.AmountOrigin.boundaries

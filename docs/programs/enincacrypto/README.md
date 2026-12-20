@@ -40,6 +40,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [AmountOrigin](EC-B07-AmountOrigin.md) · AmountOrigin (12)
 - [Lookup](EC-B07-Lookup.md) · Lookup (6)
 - [AgreementConverse](EC-B07-AgreementConverse.md) · AgreementConverse (3)
+- [AmountRange](EC-B07-AmountRange.md) · AmountRange (7)
 
 ## Seuils, moyennes et probabilités
 

@@ -40,6 +40,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [AmountOrigin](EC-B07-AmountOrigin.en.md) · AmountOrigin (12)
 - [Lookup](EC-B07-Lookup.en.md) · Lookup (6)
 - [AgreementConverse](EC-B07-AgreementConverse.en.md) · AgreementConverse (3)
+- [AmountRange](EC-B07-AmountRange.en.md) · AmountRange (7)
 
 ## Thresholds, means and probability
 
