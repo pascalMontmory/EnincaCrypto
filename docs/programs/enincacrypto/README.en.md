@@ -18,6 +18,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Order](EC-B03-Order.en.md) · Order (13)
 - [GuardedDecode](EC-B03-GuardedDecode.en.md) · GuardedDecode (7)
 - [ChallengeDecode](EC-B03-ChallengeDecode.en.md) · ChallengeDecode (4)
+- [Encoder](EC-B03-Encoder.en.md) · Encoder (3)
 
 ## EC-B04
 

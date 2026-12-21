@@ -438,3 +438,9 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.ChallengeDecode.upper_iff`](../lean/EnincaCrypto/ChallengeDecode.lean#L23)
 - [`EnincaCrypto.ChallengeDecode.witness`](../lean/EnincaCrypto/ChallengeDecode.lean#L38)
 - [`EnincaCrypto.ChallengeDecode.sigE_eq`](../lean/EnincaCrypto/ChallengeDecode.lean#L51)
+
+## Encoder (3)
+
+- [`EnincaCrypto.Encoder.canonical_of_contract`](../lean/EnincaCrypto/Encoder.lean#L9)
+- [`EnincaCrypto.Encoder.sigModel`](../lean/EnincaCrypto/Encoder.lean#L23)
+- [`EnincaCrypto.Encoder.law_insufficient`](../lean/EnincaCrypto/Encoder.lean#L31)

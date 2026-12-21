@@ -603,6 +603,18 @@
         "EnincaCrypto.ChallengeDecode.witness",
         "EnincaCrypto.ChallengeDecode.sigE_eq"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Encoder.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.Encoder.canonical_of_contract",
+        "EnincaCrypto.Encoder.sigModel",
+        "EnincaCrypto.Encoder.law_insufficient"
+      ]
     }
   ]
 }

@@ -284,3 +284,6 @@ import EnincaCrypto
 #print axioms EnincaCrypto.ChallengeDecode.upper_iff
 #print axioms EnincaCrypto.ChallengeDecode.witness
 #print axioms EnincaCrypto.ChallengeDecode.sigE_eq
+#print axioms EnincaCrypto.Encoder.canonical_of_contract
+#print axioms EnincaCrypto.Encoder.sigModel
+#print axioms EnincaCrypto.Encoder.law_insufficient

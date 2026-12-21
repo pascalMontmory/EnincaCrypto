@@ -31,3 +31,4 @@ import EnincaCrypto.Retention
 import EnincaCrypto.CheckedView
 import EnincaCrypto.TwoCalls
 import EnincaCrypto.ChallengeDecode
+import EnincaCrypto.Encoder
