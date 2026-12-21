@@ -44,6 +44,8 @@ Choose a question to read the result and find each proof in the Lean source.
 - [AgreementConverse](EC-B07-AgreementConverse.en.md) · AgreementConverse (3)
 - [AmountRange](EC-B07-AmountRange.en.md) · AmountRange (7)
 - [Cache](EC-B07-Cache.en.md) · Cache (11)
+- [Retention](EC-B07-Retention.en.md) · Retention (10)
+- [CheckedView](EC-B07-CheckedView.en.md) · CheckedView (1)
 
 ## Thresholds, means and probability
 

@@ -545,6 +545,35 @@
         "EnincaCrypto.GuardedDecode.codec_insufficient",
         "EnincaCrypto.GuardedDecode.checks_iff"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Retention.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.Retention.criterion",
+        "EnincaCrypto.KeyPath.Retention.at_current",
+        "EnincaCrypto.KeyPath.Retention.slot",
+        "EnincaCrypto.KeyPath.Retention.messages",
+        "EnincaCrypto.KeyPath.Retention.retained_fields",
+        "EnincaCrypto.KeyPath.Retention.disappearance",
+        "EnincaCrypto.KeyPath.Retention.outside",
+        "EnincaCrypto.KeyPath.Retention.replacement",
+        "EnincaCrypto.KeyPath.Retention.masked",
+        "EnincaCrypto.KeyPath.Retention.boundary"
+      ]
+    },
+    {
+      "file": "lean/EnincaCrypto/CheckedView.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.Retention.checked_fields"
+      ]
     }
   ]
 }

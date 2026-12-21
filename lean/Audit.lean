@@ -262,3 +262,14 @@ import EnincaCrypto
 #print axioms EnincaCrypto.GuardedDecode.saturation
 #print axioms EnincaCrypto.GuardedDecode.codec_insufficient
 #print axioms EnincaCrypto.GuardedDecode.checks_iff
+#print axioms EnincaCrypto.KeyPath.Retention.criterion
+#print axioms EnincaCrypto.KeyPath.Retention.at_current
+#print axioms EnincaCrypto.KeyPath.Retention.slot
+#print axioms EnincaCrypto.KeyPath.Retention.messages
+#print axioms EnincaCrypto.KeyPath.Retention.retained_fields
+#print axioms EnincaCrypto.KeyPath.Retention.disappearance
+#print axioms EnincaCrypto.KeyPath.Retention.outside
+#print axioms EnincaCrypto.KeyPath.Retention.replacement
+#print axioms EnincaCrypto.KeyPath.Retention.masked
+#print axioms EnincaCrypto.KeyPath.Retention.boundary
+#print axioms EnincaCrypto.KeyPath.Retention.checked_fields

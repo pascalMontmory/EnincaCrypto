@@ -404,3 +404,20 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.GuardedDecode.saturation`](../lean/EnincaCrypto/GuardedDecode.lean#L69)
 - [`EnincaCrypto.GuardedDecode.codec_insufficient`](../lean/EnincaCrypto/GuardedDecode.lean#L83)
 - [`EnincaCrypto.GuardedDecode.checks_iff`](../lean/EnincaCrypto/GuardedDecode.lean#L93)
+
+## Retention (10)
+
+- [`EnincaCrypto.KeyPath.Retention.criterion`](../lean/EnincaCrypto/Retention.lean#L21)
+- [`EnincaCrypto.KeyPath.Retention.at_current`](../lean/EnincaCrypto/Retention.lean#L30)
+- [`EnincaCrypto.KeyPath.Retention.slot`](../lean/EnincaCrypto/Retention.lean#L44)
+- [`EnincaCrypto.KeyPath.Retention.messages`](../lean/EnincaCrypto/Retention.lean#L54)
+- [`EnincaCrypto.KeyPath.Retention.retained_fields`](../lean/EnincaCrypto/Retention.lean#L62)
+- [`EnincaCrypto.KeyPath.Retention.disappearance`](../lean/EnincaCrypto/Retention.lean#L77)
+- [`EnincaCrypto.KeyPath.Retention.outside`](../lean/EnincaCrypto/Retention.lean#L85)
+- [`EnincaCrypto.KeyPath.Retention.replacement`](../lean/EnincaCrypto/Retention.lean#L93)
+- [`EnincaCrypto.KeyPath.Retention.masked`](../lean/EnincaCrypto/Retention.lean#L126)
+- [`EnincaCrypto.KeyPath.Retention.boundary`](../lean/EnincaCrypto/Retention.lean#L140)
+
+## CheckedView (1)
+
+- [`EnincaCrypto.KeyPath.Retention.checked_fields`](../lean/EnincaCrypto/CheckedView.lean#L9)
