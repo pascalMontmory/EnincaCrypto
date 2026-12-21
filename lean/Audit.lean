@@ -280,3 +280,7 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.TwoCalls.skipped
 #print axioms EnincaCrypto.KeyPath.TwoCalls.unprepared
 #print axioms EnincaCrypto.KeyPath.TwoCalls.disagreement
+#print axioms EnincaCrypto.ChallengeDecode.criterion
+#print axioms EnincaCrypto.ChallengeDecode.upper_iff
+#print axioms EnincaCrypto.ChallengeDecode.witness
+#print axioms EnincaCrypto.ChallengeDecode.sigE_eq

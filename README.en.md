@@ -26,7 +26,7 @@ The [elliptic curve discrete logarithm studies](docs/CATALOGUE.en.md#obstruction
 
 [Abstracts and PDFs](preprints/) · [Bitcoin assumptions](docs/BITCOIN.en.md) · [Reviews](docs/REVUE.en.md) · [Credits](ATTRIBUTION.md) · [Licensing](LICENSING.md)
 
-The [catalogue](docs/CATALOGUE.en.md) lists 280 theorems separately verified in Lean 4. The [historical timestamps](evidence/README.md) cover the original 44 only.
+The [catalogue](docs/CATALOGUE.en.md) lists 284 theorems separately verified in Lean 4. The [historical timestamps](evidence/README.md) cover the original 44 only.
 
 <details>
 <summary>Reproduce the Lean checks</summary>

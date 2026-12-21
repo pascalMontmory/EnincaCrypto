@@ -431,3 +431,10 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.TwoCalls.skipped`](../lean/EnincaCrypto/TwoCalls.lean#L70)
 - [`EnincaCrypto.KeyPath.TwoCalls.unprepared`](../lean/EnincaCrypto/TwoCalls.lean#L78)
 - [`EnincaCrypto.KeyPath.TwoCalls.disagreement`](../lean/EnincaCrypto/TwoCalls.lean#L85)
+
+## ChallengeDecode (4)
+
+- [`EnincaCrypto.ChallengeDecode.criterion`](../lean/EnincaCrypto/ChallengeDecode.lean#L9)
+- [`EnincaCrypto.ChallengeDecode.upper_iff`](../lean/EnincaCrypto/ChallengeDecode.lean#L23)
+- [`EnincaCrypto.ChallengeDecode.witness`](../lean/EnincaCrypto/ChallengeDecode.lean#L38)
+- [`EnincaCrypto.ChallengeDecode.sigE_eq`](../lean/EnincaCrypto/ChallengeDecode.lean#L51)

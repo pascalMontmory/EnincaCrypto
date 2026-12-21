@@ -590,6 +590,19 @@
         "EnincaCrypto.KeyPath.TwoCalls.unprepared",
         "EnincaCrypto.KeyPath.TwoCalls.disagreement"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/ChallengeDecode.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.ChallengeDecode.criterion",
+        "EnincaCrypto.ChallengeDecode.upper_iff",
+        "EnincaCrypto.ChallengeDecode.witness",
+        "EnincaCrypto.ChallengeDecode.sigE_eq"
+      ]
     }
   ]
 }

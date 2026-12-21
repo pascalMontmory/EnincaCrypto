@@ -59,6 +59,10 @@
     "MeanWorst.uniform_factor_iff"
   ],
   "reviewed": {
+    "EnincaCrypto.ChallengeDecode.criterion": "EC-B03",
+    "EnincaCrypto.ChallengeDecode.sigE_eq": "EC-B03",
+    "EnincaCrypto.ChallengeDecode.upper_iff": "EC-B03",
+    "EnincaCrypto.ChallengeDecode.witness": "EC-B03",
     "EnincaCrypto.GuardedDecode.both": "EC-B03",
     "EnincaCrypto.GuardedDecode.checks_iff": "EC-B03",
     "EnincaCrypto.GuardedDecode.codec_iff": "EC-B03",
