@@ -615,6 +615,18 @@
         "EnincaCrypto.Encoder.sigModel",
         "EnincaCrypto.Encoder.law_insufficient"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/KeyRead.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyRead.criterion",
+        "EnincaCrypto.KeyRead.constant_insufficient",
+        "EnincaCrypto.KeyRead.boundary"
+      ]
     }
   ]
 }

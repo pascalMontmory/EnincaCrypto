@@ -287,3 +287,6 @@ import EnincaCrypto
 #print axioms EnincaCrypto.Encoder.canonical_of_contract
 #print axioms EnincaCrypto.Encoder.sigModel
 #print axioms EnincaCrypto.Encoder.law_insufficient
+#print axioms EnincaCrypto.KeyRead.criterion
+#print axioms EnincaCrypto.KeyRead.constant_insufficient
+#print axioms EnincaCrypto.KeyRead.boundary

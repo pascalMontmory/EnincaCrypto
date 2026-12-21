@@ -19,6 +19,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [GuardedDecode](EC-B03-GuardedDecode.md) · GuardedDecode (7)
 - [ChallengeDecode](EC-B03-ChallengeDecode.md) · ChallengeDecode (4)
 - [Encoder](EC-B03-Encoder.md) · Encoder (3)
+- [KeyRead](EC-B03-KeyRead.md) · KeyRead (3)
 
 ## EC-B04
 

@@ -444,3 +444,9 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.Encoder.canonical_of_contract`](../lean/EnincaCrypto/Encoder.lean#L9)
 - [`EnincaCrypto.Encoder.sigModel`](../lean/EnincaCrypto/Encoder.lean#L23)
 - [`EnincaCrypto.Encoder.law_insufficient`](../lean/EnincaCrypto/Encoder.lean#L31)
+
+## KeyRead (3)
+
+- [`EnincaCrypto.KeyRead.criterion`](../lean/EnincaCrypto/KeyRead.lean#L9)
+- [`EnincaCrypto.KeyRead.constant_insufficient`](../lean/EnincaCrypto/KeyRead.lean#L24)
+- [`EnincaCrypto.KeyRead.boundary`](../lean/EnincaCrypto/KeyRead.lean#L38)
