@@ -46,6 +46,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Cache](EC-B07-Cache.en.md) · Cache (11)
 - [Retention](EC-B07-Retention.en.md) · Retention (10)
 - [CheckedView](EC-B07-CheckedView.en.md) · CheckedView (1)
+- [TwoCalls](EC-B07-TwoCalls.en.md) · TwoCalls (7)
 
 ## Thresholds, means and probability
 

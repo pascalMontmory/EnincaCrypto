@@ -273,3 +273,10 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.Retention.masked
 #print axioms EnincaCrypto.KeyPath.Retention.boundary
 #print axioms EnincaCrypto.KeyPath.Retention.checked_fields
+#print axioms EnincaCrypto.KeyPath.TwoCalls.branches
+#print axioms EnincaCrypto.KeyPath.TwoCalls.origin
+#print axioms EnincaCrypto.KeyPath.TwoCalls.absent
+#print axioms EnincaCrypto.KeyPath.TwoCalls.presence
+#print axioms EnincaCrypto.KeyPath.TwoCalls.skipped
+#print axioms EnincaCrypto.KeyPath.TwoCalls.unprepared
+#print axioms EnincaCrypto.KeyPath.TwoCalls.disagreement

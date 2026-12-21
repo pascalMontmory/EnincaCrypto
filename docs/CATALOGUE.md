@@ -421,3 +421,13 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 ## CheckedView (1)
 
 - [`EnincaCrypto.KeyPath.Retention.checked_fields`](../lean/EnincaCrypto/CheckedView.lean#L9)
+
+## TwoCalls (7)
+
+- [`EnincaCrypto.KeyPath.TwoCalls.branches`](../lean/EnincaCrypto/TwoCalls.lean#L30)
+- [`EnincaCrypto.KeyPath.TwoCalls.origin`](../lean/EnincaCrypto/TwoCalls.lean#L38)
+- [`EnincaCrypto.KeyPath.TwoCalls.absent`](../lean/EnincaCrypto/TwoCalls.lean#L52)
+- [`EnincaCrypto.KeyPath.TwoCalls.presence`](../lean/EnincaCrypto/TwoCalls.lean#L64)
+- [`EnincaCrypto.KeyPath.TwoCalls.skipped`](../lean/EnincaCrypto/TwoCalls.lean#L70)
+- [`EnincaCrypto.KeyPath.TwoCalls.unprepared`](../lean/EnincaCrypto/TwoCalls.lean#L78)
+- [`EnincaCrypto.KeyPath.TwoCalls.disagreement`](../lean/EnincaCrypto/TwoCalls.lean#L85)

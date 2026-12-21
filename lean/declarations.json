@@ -574,6 +574,22 @@
       "declarations": [
         "EnincaCrypto.KeyPath.Retention.checked_fields"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/TwoCalls.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.TwoCalls.branches",
+        "EnincaCrypto.KeyPath.TwoCalls.origin",
+        "EnincaCrypto.KeyPath.TwoCalls.absent",
+        "EnincaCrypto.KeyPath.TwoCalls.presence",
+        "EnincaCrypto.KeyPath.TwoCalls.skipped",
+        "EnincaCrypto.KeyPath.TwoCalls.unprepared",
+        "EnincaCrypto.KeyPath.TwoCalls.disagreement"
+      ]
     }
   ]
 }

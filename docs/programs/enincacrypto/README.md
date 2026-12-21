@@ -46,6 +46,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Cache](EC-B07-Cache.md) · Cache (11)
 - [Retention](EC-B07-Retention.md) · Retention (10)
 - [CheckedView](EC-B07-CheckedView.md) · CheckedView (1)
+- [TwoCalls](EC-B07-TwoCalls.md) · TwoCalls (7)
 
 ## Seuils, moyennes et probabilités
 
