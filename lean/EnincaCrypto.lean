@@ -26,3 +26,4 @@ import EnincaCrypto.AgreementConverse
 import EnincaCrypto.AmountRange
 import EnincaCrypto.Cache
 import EnincaCrypto.Order
+import EnincaCrypto.GuardedDecode

@@ -59,6 +59,13 @@
     "MeanWorst.uniform_factor_iff"
   ],
   "reviewed": {
+    "EnincaCrypto.GuardedDecode.both": "EC-B03",
+    "EnincaCrypto.GuardedDecode.checks_iff": "EC-B03",
+    "EnincaCrypto.GuardedDecode.codec_iff": "EC-B03",
+    "EnincaCrypto.GuardedDecode.codec_insufficient": "EC-B03",
+    "EnincaCrypto.GuardedDecode.criterion": "EC-B03",
+    "EnincaCrypto.GuardedDecode.pointwise": "EC-B03",
+    "EnincaCrypto.GuardedDecode.saturation": "EC-B03",
     "EnincaCrypto.KeyPath.AmountOrigin.amount_exact": "EC-B07",
     "EnincaCrypto.KeyPath.AmountOrigin.boundaries": "EC-B07",
     "EnincaCrypto.KeyPath.AmountOrigin.digit_at": "EC-B07",

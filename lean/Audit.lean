@@ -255,3 +255,10 @@ import EnincaCrypto
 #print axioms EnincaCrypto.Order.checks_iff
 #print axioms EnincaCrypto.Order.verify_iff
 #print axioms EnincaCrypto.Order.verify_refuses
+#print axioms EnincaCrypto.GuardedDecode.pointwise
+#print axioms EnincaCrypto.GuardedDecode.both
+#print axioms EnincaCrypto.GuardedDecode.codec_iff
+#print axioms EnincaCrypto.GuardedDecode.criterion
+#print axioms EnincaCrypto.GuardedDecode.saturation
+#print axioms EnincaCrypto.GuardedDecode.codec_insufficient
+#print axioms EnincaCrypto.GuardedDecode.checks_iff

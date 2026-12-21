@@ -529,6 +529,22 @@
         "EnincaCrypto.Order.verify_iff",
         "EnincaCrypto.Order.verify_refuses"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/GuardedDecode.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.GuardedDecode.pointwise",
+        "EnincaCrypto.GuardedDecode.both",
+        "EnincaCrypto.GuardedDecode.codec_iff",
+        "EnincaCrypto.GuardedDecode.criterion",
+        "EnincaCrypto.GuardedDecode.saturation",
+        "EnincaCrypto.GuardedDecode.codec_insufficient",
+        "EnincaCrypto.GuardedDecode.checks_iff"
+      ]
     }
   ]
 }

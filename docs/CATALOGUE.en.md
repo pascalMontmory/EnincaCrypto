@@ -394,3 +394,13 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.Order.checks_iff`](../lean/EnincaCrypto/Order.lean#L106)
 - [`EnincaCrypto.Order.verify_iff`](../lean/EnincaCrypto/Order.lean#L117)
 - [`EnincaCrypto.Order.verify_refuses`](../lean/EnincaCrypto/Order.lean#L130)
+
+## GuardedDecode (7)
+
+- [`EnincaCrypto.GuardedDecode.pointwise`](../lean/EnincaCrypto/GuardedDecode.lean#L14)
+- [`EnincaCrypto.GuardedDecode.both`](../lean/EnincaCrypto/GuardedDecode.lean#L28)
+- [`EnincaCrypto.GuardedDecode.codec_iff`](../lean/EnincaCrypto/GuardedDecode.lean#L46)
+- [`EnincaCrypto.GuardedDecode.criterion`](../lean/EnincaCrypto/GuardedDecode.lean#L59)
+- [`EnincaCrypto.GuardedDecode.saturation`](../lean/EnincaCrypto/GuardedDecode.lean#L69)
+- [`EnincaCrypto.GuardedDecode.codec_insufficient`](../lean/EnincaCrypto/GuardedDecode.lean#L83)
+- [`EnincaCrypto.GuardedDecode.checks_iff`](../lean/EnincaCrypto/GuardedDecode.lean#L93)
