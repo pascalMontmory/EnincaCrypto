@@ -292,3 +292,6 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyRead.boundary
 #print axioms EnincaCrypto.Emission.canonical_output
 #print axioms EnincaCrypto.Emission.zero_response
+#print axioms EnincaCrypto.KeyReadWidth.necessary
+#print axioms EnincaCrypto.KeyReadWidth.criterion
+#print axioms EnincaCrypto.KeyReadWidth.boundary

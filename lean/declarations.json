@@ -638,6 +638,18 @@
         "EnincaCrypto.Emission.canonical_output",
         "EnincaCrypto.Emission.zero_response"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/KeyReadWidth.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyReadWidth.necessary",
+        "EnincaCrypto.KeyReadWidth.criterion",
+        "EnincaCrypto.KeyReadWidth.boundary"
+      ]
     }
   ]
 }

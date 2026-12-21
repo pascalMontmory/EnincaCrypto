@@ -21,6 +21,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Encoder](EC-B03-Encoder.en.md) · Encoder (3)
 - [KeyRead](EC-B03-KeyRead.en.md) · KeyRead (3)
 - [Emission](EC-B03-Emission.en.md) · Emission (2)
+- [KeyReadWidth](EC-B03-KeyReadWidth.en.md) · KeyReadWidth (3)
 
 ## EC-B04
 

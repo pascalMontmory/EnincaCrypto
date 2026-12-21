@@ -15,7 +15,7 @@ flowchart TB
   P --> A0
   A1["EC-B02 · Difficulté computationnelle · 10"]
   P --> A1
-  A2["EC-B03 · Signatures Schnorr · 45"]
+  A2["EC-B03 · Signatures Schnorr · 48"]
   P --> A2
   A3["EC-B04 · Hachage étiqueté · 4"]
   P --> A3
@@ -33,9 +33,9 @@ Le corpus initial réunit 44 résultats historiques et 4 sur l’uniformité. Le
 
 ```mermaid
 flowchart TB
-  T["Lean · 292"]
+  T["Lean · 295"]
   H["Corpus historique · 48"]
-  R["Résultats intégrés · 244"]
+  R["Résultats intégrés · 247"]
   T --> H
   T --> R
   G0["EC-01 · 3"]
@@ -50,7 +50,7 @@ flowchart TB
   R --> G4
   G5["EC-B02 · 10"]
   R --> G5
-  G6["EC-B03 · 45"]
+  G6["EC-B03 · 48"]
   R --> G6
   G7["EC-B04 · 4"]
   R --> G7
