@@ -450,3 +450,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.KeyRead.criterion`](../lean/EnincaCrypto/KeyRead.lean#L9)
 - [`EnincaCrypto.KeyRead.constant_insufficient`](../lean/EnincaCrypto/KeyRead.lean#L24)
 - [`EnincaCrypto.KeyRead.boundary`](../lean/EnincaCrypto/KeyRead.lean#L38)
+
+## Emission (2)
+
+- [`EnincaCrypto.Emission.canonical_output`](../lean/EnincaCrypto/Emission.lean#L11)
+- [`EnincaCrypto.Emission.zero_response`](../lean/EnincaCrypto/Emission.lean#L34)

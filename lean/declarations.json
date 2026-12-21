@@ -627,6 +627,17 @@
         "EnincaCrypto.KeyRead.constant_insufficient",
         "EnincaCrypto.KeyRead.boundary"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Emission.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.Emission.canonical_output",
+        "EnincaCrypto.Emission.zero_response"
+      ]
     }
   ]
 }

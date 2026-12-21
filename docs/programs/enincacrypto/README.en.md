@@ -20,6 +20,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [ChallengeDecode](EC-B03-ChallengeDecode.en.md) · ChallengeDecode (4)
 - [Encoder](EC-B03-Encoder.en.md) · Encoder (3)
 - [KeyRead](EC-B03-KeyRead.en.md) · KeyRead (3)
+- [Emission](EC-B03-Emission.en.md) · Emission (2)
 
 ## EC-B04
 

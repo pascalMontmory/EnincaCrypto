@@ -20,6 +20,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [ChallengeDecode](EC-B03-ChallengeDecode.md) · ChallengeDecode (4)
 - [Encoder](EC-B03-Encoder.md) · Encoder (3)
 - [KeyRead](EC-B03-KeyRead.md) · KeyRead (3)
+- [Emission](EC-B03-Emission.md) · Emission (2)
 
 ## EC-B04
 

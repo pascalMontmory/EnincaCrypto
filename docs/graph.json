@@ -63,6 +63,8 @@
     "EnincaCrypto.ChallengeDecode.sigE_eq": "EC-B03",
     "EnincaCrypto.ChallengeDecode.upper_iff": "EC-B03",
     "EnincaCrypto.ChallengeDecode.witness": "EC-B03",
+    "EnincaCrypto.Emission.canonical_output": "EC-B03",
+    "EnincaCrypto.Emission.zero_response": "EC-B03",
     "EnincaCrypto.Encoder.canonical_of_contract": "EC-B03",
     "EnincaCrypto.Encoder.law_insufficient": "EC-B03",
     "EnincaCrypto.Encoder.sigModel": "EC-B03",

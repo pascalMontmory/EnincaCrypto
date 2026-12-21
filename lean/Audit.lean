@@ -290,3 +290,5 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyRead.criterion
 #print axioms EnincaCrypto.KeyRead.constant_insufficient
 #print axioms EnincaCrypto.KeyRead.boundary
+#print axioms EnincaCrypto.Emission.canonical_output
+#print axioms EnincaCrypto.Emission.zero_response

@@ -1,6 +1,6 @@
 # EnincaCrypto
 
-**Français** · [English](README.en.md) · [Publications et résumés](preprints/) · [290 théorèmes](docs/CATALOGUE.md) · [Programme](docs/PROGRAMME.md) · [Graphes de recherche](docs/GRAPHES.md)
+**Français** · [English](README.en.md) · [Publications et résumés](preprints/) · [292 théorèmes](docs/CATALOGUE.md) · [Programme](docs/PROGRAMME.md) · [Graphes de recherche](docs/GRAPHES.md)
 
 **Que peut-on déduire d’une garantie mathématique sur Bitcoin ?** EnincaCrypto étudie deux situations où la réponse dépend des hypothèses. Une transaction peut sembler stable à un instant donné. Un calcul peut être peu coûteux en moyenne. Dans chaque cas, que faut-il de plus pour que la garantie tienne dans toutes les situations considérées ?
 

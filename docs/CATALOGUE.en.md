@@ -450,3 +450,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyRead.criterion`](../lean/EnincaCrypto/KeyRead.lean#L9)
 - [`EnincaCrypto.KeyRead.constant_insufficient`](../lean/EnincaCrypto/KeyRead.lean#L24)
 - [`EnincaCrypto.KeyRead.boundary`](../lean/EnincaCrypto/KeyRead.lean#L38)
+
+## Emission (2)
+
+- [`EnincaCrypto.Emission.canonical_output`](../lean/EnincaCrypto/Emission.lean#L11)
+- [`EnincaCrypto.Emission.zero_response`](../lean/EnincaCrypto/Emission.lean#L34)
