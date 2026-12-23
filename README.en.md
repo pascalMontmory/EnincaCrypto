@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Taproot and ANYONECANPAY — When Do Identical Messages Imply Identical Data?](preprints/note-47be0cef69dafad1/note.en.md) · [PDF](preprints/note-47be0cef69dafad1/paper.pdf)
+
 - [Taproot and ANYONECANPAY — Exact Conditions for Constructing the Signature Message](preprints/note-c436ad77b57fce9b/note.en.md) · [PDF](preprints/note-c436ad77b57fce9b/paper.pdf)
 
 - [Exact Length of the Taproot Key-Path Signature Message](preprints/note-46e86f8783172a86/note.en.md) · [PDF](preprints/note-46e86f8783172a86/paper.pdf)

@@ -195,3 +195,5 @@ Dans une dépense Taproot par clé, le mode ANYONECANPAY exige de connaître le 
 In a Taproot key path spend, ANYONECANPAY requires knowledge of the amount and script of the spent output. SINGLE additionally requires a transaction output at the same index as the input being verified. We characterize exactly when a message builder succeeds when querying a provider that may return no data. The proof distinguishes two mutually exclusive causes of failure and shows that only the provider’s response for the current outpoint affects the result. These properties are formalized in Lean. The actual provenance of the data and the validity of the signature remain to be established separately.
 
 [PDF français](note-c436ad77b57fce9b/paper.fr.pdf) · [English PDF](note-c436ad77b57fce9b/paper.pdf) · [Lean](../lean/EnincaCrypto/Lookup.lean)
+
+- [Français](note-47be0cef69dafad1/note.md) · [PDF](note-47be0cef69dafad1/paper.fr.pdf) · [English](note-47be0cef69dafad1/note.en.md) · [PDF](note-47be0cef69dafad1/paper.pdf)

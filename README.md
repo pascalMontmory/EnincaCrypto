@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Taproot et ANYONECANPAY — Quand deux messages identiques révèlent-ils les mêmes données ?](preprints/note-47be0cef69dafad1/note.md) · [PDF](preprints/note-47be0cef69dafad1/paper.fr.pdf)
+
 - [Taproot et ANYONECANPAY — Conditions exactes de construction du message de signature](preprints/note-c436ad77b57fce9b/note.md) · [PDF](preprints/note-c436ad77b57fce9b/paper.fr.pdf)
 
 - [Longueur exacte du message de signature Taproot par clé](preprints/note-46e86f8783172a86/note.md) · [PDF](preprints/note-46e86f8783172a86/paper.fr.pdf)
