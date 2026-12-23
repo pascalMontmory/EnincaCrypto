@@ -37,6 +37,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Temporal Provenance of Honest Chains and the Common Prefix Property](EC-B05-Observation.en.md) · Observation (9)
 - [Removing the Last Blocks and Preserving the Prefix of a Chain](EC-B05-LongPrefix.en.md) · LongPrefix (5)
 - [Does Future Chain Stability Imply Simultaneous Agreement?](EC-B05-Simultaneous.en.md) · Simultaneous (10)
+- [Dispersion](EC-B05-Dispersion.en.md) · Dispersion (10)
 
 ## EC-B07
 

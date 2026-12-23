@@ -505,3 +505,16 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.KeyPath.OutpointSlice.consulted`](../lean/EnincaCrypto/OutpointSlice.lean#L12)
 - [`EnincaCrypto.KeyPath.OutpointSlice.decoded`](../lean/EnincaCrypto/OutpointSlice.lean#L40)
 - [`EnincaCrypto.KeyPath.OutpointSlice.shifted`](../lean/EnincaCrypto/OutpointSlice.lean#L52)
+
+## Dispersion (10)
+
+- [`EnincaCrypto.Dispersion.attained`](../lean/EnincaCrypto/Dispersion.lean#L18)
+- [`EnincaCrypto.Dispersion.same_iff`](../lean/EnincaCrypto/Dispersion.lean#L43)
+- [`EnincaCrypto.Dispersion.minimum`](../lean/EnincaCrypto/Dispersion.lean#L58)
+- [`EnincaCrypto.Dispersion.bounds`](../lean/EnincaCrypto/Dispersion.lean#L71)
+- [`EnincaCrypto.Dispersion.equal_lengths`](../lean/EnincaCrypto/Dispersion.lean#L89)
+- [`EnincaCrypto.Dispersion.short`](../lean/EnincaCrypto/Dispersion.lean#L95)
+- [`EnincaCrypto.Dispersion.singleton`](../lean/EnincaCrypto/Dispersion.lean#L103)
+- [`EnincaCrypto.Dispersion.pair_stats`](../lean/EnincaCrypto/Dispersion.lean#L130)
+- [`EnincaCrypto.Dispersion.interior`](../lean/EnincaCrypto/Dispersion.lean#L155)
+- [`EnincaCrypto.Dispersion.terminal`](../lean/EnincaCrypto/Dispersion.lean#L177)

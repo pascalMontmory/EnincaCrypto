@@ -19,7 +19,7 @@ flowchart TB
   P --> A2
   A3["EC-B04 · Tagged hashing · 4"]
   P --> A3
-  A4["EC-B05 · Probabilistic consensus · 43"]
+  A4["EC-B05 · Probabilistic consensus · 53"]
   P --> A4
   A5["EC-B06 · Post-quantum transition · 0"]
   P --> A5
@@ -33,9 +33,9 @@ The initial corpus includes 44 historical results and 4 on uniformity. Laborator
 
 ```mermaid
 flowchart TB
-  T["Lean · 315"]
+  T["Lean · 325"]
   H["Historical corpus · 48"]
-  R["Integrated results · 267"]
+  R["Integrated results · 277"]
   T --> H
   T --> R
   G0["EC-01 · 3"]
@@ -54,7 +54,7 @@ flowchart TB
   R --> G6
   G7["EC-B04 · 4"]
   R --> G7
-  G8["EC-B05 · 43"]
+  G8["EC-B05 · 53"]
   R --> G8
   G9["EC-B07 · 132"]
   R --> G9
@@ -91,18 +91,20 @@ flowchart TB
   C["EC-B05 · Consensus"]
   M0["Coverage · 7"]
   C --> M0
-  M1["Genesis · 4"]
+  M1["Dispersion · 10"]
   C --> M1
-  M2["LongPrefix · 5"]
+  M2["Genesis · 4"]
   C --> M2
-  M3["Observation · 9"]
+  M3["LongPrefix · 5"]
   C --> M3
-  M4["Prefix · 8"]
+  M4["Observation · 9"]
   C --> M4
-  M5["Simultaneous · 10"]
+  M5["Prefix · 8"]
   C --> M5
+  M6["Simultaneous · 10"]
+  C --> M6
 ```
 
-[Coverage](../lean/EnincaCrypto/Coverage.lean) · [Genesis](../lean/EnincaCrypto/Genesis.lean) · [LongPrefix](../lean/EnincaCrypto/LongPrefix.lean) · [Observation](../lean/EnincaCrypto/Observation.lean) · [Prefix](../lean/EnincaCrypto/Prefix.lean) · [Simultaneous](../lean/EnincaCrypto/Simultaneous.lean)
+[Coverage](../lean/EnincaCrypto/Coverage.lean) · [Dispersion](../lean/EnincaCrypto/Dispersion.lean) · [Genesis](../lean/EnincaCrypto/Genesis.lean) · [LongPrefix](../lean/EnincaCrypto/LongPrefix.lean) · [Observation](../lean/EnincaCrypto/Observation.lean) · [Prefix](../lean/EnincaCrypto/Prefix.lean) · [Simultaneous](../lean/EnincaCrypto/Simultaneous.lean)
 
 [Bitcoin](BITCOIN.en.md) · [Lean 4](../verification/latest.json) · [Audit](../verification/axioms.txt)

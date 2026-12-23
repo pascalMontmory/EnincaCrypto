@@ -706,6 +706,25 @@
         "EnincaCrypto.KeyPath.OutpointSlice.decoded",
         "EnincaCrypto.KeyPath.OutpointSlice.shifted"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Dispersion.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.Dispersion.attained",
+        "EnincaCrypto.Dispersion.same_iff",
+        "EnincaCrypto.Dispersion.minimum",
+        "EnincaCrypto.Dispersion.bounds",
+        "EnincaCrypto.Dispersion.equal_lengths",
+        "EnincaCrypto.Dispersion.short",
+        "EnincaCrypto.Dispersion.singleton",
+        "EnincaCrypto.Dispersion.pair_stats",
+        "EnincaCrypto.Dispersion.interior",
+        "EnincaCrypto.Dispersion.terminal"
+      ]
     }
   ]
 }

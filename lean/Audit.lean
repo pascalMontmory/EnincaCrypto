@@ -315,3 +315,13 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.OutpointSlice.consulted
 #print axioms EnincaCrypto.KeyPath.OutpointSlice.decoded
 #print axioms EnincaCrypto.KeyPath.OutpointSlice.shifted
+#print axioms EnincaCrypto.Dispersion.attained
+#print axioms EnincaCrypto.Dispersion.same_iff
+#print axioms EnincaCrypto.Dispersion.minimum
+#print axioms EnincaCrypto.Dispersion.bounds
+#print axioms EnincaCrypto.Dispersion.equal_lengths
+#print axioms EnincaCrypto.Dispersion.short
+#print axioms EnincaCrypto.Dispersion.singleton
+#print axioms EnincaCrypto.Dispersion.pair_stats
+#print axioms EnincaCrypto.Dispersion.interior
+#print axioms EnincaCrypto.Dispersion.terminal
