@@ -42,7 +42,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Taproot — Fidelity of the Input Index in the Signature Message](EC-B07-InputIndex.en.md) · InputIndex (8)
 - [Witness](EC-B07-Witness.en.md) · Witness (7)
 - [Canonical Encoding of Taproot Annex Lengths](EC-B07-CompactSize.en.md) · CompactSize (16)
-- [SigMsgLength](EC-B07-SigMsgLength.en.md) · SigMsgLength (5)
+- [Exact Length of the Taproot Key-Path Signature Message](EC-B07-SigMsgLength.en.md) · SigMsgLength (5)
 - [ScriptPubKey](EC-B07-ScriptPubKey.en.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.en.md) · AmountOrigin (12)
 - [Lookup](EC-B07-Lookup.en.md) · Lookup (6)

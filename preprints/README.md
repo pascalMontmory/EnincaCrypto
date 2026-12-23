@@ -176,4 +176,12 @@ In Bitcoin, a Taproot annex, when present, begins with a marker byte that counts
 
 [PDF français](note-cd5599ea7ea64821/paper.fr.pdf) · [English PDF](note-cd5599ea7ea64821/paper.pdf) · [Lean](../lean/EnincaCrypto/CompactSize.lean)
 
-- [Français](note-46e86f8783172a86/note.md) · [PDF](note-46e86f8783172a86/paper.fr.pdf) · [English](note-46e86f8783172a86/note.en.md) · [PDF](note-46e86f8783172a86/paper.pdf)
+### [Longueur exacte du message de signature Taproot par clé](note-46e86f8783172a86/note.md)
+
+La spécification Bitcoin BIP 341 fixe à 206 octets la longueur maximale du message de signature Taproot. Nous démontrons en Lean la formule exacte de cette longueur pour un constructeur abstrait couvrant les sept types de signature autorisés, avec ou sans annexe. Nous caractérisons les configurations qui atteignent le maximum et établissons que chacune des quatorze configurations est réalisable dans le modèle. Deux exemples précisent le rôle des hypothèses de largeur et celui de la sortie correspondante en mode SINGLE. Le résultat porte sur la taille du message avant hachage et exclut l’octet d’époque.
+
+**[Exact Length of the Taproot Key-Path Signature Message](note-46e86f8783172a86/note.en.md)**
+
+Bitcoin Improvement Proposal 341 specifies a maximum length of 206 bytes for the Taproot signature message. We prove in Lean an exact length formula for an abstract message constructor covering all seven permitted signature hash types, with or without an annex. We characterize the configurations that attain the maximum and establish that all fourteen configurations are realizable in the model. Two examples clarify the roles of the field width assumptions and the corresponding output in SINGLE mode. The result concerns the message length before hashing and excludes the epoch byte.
+
+[PDF français](note-46e86f8783172a86/paper.fr.pdf) · [English PDF](note-46e86f8783172a86/paper.pdf) · [Lean](../lean/EnincaCrypto/SigMsgLength.lean)

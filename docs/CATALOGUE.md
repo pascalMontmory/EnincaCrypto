@@ -307,6 +307,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## SigMsgLength (5)
 
+[Longueur exacte du message de signature Taproot par clé](../preprints/note-46e86f8783172a86/note.md)
+
 - [`EnincaCrypto.KeyPath.SigMsgLength.length_exact`](../lean/EnincaCrypto/SigMsgLength.lean#L20)
 - [`EnincaCrypto.KeyPath.SigMsgLength.maximum`](../lean/EnincaCrypto/SigMsgLength.lean#L33)
 - [`EnincaCrypto.KeyPath.SigMsgLength.realized`](../lean/EnincaCrypto/SigMsgLength.lean#L55)

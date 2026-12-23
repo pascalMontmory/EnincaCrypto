@@ -307,6 +307,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## SigMsgLength (5)
 
+[Exact Length of the Taproot Key-Path Signature Message](../preprints/note-46e86f8783172a86/note.en.md)
+
 - [`EnincaCrypto.KeyPath.SigMsgLength.length_exact`](../lean/EnincaCrypto/SigMsgLength.lean#L20)
 - [`EnincaCrypto.KeyPath.SigMsgLength.maximum`](../lean/EnincaCrypto/SigMsgLength.lean#L33)
 - [`EnincaCrypto.KeyPath.SigMsgLength.realized`](../lean/EnincaCrypto/SigMsgLength.lean#L55)
