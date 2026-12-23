@@ -694,6 +694,18 @@
         "EnincaCrypto.KeyPath.OutpointKey.exchanged",
         "EnincaCrypto.KeyPath.OutpointKey.boundary"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/OutpointSlice.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.OutpointSlice.consulted",
+        "EnincaCrypto.KeyPath.OutpointSlice.decoded",
+        "EnincaCrypto.KeyPath.OutpointSlice.shifted"
+      ]
     }
   ]
 }

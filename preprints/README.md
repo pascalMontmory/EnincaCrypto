@@ -206,4 +206,12 @@ In a Taproot key path spend, ANYONECANPAY includes the amount and script of the 
 
 [PDF français](note-47be0cef69dafad1/paper.fr.pdf) · [English PDF](note-47be0cef69dafad1/paper.pdf) · [Lean](../lean/EnincaCrypto/AgreementConverse.lean)
 
-- [Français](note-242db7ef174601ec/note.md) · [PDF](note-242db7ef174601ec/paper.fr.pdf) · [English](note-242db7ef174601ec/note.en.md) · [PDF](note-242db7ef174601ec/paper.pdf)
+### [Montants Bitcoin sur huit octets et admissibilité monétaire](note-242db7ef174601ec/note.md)
+
+Dans le message de signature Taproot, l’option `ANYONECANPAY` impose de représenter sur huit octets le montant de la sortie dépensée par l’entrée courante. Pour un entier naturel inférieur à $2^{64}$, la lecture signée restitue exactement sa valeur si et seulement si celle-ci est inférieure à $2^{63}$. Le contrôle monétaire impose une borne plus restrictive de $2\,100\,000\,000\,000\,000$ satoshis inclus. La formalisation Lean établit ces deux équivalences et leur application au champ extrait du message, sous des hypothèses explicites de construction et de consultation de la sortie antérieure.
+
+**[Eight-Byte Bitcoin Amounts and Monetary Validity](note-242db7ef174601ec/note.en.md)**
+
+In the Taproot signature message, the `ANYONECANPAY` option requires the amount of the output spent by the current input to be represented in eight bytes. For a natural number less than $2^{64}$, signed interpretation recovers its value exactly if and only if that value is less than $2^{63}$. The monetary range check imposes a stricter inclusive upper bound of $2\,100\,000\,000\,000\,000$ satoshis. The Lean formalization establishes both equivalences and their application to the field extracted from the message under explicit assumptions concerning message construction and previous output lookup.
+
+[PDF français](note-242db7ef174601ec/paper.fr.pdf) · [English PDF](note-242db7ef174601ec/paper.pdf) · [Lean](../lean/EnincaCrypto/AmountRange.lean)

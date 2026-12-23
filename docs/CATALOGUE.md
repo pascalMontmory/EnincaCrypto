@@ -365,6 +365,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## AmountRange (7)
 
+[Montants Bitcoin sur huit octets et admissibilité monétaire](../preprints/note-242db7ef174601ec/note.md)
+
 - [`EnincaCrypto.KeyPath.AmountOrigin.signed_cases`](../lean/EnincaCrypto/AmountRange.lean#L16)
 - [`EnincaCrypto.KeyPath.AmountOrigin.signed_exact`](../lean/EnincaCrypto/AmountRange.lean#L22)
 - [`EnincaCrypto.KeyPath.AmountOrigin.monetary_iff`](../lean/EnincaCrypto/AmountRange.lean#L27)
@@ -495,3 +497,9 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.KeyPath.OutpointKey.identifiers`](../lean/EnincaCrypto/OutpointKey.lean#L56)
 - [`EnincaCrypto.KeyPath.OutpointKey.exchanged`](../lean/EnincaCrypto/OutpointKey.lean#L70)
 - [`EnincaCrypto.KeyPath.OutpointKey.boundary`](../lean/EnincaCrypto/OutpointKey.lean#L76)
+
+## OutpointSlice (3)
+
+- [`EnincaCrypto.KeyPath.OutpointSlice.consulted`](../lean/EnincaCrypto/OutpointSlice.lean#L12)
+- [`EnincaCrypto.KeyPath.OutpointSlice.decoded`](../lean/EnincaCrypto/OutpointSlice.lean#L40)
+- [`EnincaCrypto.KeyPath.OutpointSlice.shifted`](../lean/EnincaCrypto/OutpointSlice.lean#L52)

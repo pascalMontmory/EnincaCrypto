@@ -1,8 +1,10 @@
-# EC-B07 · AmountRange
+# EC-B07 · Montants Bitcoin sur huit octets et admissibilité monétaire
 
 [Français](EC-B07-AmountRange.md) · [English](EC-B07-AmountRange.en.md) · [Index](README.md)
 
+Dans le message de signature Taproot, l’option `ANYONECANPAY` impose de représenter sur huit octets le montant de la sortie dépensée par l’entrée courante. Pour un entier naturel inférieur à $2^{64}$, la lecture signée restitue exactement sa valeur si et seulement si celle-ci est inférieure à $2^{63}$. Le contrôle monétaire impose une borne plus restrictive de $2\,100\,000\,000\,000\,000$ satoshis inclus. La formalisation Lean établit ces deux équivalences et leur application au champ extrait du message, sous des hypothèses explicites de construction et de consultation de la sortie antérieure.
 
+[Lire la note](../../../preprints/note-242db7ef174601ec/note.md) · [PDF](../../../preprints/note-242db7ef174601ec/paper.fr.pdf)
 
 ## Lean 4 · AmountRange (7)
 

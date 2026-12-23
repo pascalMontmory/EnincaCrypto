@@ -312,3 +312,6 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyPath.OutpointKey.identifiers
 #print axioms EnincaCrypto.KeyPath.OutpointKey.exchanged
 #print axioms EnincaCrypto.KeyPath.OutpointKey.boundary
+#print axioms EnincaCrypto.KeyPath.OutpointSlice.consulted
+#print axioms EnincaCrypto.KeyPath.OutpointSlice.decoded
+#print axioms EnincaCrypto.KeyPath.OutpointSlice.shifted
