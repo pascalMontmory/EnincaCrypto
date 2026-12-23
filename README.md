@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Identité des références de sortie Bitcoin et accord des consultations](preprints/note-1aa0574277fcea08/note.md) · [PDF](preprints/note-1aa0574277fcea08/paper.fr.pdf)
+
 - [Restitution exacte des mots de 32 octets dans le BIP 340](preprints/note-d86beb2c01f1141f/note.md) · [PDF](preprints/note-d86beb2c01f1141f/paper.fr.pdf)
 
 - [Lecture de la clé publique avant le relèvement dans BIP 340](preprints/note-d08e2f013fb4fa29/note.md) · [PDF](preprints/note-d08e2f013fb4fa29/paper.fr.pdf)

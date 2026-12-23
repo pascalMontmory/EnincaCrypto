@@ -245,3 +245,5 @@ Verifying a Schnorr signature under BIP 340 requires decoding two integers subje
 - [Français](note-d08e2f013fb4fa29/note.md) · [PDF](note-d08e2f013fb4fa29/paper.fr.pdf) · [English](note-d08e2f013fb4fa29/note.en.md) · [PDF](note-d08e2f013fb4fa29/paper.pdf)
 
 - [Français](note-d86beb2c01f1141f/note.md) · [PDF](note-d86beb2c01f1141f/paper.fr.pdf) · [English](note-d86beb2c01f1141f/note.en.md) · [PDF](note-d86beb2c01f1141f/paper.pdf)
+
+- [Français](note-1aa0574277fcea08/note.md) · [PDF](note-1aa0574277fcea08/paper.fr.pdf) · [English](note-1aa0574277fcea08/note.en.md) · [PDF](note-1aa0574277fcea08/paper.pdf)
