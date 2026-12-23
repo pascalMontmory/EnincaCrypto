@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Lecture de la clé publique avant le relèvement dans BIP 340](preprints/note-d08e2f013fb4fa29/note.md) · [PDF](preprints/note-d08e2f013fb4fa29/paper.fr.pdf)
+
 - [BIP 340 — Préserver les lectures partielles et le résidu du défi](preprints/note-c119e55e27e362e4/note.md) · [PDF](preprints/note-c119e55e27e362e4/paper.fr.pdf)
 
 - [Présence des sorties dépensées après deux consultations du cache Bitcoin](preprints/note-894a26e4c23e83ea/note.md) · [PDF](preprints/note-894a26e4c23e83ea/paper.fr.pdf)
