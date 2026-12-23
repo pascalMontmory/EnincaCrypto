@@ -155,3 +155,5 @@ Dans une dépense Taproot par clé, le message de signature doit identifier l’
 In a Taproot key path spend, the signature message must identify the input being spent. For the four signature hash types without ANYONECANPAY, we prove that the canonical four-byte encoding of the input index allows that index to be recovered exactly from the constructed message, subject to the strict upper bound $2^{32}$. The field starts at offset 170 or 138, depending on the signature hash type. A counterexample shows why checking the field length alone cannot guarantee its fidelity. This result establishes a local serialization property in a formal model of Bitcoin.
 
 [PDF français](note-47380f7842e18eb5/paper.fr.pdf) · [English PDF](note-47380f7842e18eb5/paper.pdf) · [Lean](../lean/EnincaCrypto/InputIndex.lean)
+
+- [Français](note-eab3a853f5d8f4c0/note.md) · [PDF](note-eab3a853f5d8f4c0/paper.fr.pdf) · [English](note-eab3a853f5d8f4c0/note.en.md) · [PDF](note-eab3a853f5d8f4c0/paper.pdf)
