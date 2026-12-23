@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Exact Recovery of 32-Byte Words in BIP 340](preprints/note-d86beb2c01f1141f/note.en.md) · [PDF](preprints/note-d86beb2c01f1141f/paper.pdf)
+
 - [Reading the Public Key Before Lifting in BIP 340](preprints/note-d08e2f013fb4fa29/note.en.md) · [PDF](preprints/note-d08e2f013fb4fa29/paper.pdf)
 
 - [BIP 340 — Preserving Partial Reads and the Challenge Residue](preprints/note-c119e55e27e362e4/note.en.md) · [PDF](preprints/note-c119e55e27e362e4/paper.pdf)

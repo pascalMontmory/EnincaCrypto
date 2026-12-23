@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Restitution exacte des mots de 32 octets dans le BIP 340](preprints/note-d86beb2c01f1141f/note.md) · [PDF](preprints/note-d86beb2c01f1141f/paper.fr.pdf)
+
 - [Lecture de la clé publique avant le relèvement dans BIP 340](preprints/note-d08e2f013fb4fa29/note.md) · [PDF](preprints/note-d08e2f013fb4fa29/paper.fr.pdf)
 
 - [BIP 340 — Préserver les lectures partielles et le résidu du défi](preprints/note-c119e55e27e362e4/note.md) · [PDF](preprints/note-c119e55e27e362e4/paper.fr.pdf)
