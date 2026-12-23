@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Montants Bitcoin sur huit octets et admissibilité monétaire](preprints/note-242db7ef174601ec/note.md) · [PDF](preprints/note-242db7ef174601ec/paper.fr.pdf)
+
 - [Taproot et ANYONECANPAY — Quand deux messages identiques révèlent-ils les mêmes données ?](preprints/note-47be0cef69dafad1/note.md) · [PDF](preprints/note-47be0cef69dafad1/paper.fr.pdf)
 
 - [Taproot et ANYONECANPAY — Conditions exactes de construction du message de signature](preprints/note-c436ad77b57fce9b/note.md) · [PDF](preprints/note-c436ad77b57fce9b/paper.fr.pdf)

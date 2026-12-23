@@ -205,3 +205,5 @@ Dans une dépense Taproot par clé, le mode ANYONECANPAY incorpore au message de
 In a Taproot key path spend, ANYONECANPAY includes the amount and script of the spent output in the signature message. For a fixed context, two providers that successfully produce the same message must have supplied identical data for the input in question. An exception arises when the comparison includes failures to construct the message. Under SINGLE, the absence of an output at the same index as the input causes both constructions to fail, even when the providers supply different amounts. This note characterizes that exception precisely in a functional model formalized in Lean.
 
 [PDF français](note-47be0cef69dafad1/paper.fr.pdf) · [English PDF](note-47be0cef69dafad1/paper.pdf) · [Lean](../lean/EnincaCrypto/AgreementConverse.lean)
+
+- [Français](note-242db7ef174601ec/note.md) · [PDF](note-242db7ef174601ec/paper.fr.pdf) · [English](note-242db7ef174601ec/note.en.md) · [PDF](note-242db7ef174601ec/paper.pdf)
