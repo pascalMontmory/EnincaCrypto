@@ -409,6 +409,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## GuardedDecode (7)
 
+[Conservation des valeurs et des refus lors du décodage des signatures BIP 340](../preprints/note-08ba56835a63cdd2/note.md)
+
 - [`EnincaCrypto.GuardedDecode.pointwise`](../lean/EnincaCrypto/GuardedDecode.lean#L14)
 - [`EnincaCrypto.GuardedDecode.both`](../lean/EnincaCrypto/GuardedDecode.lean#L28)
 - [`EnincaCrypto.GuardedDecode.codec_iff`](../lean/EnincaCrypto/GuardedDecode.lean#L46)

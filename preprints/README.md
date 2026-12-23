@@ -226,4 +226,12 @@ When constructing a Taproot signature message, a data provider and a cache may r
 
 [PDF français](note-c0c7045fbf345b13/paper.fr.pdf) · [English PDF](note-c0c7045fbf345b13/paper.pdf) · [Lean](../lean/EnincaCrypto/Cache.lean)
 
-- [Français](note-08ba56835a63cdd2/note.md) · [PDF](note-08ba56835a63cdd2/paper.fr.pdf) · [English](note-08ba56835a63cdd2/note.en.md) · [PDF](note-08ba56835a63cdd2/paper.pdf)
+### [Conservation des valeurs et des refus lors du décodage des signatures BIP 340](note-08ba56835a63cdd2/note.md)
+
+La vérification d’une signature de Schnorr selon BIP 340 exige la lecture de deux entiers soumis à des seuils différents. À quelles conditions peut-on remplacer leur décodeur tout en préservant les valeurs admissibles et les refus ? Sur les mots de 32 octets, il suffit de conserver les observations au seuil le plus élevé. Ce résultat fournit un critère nécessaire et suffisant fondé sur la restitution des valeurs admissibles et le maintien des refus. Deux exemples précisent la portée de ce critère. Une formalisation Lean établit également la conservation du prédicat de vérification lorsque seuls ses deux arguments numériques sont remplacés.
+
+**[Preserving Values and Rejections When Decoding BIP 340 Signatures](note-08ba56835a63cdd2/note.en.md)**
+
+Verifying a Schnorr signature under BIP 340 requires decoding two integers subject to different thresholds. Under what conditions can their decoder be replaced while preserving admissible values and rejections? For 32-byte words, preserving the observations at the higher threshold suffices. This result yields a necessary and sufficient criterion based on recovering admissible values and preserving rejections. Two examples clarify the scope of the criterion. A Lean formalization also establishes that the verification predicate is preserved when only its two numerical arguments are replaced.
+
+[PDF français](note-08ba56835a63cdd2/paper.fr.pdf) · [English PDF](note-08ba56835a63cdd2/paper.pdf) · [Lean](../lean/EnincaCrypto/GuardedDecode.lean)

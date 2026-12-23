@@ -16,7 +16,7 @@ Choose a question to read the result and find each proof in the Lean source.
 
 - [BIP 340 — Signature Correctness Before Self-Verification](EC-B03-Precheck.en.md) · Precheck (13)
 - [Order](EC-B03-Order.en.md) · Order (13)
-- [GuardedDecode](EC-B03-GuardedDecode.en.md) · GuardedDecode (7)
+- [Preserving Values and Rejections When Decoding BIP 340 Signatures](EC-B03-GuardedDecode.en.md) · GuardedDecode (7)
 - [ChallengeDecode](EC-B03-ChallengeDecode.en.md) · ChallengeDecode (4)
 - [Encoder](EC-B03-Encoder.en.md) · Encoder (3)
 - [KeyRead](EC-B03-KeyRead.en.md) · KeyRead (3)

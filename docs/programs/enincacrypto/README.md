@@ -16,7 +16,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 
 - [BIP 340 — Correction de la signature avant autovérification](EC-B03-Precheck.md) · Precheck (13)
 - [Order](EC-B03-Order.md) · Order (13)
-- [GuardedDecode](EC-B03-GuardedDecode.md) · GuardedDecode (7)
+- [Conservation des valeurs et des refus lors du décodage des signatures BIP 340](EC-B03-GuardedDecode.md) · GuardedDecode (7)
 - [ChallengeDecode](EC-B03-ChallengeDecode.md) · ChallengeDecode (4)
 - [Encoder](EC-B03-Encoder.md) · Encoder (3)
 - [KeyRead](EC-B03-KeyRead.md) · KeyRead (3)

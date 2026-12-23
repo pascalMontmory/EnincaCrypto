@@ -409,6 +409,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## GuardedDecode (7)
 
+[Preserving Values and Rejections When Decoding BIP 340 Signatures](../preprints/note-08ba56835a63cdd2/note.en.md)
+
 - [`EnincaCrypto.GuardedDecode.pointwise`](../lean/EnincaCrypto/GuardedDecode.lean#L14)
 - [`EnincaCrypto.GuardedDecode.both`](../lean/EnincaCrypto/GuardedDecode.lean#L28)
 - [`EnincaCrypto.GuardedDecode.codec_iff`](../lean/EnincaCrypto/GuardedDecode.lean#L46)
