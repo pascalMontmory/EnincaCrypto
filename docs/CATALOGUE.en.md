@@ -286,6 +286,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## CompactSize (16)
 
+[Canonical Encoding of Taproot Annex Lengths](../preprints/note-cd5599ea7ea64821/note.en.md)
+
 - [`EnincaCrypto.KeyPath.CompactSize.byte_bound`](../lean/EnincaCrypto/CompactSize.lean#L16)
 - [`EnincaCrypto.KeyPath.CompactSize.byte_back`](../lean/EnincaCrypto/CompactSize.lean#L18)
 - [`EnincaCrypto.KeyPath.CompactSize.size`](../lean/EnincaCrypto/CompactSize.lean#L24)

@@ -1,8 +1,10 @@
-# EC-B07 · CompactSize
+# EC-B07 · Canonical Encoding of Taproot Annex Lengths
 
 [Français](EC-B07-CompactSize.md) · [English](EC-B07-CompactSize.en.md) · [Index](README.en.md)
 
+In Bitcoin, a Taproot annex, when present, begins with a marker byte that counts towards its length. This length is encoded in CompactSize format before the annex bytes. We prove that reading a canonical prefix recovers its exact value and preserves all subsequent bytes. Conversely, every successful read requires the canonical encoding. We determine the three thresholds at which excluding the marker from the length calculation reduces the prefix width, together with the length bound applicable before hashing. A Lean formalization establishes these properties and their application to a model of signature message construction.
 
+[Read the study](../../../preprints/note-cd5599ea7ea64821/note.en.md) · [PDF](../../../preprints/note-cd5599ea7ea64821/paper.pdf)
 
 ## Lean 4 · CompactSize (16)
 

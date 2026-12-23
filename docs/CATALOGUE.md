@@ -286,6 +286,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## CompactSize (16)
 
+[Codage canonique de la longueur d’une annexe Taproot](../preprints/note-cd5599ea7ea64821/note.md)
+
 - [`EnincaCrypto.KeyPath.CompactSize.byte_bound`](../lean/EnincaCrypto/CompactSize.lean#L16)
 - [`EnincaCrypto.KeyPath.CompactSize.byte_back`](../lean/EnincaCrypto/CompactSize.lean#L18)
 - [`EnincaCrypto.KeyPath.CompactSize.size`](../lean/EnincaCrypto/CompactSize.lean#L24)

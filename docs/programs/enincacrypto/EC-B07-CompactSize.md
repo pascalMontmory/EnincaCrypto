@@ -1,8 +1,10 @@
-# EC-B07 · CompactSize
+# EC-B07 · Codage canonique de la longueur d’une annexe Taproot
 
 [Français](EC-B07-CompactSize.md) · [English](EC-B07-CompactSize.en.md) · [Index](README.md)
 
+Dans Bitcoin, une annexe Taproot présente commence par un octet marqueur qui compte dans sa longueur. Cette longueur est écrite au format CompactSize avant les octets de l’annexe. Nous démontrons que la lecture d’un préfixe canonique restitue exactement sa valeur et conserve tous les octets suivants. Réciproquement, toute lecture réussie impose cette écriture canonique. Nous déterminons les trois seuils auxquels l’omission du marqueur dans le calcul de la longueur réduit la largeur du préfixe, ainsi que la borne de longueur applicable avant hachage. Une formalisation en Lean établit ces propriétés et leur application à un modèle de construction du message de signature.
 
+[Lire la note](../../../preprints/note-cd5599ea7ea64821/note.md) · [PDF](../../../preprints/note-cd5599ea7ea64821/paper.fr.pdf)
 
 ## Lean 4 · CompactSize (16)
 

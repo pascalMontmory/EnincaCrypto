@@ -41,7 +41,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Composition](EC-B07-Composition.md) · Composition (17)
 - [Taproot — Fidélité de l’index d’entrée dans le message de signature](EC-B07-InputIndex.md) · InputIndex (8)
 - [Witness](EC-B07-Witness.md) · Witness (7)
-- [CompactSize](EC-B07-CompactSize.md) · CompactSize (16)
+- [Codage canonique de la longueur d’une annexe Taproot](EC-B07-CompactSize.md) · CompactSize (16)
 - [SigMsgLength](EC-B07-SigMsgLength.md) · SigMsgLength (5)
 - [ScriptPubKey](EC-B07-ScriptPubKey.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.md) · AmountOrigin (12)
