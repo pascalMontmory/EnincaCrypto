@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Taproot under ANYONECANPAY: Conditions for Agreement Between a Cache and a Data Provider](preprints/note-c0c7045fbf345b13/note.en.md) · [PDF](preprints/note-c0c7045fbf345b13/paper.pdf)
+
 - [Eight-Byte Bitcoin Amounts and Monetary Validity](preprints/note-242db7ef174601ec/note.en.md) · [PDF](preprints/note-242db7ef174601ec/paper.pdf)
 
 - [Taproot and ANYONECANPAY — When Do Identical Messages Imply Identical Data?](preprints/note-47be0cef69dafad1/note.en.md) · [PDF](preprints/note-47be0cef69dafad1/paper.pdf)

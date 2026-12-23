@@ -215,3 +215,5 @@ Dans le message de signature Taproot, l’option `ANYONECANPAY` impose de repré
 In the Taproot signature message, the `ANYONECANPAY` option requires the amount of the output spent by the current input to be represented in eight bytes. For a natural number less than $2^{64}$, signed interpretation recovers its value exactly if and only if that value is less than $2^{63}$. The monetary range check imposes a stricter inclusive upper bound of $2\,100\,000\,000\,000\,000$ satoshis. The Lean formalization establishes both equivalences and their application to the field extracted from the message under explicit assumptions concerning message construction and previous output lookup.
 
 [PDF français](note-242db7ef174601ec/paper.fr.pdf) · [English PDF](note-242db7ef174601ec/paper.pdf) · [Lean](../lean/EnincaCrypto/AmountRange.lean)
+
+- [Français](note-c0c7045fbf345b13/note.md) · [PDF](note-c0c7045fbf345b13/paper.fr.pdf) · [English](note-c0c7045fbf345b13/note.en.md) · [PDF](note-c0c7045fbf345b13/paper.pdf)

@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Taproot sous ANYONECANPAY : conditions d’accord entre un cache et un fournisseur de données](preprints/note-c0c7045fbf345b13/note.md) · [PDF](preprints/note-c0c7045fbf345b13/paper.fr.pdf)
+
 - [Montants Bitcoin sur huit octets et admissibilité monétaire](preprints/note-242db7ef174601ec/note.md) · [PDF](preprints/note-242db7ef174601ec/paper.fr.pdf)
 
 - [Taproot et ANYONECANPAY — Quand deux messages identiques révèlent-ils les mêmes données ?](preprints/note-47be0cef69dafad1/note.md) · [PDF](preprints/note-47be0cef69dafad1/paper.fr.pdf)
