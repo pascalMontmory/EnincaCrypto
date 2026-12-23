@@ -225,3 +225,5 @@ Lors de la construction du message de signature Taproot, un fournisseur de donn�
 When constructing a Taproot signature message, a data provider and a cache may return different outcomes for the same input. This note establishes necessary and sufficient conditions for agreement in an abstract model of Bitcoin Core 28.0. It distinguishes ordinary failure from assertion failure and specifies the assumptions under which the amount and script can be recovered from the constructed message. Counterexamples show why data availability does not guarantee data identity.
 
 [PDF français](note-c0c7045fbf345b13/paper.fr.pdf) · [English PDF](note-c0c7045fbf345b13/paper.pdf) · [Lean](../lean/EnincaCrypto/Cache.lean)
+
+- [Français](note-08ba56835a63cdd2/note.md) · [PDF](note-08ba56835a63cdd2/paper.fr.pdf) · [English](note-08ba56835a63cdd2/note.en.md) · [PDF](note-08ba56835a63cdd2/paper.pdf)
