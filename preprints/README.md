@@ -237,3 +237,5 @@ Verifying a Schnorr signature under BIP 340 requires decoding two integers subje
 [PDF français](note-08ba56835a63cdd2/paper.fr.pdf) · [English PDF](note-08ba56835a63cdd2/paper.pdf) · [Lean](../lean/EnincaCrypto/GuardedDecode.lean)
 
 - [Français](note-79b00109b8579876/note.md) · [PDF](note-79b00109b8579876/paper.fr.pdf) · [English](note-79b00109b8579876/note.en.md) · [PDF](note-79b00109b8579876/paper.pdf)
+
+- [Français](note-894a26e4c23e83ea/note.md) · [PDF](note-894a26e4c23e83ea/paper.fr.pdf) · [English](note-894a26e4c23e83ea/note.en.md) · [PDF](note-894a26e4c23e83ea/paper.pdf)

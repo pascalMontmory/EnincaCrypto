@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Présence des sorties dépensées après deux consultations du cache Bitcoin](preprints/note-894a26e4c23e83ea/note.md) · [PDF](preprints/note-894a26e4c23e83ea/paper.fr.pdf)
+
 - [Conservation des sorties mémorisées dans le message de signature Taproot](preprints/note-79b00109b8579876/note.md) · [PDF](preprints/note-79b00109b8579876/paper.fr.pdf)
 
 - [Conservation des valeurs et des refus lors du décodage des signatures BIP 340](preprints/note-08ba56835a63cdd2/note.md) · [PDF](preprints/note-08ba56835a63cdd2/paper.fr.pdf)

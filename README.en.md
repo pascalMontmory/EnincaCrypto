@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Presence of Spent Outputs After Two Bitcoin Cache Lookups](preprints/note-894a26e4c23e83ea/note.en.md) · [PDF](preprints/note-894a26e4c23e83ea/paper.pdf)
+
 - [Preservation of Cached Outputs in the Taproot Signature Message](preprints/note-79b00109b8579876/note.en.md) · [PDF](preprints/note-79b00109b8579876/paper.pdf)
 
 - [Preserving Values and Rejections When Decoding BIP 340 Signatures](preprints/note-08ba56835a63cdd2/note.en.md) · [PDF](preprints/note-08ba56835a63cdd2/paper.pdf)
