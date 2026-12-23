@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Conservation des sorties mémorisées dans le message de signature Taproot](preprints/note-79b00109b8579876/note.md) · [PDF](preprints/note-79b00109b8579876/paper.fr.pdf)
+
 - [Conservation des valeurs et des refus lors du décodage des signatures BIP 340](preprints/note-08ba56835a63cdd2/note.md) · [PDF](preprints/note-08ba56835a63cdd2/paper.fr.pdf)
 
 - [Taproot sous ANYONECANPAY : conditions d’accord entre un cache et un fournisseur de données](preprints/note-c0c7045fbf345b13/note.md) · [PDF](preprints/note-c0c7045fbf345b13/paper.fr.pdf)

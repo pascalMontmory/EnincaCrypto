@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Preservation of Cached Outputs in the Taproot Signature Message](preprints/note-79b00109b8579876/note.en.md) · [PDF](preprints/note-79b00109b8579876/paper.pdf)
+
 - [Preserving Values and Rejections When Decoding BIP 340 Signatures](preprints/note-08ba56835a63cdd2/note.en.md) · [PDF](preprints/note-08ba56835a63cdd2/paper.pdf)
 
 - [Taproot under ANYONECANPAY: Conditions for Agreement Between a Cache and a Data Provider](preprints/note-c0c7045fbf345b13/note.en.md) · [PDF](preprints/note-c0c7045fbf345b13/paper.pdf)

@@ -235,3 +235,5 @@ La vérification d’une signature de Schnorr selon BIP 340 exige la lecture de 
 Verifying a Schnorr signature under BIP 340 requires decoding two integers subject to different thresholds. Under what conditions can their decoder be replaced while preserving admissible values and rejections? For 32-byte words, preserving the observations at the higher threshold suffices. This result yields a necessary and sufficient criterion based on recovering admissible values and preserving rejections. Two examples clarify the scope of the criterion. A Lean formalization also establishes that the verification predicate is preserved when only its two numerical arguments are replaced.
 
 [PDF français](note-08ba56835a63cdd2/paper.fr.pdf) · [English PDF](note-08ba56835a63cdd2/paper.pdf) · [Lean](../lean/EnincaCrypto/GuardedDecode.lean)
+
+- [Français](note-79b00109b8579876/note.md) · [PDF](note-79b00109b8579876/paper.fr.pdf) · [English](note-79b00109b8579876/note.en.md) · [PDF](note-79b00109b8579876/paper.pdf)
