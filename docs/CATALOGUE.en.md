@@ -377,6 +377,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## Cache (11)
 
+[Taproot under ANYONECANPAY: Conditions for Agreement Between a Cache and a Data Provider](../preprints/note-c0c7045fbf345b13/note.en.md)
+
 - [`EnincaCrypto.KeyPath.Cache.normal_form`](../lean/EnincaCrypto/Cache.lean#L54)
 - [`EnincaCrypto.KeyPath.Cache.fail_transfers`](../lean/EnincaCrypto/Cache.lean#L72)
 - [`EnincaCrypto.KeyPath.Cache.fail_iff`](../lean/EnincaCrypto/Cache.lean#L81)

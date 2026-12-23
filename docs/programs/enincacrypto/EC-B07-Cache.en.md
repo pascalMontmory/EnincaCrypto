@@ -1,8 +1,10 @@
-# EC-B07 · Cache
+# EC-B07 · Taproot under ANYONECANPAY: Conditions for Agreement Between a Cache and a Data Provider
 
 [Français](EC-B07-Cache.md) · [English](EC-B07-Cache.en.md) · [Index](README.en.md)
 
+When constructing a Taproot signature message, a data provider and a cache may return different outcomes for the same input. This note establishes necessary and sufficient conditions for agreement in an abstract model of Bitcoin Core 28.0. It distinguishes ordinary failure from assertion failure and specifies the assumptions under which the amount and script can be recovered from the constructed message. Counterexamples show why data availability does not guarantee data identity.
 
+[Read the study](../../../preprints/note-c0c7045fbf345b13/note.en.md) · [PDF](../../../preprints/note-c0c7045fbf345b13/paper.pdf)
 
 ## Lean 4 · Cache (11)
 

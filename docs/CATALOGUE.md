@@ -377,6 +377,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## Cache (11)
 
+[Taproot sous ANYONECANPAY : conditions d’accord entre un cache et un fournisseur de données](../preprints/note-c0c7045fbf345b13/note.md)
+
 - [`EnincaCrypto.KeyPath.Cache.normal_form`](../lean/EnincaCrypto/Cache.lean#L54)
 - [`EnincaCrypto.KeyPath.Cache.fail_transfers`](../lean/EnincaCrypto/Cache.lean#L72)
 - [`EnincaCrypto.KeyPath.Cache.fail_iff`](../lean/EnincaCrypto/Cache.lean#L81)

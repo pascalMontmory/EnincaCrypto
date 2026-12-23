@@ -50,7 +50,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Taproot et ANYONECANPAY — Conditions exactes de construction du message de signature](EC-B07-Lookup.md) · Lookup (6)
 - [Taproot et ANYONECANPAY — Quand deux messages identiques révèlent-ils les mêmes données ?](EC-B07-AgreementConverse.md) · AgreementConverse (3)
 - [Montants Bitcoin sur huit octets et admissibilité monétaire](EC-B07-AmountRange.md) · AmountRange (7)
-- [Cache](EC-B07-Cache.md) · Cache (11)
+- [Taproot sous ANYONECANPAY : conditions d’accord entre un cache et un fournisseur de données](EC-B07-Cache.md) · Cache (11)
 - [Retention](EC-B07-Retention.md) · Retention (10)
 - [CheckedView](EC-B07-CheckedView.md) · CheckedView (1)
 - [TwoCalls](EC-B07-TwoCalls.md) · TwoCalls (7)

@@ -50,7 +50,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Taproot and ANYONECANPAY — Exact Conditions for Constructing the Signature Message](EC-B07-Lookup.en.md) · Lookup (6)
 - [Taproot and ANYONECANPAY — When Do Identical Messages Imply Identical Data?](EC-B07-AgreementConverse.en.md) · AgreementConverse (3)
 - [Eight-Byte Bitcoin Amounts and Monetary Validity](EC-B07-AmountRange.en.md) · AmountRange (7)
-- [Cache](EC-B07-Cache.en.md) · Cache (11)
+- [Taproot under ANYONECANPAY: Conditions for Agreement Between a Cache and a Data Provider](EC-B07-Cache.en.md) · Cache (11)
 - [Retention](EC-B07-Retention.en.md) · Retention (10)
 - [CheckedView](EC-B07-CheckedView.en.md) · CheckedView (1)
 - [TwoCalls](EC-B07-TwoCalls.en.md) · TwoCalls (7)

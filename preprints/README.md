@@ -216,4 +216,12 @@ In the Taproot signature message, the `ANYONECANPAY` option requires the amount 
 
 [PDF français](note-242db7ef174601ec/paper.fr.pdf) · [English PDF](note-242db7ef174601ec/paper.pdf) · [Lean](../lean/EnincaCrypto/AmountRange.lean)
 
-- [Français](note-c0c7045fbf345b13/note.md) · [PDF](note-c0c7045fbf345b13/paper.fr.pdf) · [English](note-c0c7045fbf345b13/note.en.md) · [PDF](note-c0c7045fbf345b13/paper.pdf)
+### [Taproot sous ANYONECANPAY : conditions d’accord entre un cache et un fournisseur de données](note-c0c7045fbf345b13/note.md)
+
+Lors de la construction du message de signature Taproot, un fournisseur de données et un cache peuvent produire des réponses différentes pour une même entrée. Cette note établit les conditions nécessaires et suffisantes de leur accord dans un modèle abstrait de Bitcoin Core 28.0. Elle distingue le refus ordinaire du déclenchement d’une assertion et précise les hypothèses permettant de retrouver le montant et le script dans le message construit. Des contre-exemples montrent pourquoi la disponibilité des données ne garantit pas leur identité.
+
+**[Taproot under ANYONECANPAY: Conditions for Agreement Between a Cache and a Data Provider](note-c0c7045fbf345b13/note.en.md)**
+
+When constructing a Taproot signature message, a data provider and a cache may return different outcomes for the same input. This note establishes necessary and sufficient conditions for agreement in an abstract model of Bitcoin Core 28.0. It distinguishes ordinary failure from assertion failure and specifies the assumptions under which the amount and script can be recovered from the constructed message. Counterexamples show why data availability does not guarantee data identity.
+
+[PDF français](note-c0c7045fbf345b13/paper.fr.pdf) · [English PDF](note-c0c7045fbf345b13/paper.pdf) · [Lean](../lean/EnincaCrypto/Cache.lean)
