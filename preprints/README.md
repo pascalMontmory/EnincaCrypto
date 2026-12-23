@@ -156,4 +156,12 @@ In a Taproot key path spend, the signature message must identify the input being
 
 [PDF français](note-47380f7842e18eb5/paper.fr.pdf) · [English PDF](note-47380f7842e18eb5/paper.pdf) · [Lean](../lean/EnincaCrypto/InputIndex.lean)
 
-- [Français](note-eab3a853f5d8f4c0/note.md) · [PDF](note-eab3a853f5d8f4c0/paper.fr.pdf) · [English](note-eab3a853f5d8f4c0/note.en.md) · [PDF](note-eab3a853f5d8f4c0/paper.pdf)
+### [Sérialisation de la longueur d’une annexe Taproot](note-eab3a853f5d8f4c0/note.md)
+
+Dans une dépense Taproot par clé, le calcul du message de signature tient compte de la présence éventuelle d’une annexe. Sa longueur inclut le marqueur initial et reçoit un préfixe CompactSize. La confrontation de la spécification BIP 341 avec Bitcoin Core 28.0 permet de déterminer les octets de ce préfixe, ses conditions de minimalité et ses changements de largeur. Compter uniquement les octets qui suivent le marqueur modifie toujours le préfixe. Cette étude établit également la restriction de longueur nécessaire à l’application de SHA-256. Les propriétés du codage CompactSize présentées ici sont démontrées analytiquement.
+
+**[Serializing the Length of a Taproot Annex](note-eab3a853f5d8f4c0/note.en.md)**
+
+In a Taproot key path spend, the construction of the signature message accounts for the possible presence of an annex. Its length includes the initial marker and is encoded as a CompactSize prefix. Comparing the BIP 341 specification with Bitcoin Core 28.0 establishes the exact bytes of this prefix, its minimality requirements, and the thresholds at which its width changes. Counting only the bytes following the marker always changes the prefix. This study also establishes the message length restriction required by SHA-256. The CompactSize encoding properties presented here are proved analytically.
+
+[PDF français](note-eab3a853f5d8f4c0/paper.fr.pdf) · [English PDF](note-eab3a853f5d8f4c0/paper.pdf)
