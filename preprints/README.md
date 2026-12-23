@@ -165,3 +165,5 @@ Dans une dépense Taproot par clé, le calcul du message de signature tient comp
 In a Taproot key path spend, the construction of the signature message accounts for the possible presence of an annex. Its length includes the initial marker and is encoded as a CompactSize prefix. Comparing the BIP 341 specification with Bitcoin Core 28.0 establishes the exact bytes of this prefix, its minimality requirements, and the thresholds at which its width changes. Counting only the bytes following the marker always changes the prefix. This study also establishes the message length restriction required by SHA-256. The CompactSize encoding properties presented here are proved analytically.
 
 [PDF français](note-eab3a853f5d8f4c0/paper.fr.pdf) · [English PDF](note-eab3a853f5d8f4c0/paper.pdf)
+
+- [Français](note-cd5599ea7ea64821/note.md) · [PDF](note-cd5599ea7ea64821/paper.fr.pdf) · [English](note-cd5599ea7ea64821/note.en.md) · [PDF](note-cd5599ea7ea64821/paper.pdf)

@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Codage canonique de la longueur d’une annexe Taproot](preprints/note-cd5599ea7ea64821/note.md) · [PDF](preprints/note-cd5599ea7ea64821/paper.fr.pdf)
+
 - [Sérialisation de la longueur d’une annexe Taproot](preprints/note-eab3a853f5d8f4c0/note.md) · [PDF](preprints/note-eab3a853f5d8f4c0/paper.fr.pdf)
 
 - [Taproot — Fidélité de l’index d’entrée dans le message de signature](preprints/note-47380f7842e18eb5/note.md) · [PDF](preprints/note-47380f7842e18eb5/paper.fr.pdf)
