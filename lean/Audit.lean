@@ -304,3 +304,11 @@ import EnincaCrypto
 #print axioms EnincaCrypto.ReaderCoverage.boundary
 #print axioms EnincaCrypto.ReaderCoverage.empty
 #print axioms EnincaCrypto.ReaderCoverage.universal
+#print axioms EnincaCrypto.KeyPath.OutpointKey.width
+#print axioms EnincaCrypto.KeyPath.OutpointKey.fields
+#print axioms EnincaCrypto.KeyPath.OutpointKey.observations
+#print axioms EnincaCrypto.KeyPath.OutpointKey.criterion
+#print axioms EnincaCrypto.KeyPath.OutpointKey.outputs
+#print axioms EnincaCrypto.KeyPath.OutpointKey.identifiers
+#print axioms EnincaCrypto.KeyPath.OutpointKey.exchanged
+#print axioms EnincaCrypto.KeyPath.OutpointKey.boundary

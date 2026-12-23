@@ -677,6 +677,23 @@
         "EnincaCrypto.ReaderCoverage.empty",
         "EnincaCrypto.ReaderCoverage.universal"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/OutpointKey.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.KeyPath.OutpointKey.width",
+        "EnincaCrypto.KeyPath.OutpointKey.fields",
+        "EnincaCrypto.KeyPath.OutpointKey.observations",
+        "EnincaCrypto.KeyPath.OutpointKey.criterion",
+        "EnincaCrypto.KeyPath.OutpointKey.outputs",
+        "EnincaCrypto.KeyPath.OutpointKey.identifiers",
+        "EnincaCrypto.KeyPath.OutpointKey.exchanged",
+        "EnincaCrypto.KeyPath.OutpointKey.boundary"
+      ]
     }
   ]
 }

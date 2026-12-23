@@ -484,3 +484,14 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.ReaderCoverage.boundary`](../lean/EnincaCrypto/ReaderCoverage.lean#L59)
 - [`EnincaCrypto.ReaderCoverage.empty`](../lean/EnincaCrypto/ReaderCoverage.lean#L64)
 - [`EnincaCrypto.ReaderCoverage.universal`](../lean/EnincaCrypto/ReaderCoverage.lean#L67)
+
+## OutpointKey (8)
+
+- [`EnincaCrypto.KeyPath.OutpointKey.width`](../lean/EnincaCrypto/OutpointKey.lean#L12)
+- [`EnincaCrypto.KeyPath.OutpointKey.fields`](../lean/EnincaCrypto/OutpointKey.lean#L15)
+- [`EnincaCrypto.KeyPath.OutpointKey.observations`](../lean/EnincaCrypto/OutpointKey.lean#L34)
+- [`EnincaCrypto.KeyPath.OutpointKey.criterion`](../lean/EnincaCrypto/OutpointKey.lean#L44)
+- [`EnincaCrypto.KeyPath.OutpointKey.outputs`](../lean/EnincaCrypto/OutpointKey.lean#L49)
+- [`EnincaCrypto.KeyPath.OutpointKey.identifiers`](../lean/EnincaCrypto/OutpointKey.lean#L56)
+- [`EnincaCrypto.KeyPath.OutpointKey.exchanged`](../lean/EnincaCrypto/OutpointKey.lean#L70)
+- [`EnincaCrypto.KeyPath.OutpointKey.boundary`](../lean/EnincaCrypto/OutpointKey.lean#L76)

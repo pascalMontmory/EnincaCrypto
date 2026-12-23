@@ -37,3 +37,4 @@ import EnincaCrypto.Emission
 import EnincaCrypto.KeyReadWidth
 import EnincaCrypto.ReaderExact
 import EnincaCrypto.ReaderCoverage
+import EnincaCrypto.OutpointKey
