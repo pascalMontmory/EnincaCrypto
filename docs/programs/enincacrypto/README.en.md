@@ -24,6 +24,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [KeyReadWidth](EC-B03-KeyReadWidth.en.md) · KeyReadWidth (3)
 - [ReaderExact](EC-B03-ReaderExact.en.md) · ReaderExact (4)
 - [ReaderCoverage](EC-B03-ReaderCoverage.en.md) · ReaderCoverage (5)
+- [Split](EC-B03-Split.en.md) · Split (4)
 
 ## EC-B04
 

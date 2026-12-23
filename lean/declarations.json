@@ -725,6 +725,19 @@
         "EnincaCrypto.Dispersion.interior",
         "EnincaCrypto.Dispersion.terminal"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/Split.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.Split.slices",
+        "EnincaCrypto.Split.recover_iff",
+        "EnincaCrypto.Split.misplaced",
+        "EnincaCrypto.Split.reject"
+      ]
     }
   ]
 }

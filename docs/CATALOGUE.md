@@ -520,3 +520,10 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.Dispersion.pair_stats`](../lean/EnincaCrypto/Dispersion.lean#L130)
 - [`EnincaCrypto.Dispersion.interior`](../lean/EnincaCrypto/Dispersion.lean#L155)
 - [`EnincaCrypto.Dispersion.terminal`](../lean/EnincaCrypto/Dispersion.lean#L177)
+
+## Split (4)
+
+- [`EnincaCrypto.Split.slices`](../lean/EnincaCrypto/Split.lean#L8)
+- [`EnincaCrypto.Split.recover_iff`](../lean/EnincaCrypto/Split.lean#L14)
+- [`EnincaCrypto.Split.misplaced`](../lean/EnincaCrypto/Split.lean#L28)
+- [`EnincaCrypto.Split.reject`](../lean/EnincaCrypto/Split.lean#L43)

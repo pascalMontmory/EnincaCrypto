@@ -520,3 +520,10 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.Dispersion.pair_stats`](../lean/EnincaCrypto/Dispersion.lean#L130)
 - [`EnincaCrypto.Dispersion.interior`](../lean/EnincaCrypto/Dispersion.lean#L155)
 - [`EnincaCrypto.Dispersion.terminal`](../lean/EnincaCrypto/Dispersion.lean#L177)
+
+## Split (4)
+
+- [`EnincaCrypto.Split.slices`](../lean/EnincaCrypto/Split.lean#L8)
+- [`EnincaCrypto.Split.recover_iff`](../lean/EnincaCrypto/Split.lean#L14)
+- [`EnincaCrypto.Split.misplaced`](../lean/EnincaCrypto/Split.lean#L28)
+- [`EnincaCrypto.Split.reject`](../lean/EnincaCrypto/Split.lean#L43)

@@ -325,3 +325,7 @@ import EnincaCrypto
 #print axioms EnincaCrypto.Dispersion.pair_stats
 #print axioms EnincaCrypto.Dispersion.interior
 #print axioms EnincaCrypto.Dispersion.terminal
+#print axioms EnincaCrypto.Split.slices
+#print axioms EnincaCrypto.Split.recover_iff
+#print axioms EnincaCrypto.Split.misplaced
+#print axioms EnincaCrypto.Split.reject

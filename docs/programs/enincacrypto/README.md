@@ -24,6 +24,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [KeyReadWidth](EC-B03-KeyReadWidth.md) · KeyReadWidth (3)
 - [ReaderExact](EC-B03-ReaderExact.md) · ReaderExact (4)
 - [ReaderCoverage](EC-B03-ReaderCoverage.md) · ReaderCoverage (5)
+- [Split](EC-B03-Split.md) · Split (4)
 
 ## EC-B04
 
