@@ -153,6 +153,8 @@ Pour interpréter le quotient comme un taux de croissance, on utilise une échel
 
 ## Notes de recherche
 
+- [Profondeur de confirmation et dispersion des longueurs de chaînes](preprints/note-a221164eff1bc718/note.md) · [PDF](preprints/note-a221164eff1bc718/paper.fr.pdf)
+
 - [Identité des références de sortie Bitcoin et accord des consultations](preprints/note-1aa0574277fcea08/note.md) · [PDF](preprints/note-1aa0574277fcea08/paper.fr.pdf)
 
 - [Restitution exacte des mots de 32 octets dans le BIP 340](preprints/note-d86beb2c01f1141f/note.md) · [PDF](preprints/note-d86beb2c01f1141f/paper.fr.pdf)

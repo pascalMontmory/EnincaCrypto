@@ -97,6 +97,8 @@ Every fixed input eventually costs one. For $p>0$ and $s_n\to+\infty$, the diago
 
 ## Research notes
 
+- [Confirmation Depth and Dispersion of Chain Lengths](preprints/note-a221164eff1bc718/note.en.md) · [PDF](preprints/note-a221164eff1bc718/paper.pdf)
+
 - [Bitcoin Outpoint Identity and Agreement of Lookups](preprints/note-1aa0574277fcea08/note.en.md) · [PDF](preprints/note-1aa0574277fcea08/paper.pdf)
 
 - [Exact Recovery of 32-Byte Words in BIP 340](preprints/note-d86beb2c01f1141f/note.en.md) · [PDF](preprints/note-d86beb2c01f1141f/paper.pdf)
