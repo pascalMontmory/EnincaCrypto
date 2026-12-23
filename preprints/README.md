@@ -196,4 +196,12 @@ In a Taproot key path spend, ANYONECANPAY requires knowledge of the amount and s
 
 [PDF français](note-c436ad77b57fce9b/paper.fr.pdf) · [English PDF](note-c436ad77b57fce9b/paper.pdf) · [Lean](../lean/EnincaCrypto/Lookup.lean)
 
-- [Français](note-47be0cef69dafad1/note.md) · [PDF](note-47be0cef69dafad1/paper.fr.pdf) · [English](note-47be0cef69dafad1/note.en.md) · [PDF](note-47be0cef69dafad1/paper.pdf)
+### [Taproot et ANYONECANPAY — Quand deux messages identiques révèlent-ils les mêmes données ?](note-47be0cef69dafad1/note.md)
+
+Dans une dépense Taproot par clé, le mode ANYONECANPAY incorpore au message de signature le montant et le script de la sortie dépensée. À contexte fixé, deux fournisseurs qui produisent avec succès le même message ont nécessairement fourni les mêmes données pour cette entrée. Une exception apparaît lorsque la comparaison inclut les refus de construction. En mode SINGLE, l’absence de sortie au même indice que l’entrée entraîne un refus commun, même si les fournisseurs donnent des montants différents. Cette note caractérise exactement cette exception dans un modèle fonctionnel formalisé en Lean.
+
+**[Taproot and ANYONECANPAY — When Do Identical Messages Imply Identical Data?](note-47be0cef69dafad1/note.en.md)**
+
+In a Taproot key path spend, ANYONECANPAY includes the amount and script of the spent output in the signature message. For a fixed context, two providers that successfully produce the same message must have supplied identical data for the input in question. An exception arises when the comparison includes failures to construct the message. Under SINGLE, the absence of an output at the same index as the input causes both constructions to fail, even when the providers supply different amounts. This note characterizes that exception precisely in a functional model formalized in Lean.
+
+[PDF français](note-47be0cef69dafad1/paper.fr.pdf) · [English PDF](note-47be0cef69dafad1/paper.pdf) · [Lean](../lean/EnincaCrypto/AgreementConverse.lean)

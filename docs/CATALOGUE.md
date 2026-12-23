@@ -357,6 +357,8 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 
 ## AgreementConverse (3)
 
+[Taproot et ANYONECANPAY — Quand deux messages identiques révèlent-ils les mêmes données ?](../preprints/note-47be0cef69dafad1/note.md)
+
 - [`EnincaCrypto.KeyPath.Lookup.recover_coin`](../lean/EnincaCrypto/AgreementConverse.lean#L12)
 - [`EnincaCrypto.KeyPath.Lookup.agreement_iff`](../lean/EnincaCrypto/AgreementConverse.lean#L30)
 - [`EnincaCrypto.KeyPath.Lookup.masked_responses`](../lean/EnincaCrypto/AgreementConverse.lean#L57)

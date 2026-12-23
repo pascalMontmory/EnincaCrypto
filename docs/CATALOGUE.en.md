@@ -357,6 +357,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## AgreementConverse (3)
 
+[Taproot and ANYONECANPAY — When Do Identical Messages Imply Identical Data?](../preprints/note-47be0cef69dafad1/note.en.md)
+
 - [`EnincaCrypto.KeyPath.Lookup.recover_coin`](../lean/EnincaCrypto/AgreementConverse.lean#L12)
 - [`EnincaCrypto.KeyPath.Lookup.agreement_iff`](../lean/EnincaCrypto/AgreementConverse.lean#L30)
 - [`EnincaCrypto.KeyPath.Lookup.masked_responses`](../lean/EnincaCrypto/AgreementConverse.lean#L57)

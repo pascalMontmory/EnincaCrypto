@@ -48,7 +48,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [ScriptPubKey](EC-B07-ScriptPubKey.en.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.en.md) · AmountOrigin (12)
 - [Taproot and ANYONECANPAY — Exact Conditions for Constructing the Signature Message](EC-B07-Lookup.en.md) · Lookup (6)
-- [AgreementConverse](EC-B07-AgreementConverse.en.md) · AgreementConverse (3)
+- [Taproot and ANYONECANPAY — When Do Identical Messages Imply Identical Data?](EC-B07-AgreementConverse.en.md) · AgreementConverse (3)
 - [AmountRange](EC-B07-AmountRange.en.md) · AmountRange (7)
 - [Cache](EC-B07-Cache.en.md) · Cache (11)
 - [Retention](EC-B07-Retention.en.md) · Retention (10)

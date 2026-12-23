@@ -48,7 +48,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [ScriptPubKey](EC-B07-ScriptPubKey.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.md) · AmountOrigin (12)
 - [Taproot et ANYONECANPAY — Conditions exactes de construction du message de signature](EC-B07-Lookup.md) · Lookup (6)
-- [AgreementConverse](EC-B07-AgreementConverse.md) · AgreementConverse (3)
+- [Taproot et ANYONECANPAY — Quand deux messages identiques révèlent-ils les mêmes données ?](EC-B07-AgreementConverse.md) · AgreementConverse (3)
 - [AmountRange](EC-B07-AmountRange.md) · AmountRange (7)
 - [Cache](EC-B07-Cache.md) · Cache (11)
 - [Retention](EC-B07-Retention.md) · Retention (10)
