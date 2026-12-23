@@ -650,6 +650,19 @@
         "EnincaCrypto.KeyReadWidth.criterion",
         "EnincaCrypto.KeyReadWidth.boundary"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/ReaderExact.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.ReaderExact.gap",
+        "EnincaCrypto.ReaderExact.criterion",
+        "EnincaCrypto.ReaderExact.without_congruence",
+        "EnincaCrypto.ReaderExact.without_width"
+      ]
     }
   ]
 }

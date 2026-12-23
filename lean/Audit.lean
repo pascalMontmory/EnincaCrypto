@@ -295,3 +295,7 @@ import EnincaCrypto
 #print axioms EnincaCrypto.KeyReadWidth.necessary
 #print axioms EnincaCrypto.KeyReadWidth.criterion
 #print axioms EnincaCrypto.KeyReadWidth.boundary
+#print axioms EnincaCrypto.ReaderExact.gap
+#print axioms EnincaCrypto.ReaderExact.criterion
+#print axioms EnincaCrypto.ReaderExact.without_congruence
+#print axioms EnincaCrypto.ReaderExact.without_width

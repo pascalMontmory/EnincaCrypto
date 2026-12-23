@@ -465,3 +465,10 @@ Si chaque chaîne observée à une ronde est observée de nouveau plus tard, la 
 - [`EnincaCrypto.KeyReadWidth.necessary`](../lean/EnincaCrypto/KeyReadWidth.lean#L9)
 - [`EnincaCrypto.KeyReadWidth.criterion`](../lean/EnincaCrypto/KeyReadWidth.lean#L22)
 - [`EnincaCrypto.KeyReadWidth.boundary`](../lean/EnincaCrypto/KeyReadWidth.lean#L36)
+
+## ReaderExact (4)
+
+- [`EnincaCrypto.ReaderExact.gap`](../lean/EnincaCrypto/ReaderExact.lean#L9)
+- [`EnincaCrypto.ReaderExact.criterion`](../lean/EnincaCrypto/ReaderExact.lean#L11)
+- [`EnincaCrypto.ReaderExact.without_congruence`](../lean/EnincaCrypto/ReaderExact.lean#L38)
+- [`EnincaCrypto.ReaderExact.without_width`](../lean/EnincaCrypto/ReaderExact.lean#L48)
