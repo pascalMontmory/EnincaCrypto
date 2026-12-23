@@ -346,6 +346,8 @@ If every chain observed in a round is observed again later, the prefix guarantee
 
 ## Lookup (6)
 
+[Taproot and ANYONECANPAY — Exact Conditions for Constructing the Signature Message](../preprints/note-c436ad77b57fce9b/note.en.md)
+
 - [`EnincaCrypto.KeyPath.Lookup.success_iff`](../lean/EnincaCrypto/Lookup.lean#L14)
 - [`EnincaCrypto.KeyPath.Lookup.refusal_iff`](../lean/EnincaCrypto/Lookup.lean#L27)
 - [`EnincaCrypto.KeyPath.Lookup.disjoint`](../lean/EnincaCrypto/Lookup.lean#L49)
@@ -472,3 +474,11 @@ If every chain observed in a round is observed again later, the prefix guarantee
 - [`EnincaCrypto.ReaderExact.criterion`](../lean/EnincaCrypto/ReaderExact.lean#L11)
 - [`EnincaCrypto.ReaderExact.without_congruence`](../lean/EnincaCrypto/ReaderExact.lean#L38)
 - [`EnincaCrypto.ReaderExact.without_width`](../lean/EnincaCrypto/ReaderExact.lean#L48)
+
+## ReaderCoverage (5)
+
+- [`EnincaCrypto.ReaderCoverage.omitted`](../lean/EnincaCrypto/ReaderCoverage.lean#L15)
+- [`EnincaCrypto.ReaderCoverage.criterion`](../lean/EnincaCrypto/ReaderCoverage.lean#L49)
+- [`EnincaCrypto.ReaderCoverage.boundary`](../lean/EnincaCrypto/ReaderCoverage.lean#L59)
+- [`EnincaCrypto.ReaderCoverage.empty`](../lean/EnincaCrypto/ReaderCoverage.lean#L64)
+- [`EnincaCrypto.ReaderCoverage.universal`](../lean/EnincaCrypto/ReaderCoverage.lean#L67)

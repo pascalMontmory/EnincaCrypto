@@ -299,3 +299,8 @@ import EnincaCrypto
 #print axioms EnincaCrypto.ReaderExact.criterion
 #print axioms EnincaCrypto.ReaderExact.without_congruence
 #print axioms EnincaCrypto.ReaderExact.without_width
+#print axioms EnincaCrypto.ReaderCoverage.omitted
+#print axioms EnincaCrypto.ReaderCoverage.criterion
+#print axioms EnincaCrypto.ReaderCoverage.boundary
+#print axioms EnincaCrypto.ReaderCoverage.empty
+#print axioms EnincaCrypto.ReaderCoverage.universal

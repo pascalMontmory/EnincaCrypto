@@ -23,6 +23,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Emission](EC-B03-Emission.md) · Emission (2)
 - [KeyReadWidth](EC-B03-KeyReadWidth.md) · KeyReadWidth (3)
 - [ReaderExact](EC-B03-ReaderExact.md) · ReaderExact (4)
+- [ReaderCoverage](EC-B03-ReaderCoverage.md) · ReaderCoverage (5)
 
 ## EC-B04
 
@@ -46,7 +47,7 @@ Choisir une question pour lire le résultat et retrouver chaque preuve dans le c
 - [Longueur exacte du message de signature Taproot par clé](EC-B07-SigMsgLength.md) · SigMsgLength (5)
 - [ScriptPubKey](EC-B07-ScriptPubKey.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.md) · AmountOrigin (12)
-- [Lookup](EC-B07-Lookup.md) · Lookup (6)
+- [Taproot et ANYONECANPAY — Conditions exactes de construction du message de signature](EC-B07-Lookup.md) · Lookup (6)
 - [AgreementConverse](EC-B07-AgreementConverse.md) · AgreementConverse (3)
 - [AmountRange](EC-B07-AmountRange.md) · AmountRange (7)
 - [Cache](EC-B07-Cache.md) · Cache (11)

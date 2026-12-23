@@ -186,4 +186,12 @@ Bitcoin Improvement Proposal 341 specifies a maximum length of 206 bytes for the
 
 [PDF français](note-46e86f8783172a86/paper.fr.pdf) · [English PDF](note-46e86f8783172a86/paper.pdf) · [Lean](../lean/EnincaCrypto/SigMsgLength.lean)
 
-- [Français](note-c436ad77b57fce9b/note.md) · [PDF](note-c436ad77b57fce9b/paper.fr.pdf) · [English](note-c436ad77b57fce9b/note.en.md) · [PDF](note-c436ad77b57fce9b/paper.pdf)
+### [Taproot et ANYONECANPAY — Conditions exactes de construction du message de signature](note-c436ad77b57fce9b/note.md)
+
+Dans une dépense Taproot par clé, le mode ANYONECANPAY exige de connaître le montant et le script de la sortie dépensée. Le mode SINGLE impose en outre l’existence d’une sortie de la transaction au même indice que l’entrée vérifiée. Nous caractérisons exactement le succès d’un constructeur de message qui consulte un fournisseur susceptible de ne renvoyer aucune donnée. La preuve distingue deux causes de refus incompatibles et montre que seule la réponse du fournisseur pour la référence courante influence le résultat. Ces propriétés sont formalisées en Lean. La provenance effective des données et la validité de la signature restent à établir séparément.
+
+**[Taproot and ANYONECANPAY — Exact Conditions for Constructing the Signature Message](note-c436ad77b57fce9b/note.en.md)**
+
+In a Taproot key path spend, ANYONECANPAY requires knowledge of the amount and script of the spent output. SINGLE additionally requires a transaction output at the same index as the input being verified. We characterize exactly when a message builder succeeds when querying a provider that may return no data. The proof distinguishes two mutually exclusive causes of failure and shows that only the provider’s response for the current outpoint affects the result. These properties are formalized in Lean. The actual provenance of the data and the validity of the signature remain to be established separately.
+
+[PDF français](note-c436ad77b57fce9b/paper.fr.pdf) · [English PDF](note-c436ad77b57fce9b/paper.pdf) · [Lean](../lean/EnincaCrypto/Lookup.lean)

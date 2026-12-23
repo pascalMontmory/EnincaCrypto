@@ -663,6 +663,20 @@
         "EnincaCrypto.ReaderExact.without_congruence",
         "EnincaCrypto.ReaderExact.without_width"
       ]
+    },
+    {
+      "file": "lean/EnincaCrypto/ReaderCoverage.lean",
+      "program_id": "enincacrypto",
+      "pages": [],
+      "equation_ids": [],
+      "claim_ids": [],
+      "declarations": [
+        "EnincaCrypto.ReaderCoverage.omitted",
+        "EnincaCrypto.ReaderCoverage.criterion",
+        "EnincaCrypto.ReaderCoverage.boundary",
+        "EnincaCrypto.ReaderCoverage.empty",
+        "EnincaCrypto.ReaderCoverage.universal"
+      ]
     }
   ]
 }

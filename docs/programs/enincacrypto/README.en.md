@@ -23,6 +23,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Emission](EC-B03-Emission.en.md) · Emission (2)
 - [KeyReadWidth](EC-B03-KeyReadWidth.en.md) · KeyReadWidth (3)
 - [ReaderExact](EC-B03-ReaderExact.en.md) · ReaderExact (4)
+- [ReaderCoverage](EC-B03-ReaderCoverage.en.md) · ReaderCoverage (5)
 
 ## EC-B04
 
@@ -46,7 +47,7 @@ Choose a question to read the result and find each proof in the Lean source.
 - [Exact Length of the Taproot Key-Path Signature Message](EC-B07-SigMsgLength.en.md) · SigMsgLength (5)
 - [ScriptPubKey](EC-B07-ScriptPubKey.en.md) · ScriptPubKey (11)
 - [AmountOrigin](EC-B07-AmountOrigin.en.md) · AmountOrigin (12)
-- [Lookup](EC-B07-Lookup.en.md) · Lookup (6)
+- [Taproot and ANYONECANPAY — Exact Conditions for Constructing the Signature Message](EC-B07-Lookup.en.md) · Lookup (6)
 - [AgreementConverse](EC-B07-AgreementConverse.en.md) · AgreementConverse (3)
 - [AmountRange](EC-B07-AmountRange.en.md) · AmountRange (7)
 - [Cache](EC-B07-Cache.en.md) · Cache (11)
