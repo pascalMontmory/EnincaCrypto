@@ -175,3 +175,5 @@ Dans Bitcoin, une annexe Taproot présente commence par un octet marqueur qui co
 In Bitcoin, a Taproot annex, when present, begins with a marker byte that counts towards its length. This length is encoded in CompactSize format before the annex bytes. We prove that reading a canonical prefix recovers its exact value and preserves all subsequent bytes. Conversely, every successful read requires the canonical encoding. We determine the three thresholds at which excluding the marker from the length calculation reduces the prefix width, together with the length bound applicable before hashing. A Lean formalization establishes these properties and their application to a model of signature message construction.
 
 [PDF français](note-cd5599ea7ea64821/paper.fr.pdf) · [English PDF](note-cd5599ea7ea64821/paper.pdf) · [Lean](../lean/EnincaCrypto/CompactSize.lean)
+
+- [Français](note-46e86f8783172a86/note.md) · [PDF](note-46e86f8783172a86/paper.fr.pdf) · [English](note-46e86f8783172a86/note.en.md) · [PDF](note-46e86f8783172a86/paper.pdf)
